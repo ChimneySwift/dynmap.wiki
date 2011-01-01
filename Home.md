@@ -1,1 +1,2 @@
-Welcome to the dynmap wiki!
+# Setup #
+[Setting up the Dynamic Map plugin under Linux]
