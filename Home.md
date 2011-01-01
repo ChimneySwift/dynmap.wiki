@@ -1,2 +1,2 @@
 # Setup #
-[Setting up the Dynamic Map plugin under Linux]
+[[Setting up the Dynamic Map plugin under Linux]]
