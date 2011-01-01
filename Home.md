@@ -5,4 +5,6 @@ This project is mainly maintained by k-zed and fescen9 on SVN ([[https://port70.
 The repository here on Github is quite similar to the one on SVN, but not maintained by k-zen or fescen9. See this as just another branch.
 
 # Setup #
-[[Setting up the Dynamic Map plugin under Linux]]
+
+* [[Setting up the Dynamic Map plugin under Windows]]
+* [[Setting up the Dynamic Map plugin under Linux]]
