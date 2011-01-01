@@ -23,5 +23,5 @@ map-portraitgeneration=0
 If everything went alright, you should now find some new `.png` files in `/srv/http/dynmap/tiles/`. You can also go to *http://mywebserver/dynmap/* in your browser. It should display the map, but also display an error not being able to update (player locations and map changes).
 
 To fix this, we need to configure the webserver:
-[Setting up Dynamic Map with lighttpd under Linux]
-[Setting up Dynamic Map with httpd under Linux]
+* [[Setting up Dynamic Map with lighttpd under Linux]]
+* [[Setting up Dynamic Map with httpd under Linux]]
