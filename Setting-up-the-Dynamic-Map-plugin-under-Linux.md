@@ -1,4 +1,4 @@
-This page assumes your root directory of your webserver is found at `/srv/http/`. Replace `/srv/http/` with your own www-root-path. Make sure that it is a full absolute path (starts with `/`).
+This page assumes your root directory of your webserver is found at `/srv/http/`. Replace `/srv/http/` with your own www-root-path. Make sure that it is a full absolute path (starts with `/`). Also, it is required to have Minecraft and your webserver running on the same machine.
 
 * To start, create the directory `/srv/http/dynmap/`.
 * Copy the contents of the `web` directory found in the repository to `/srv/http/dynmap/`.
