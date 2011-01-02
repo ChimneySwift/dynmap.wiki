@@ -2,7 +2,7 @@ This page assumes your root directory of your webserver is found at `/srv/http/`
 
 This example shows how to put dynmap on your lighttpd webserver in *http://mywebserver/dynmap/*.
 
-* In `/etc/lighttpd/lighttpd.conf`, be sure you have the correct modules enabled:
+In `/etc/lighttpd/lighttpd.conf`, be sure you have the correct modules enabled:
 
 ```lighttpd
     server.modules = ( "mod_access",
@@ -12,12 +12,12 @@ This example shows how to put dynmap on your lighttpd webserver in *http://myweb
     )
 ```
 
-* Now we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do this, put the following at the end of `/etc/lighttpd/lighttpd.conf`:
+Now we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do this, put the following at the end of `/etc/lighttpd/lighttpd.conf`:
 
 ```lighttpd
     proxy.server = ( "/dynmap/up/" => (( "host" => "127.0.0.1", "port" => 8123 )) )
 ```
 
-* Restart lighttpd (`sudo /etc/init.d/lighttpd restart` for Debian based systems).
+Restart lighttpd (`sudo /etc/rc.d/lighttpd restart`)
 
 It should now display online players on *http://mywebserver/dynmap/*, keeping them up-to-date.
