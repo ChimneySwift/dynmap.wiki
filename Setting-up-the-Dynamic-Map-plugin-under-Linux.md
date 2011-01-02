@@ -25,5 +25,5 @@ If everything went alright, you should now find some new `.png` files in `/srv/h
 To fix this, we need to configure the webserver:
 
 * apache2 under Debian/Ubuntu: [[Setting up Dynamic Map with Apache2 under Debian]]
-* apache/httpd: [[Setting up Dynamic Map with apache/httpd under Linux]]
+* apache/httpd: [[Setting up Dynamic Map with apache/httpd under Arch Linux]]
 * lighttpd: [[Setting up Dynamic Map with lighttpd under Linux]]
