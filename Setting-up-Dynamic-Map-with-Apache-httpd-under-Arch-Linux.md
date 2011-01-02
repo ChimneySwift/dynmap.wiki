@@ -24,6 +24,6 @@ Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do thi
 
 Note that this will apply for all virtualhosts. If you have multiple virtualhosts it is recommended to put the above lines inside it.
 
-Restart apache/httpd
+Restart apache/httpd (`sudo /etc/rc.d/httpd restart`)
 
 It should now display online players on *http://mywebserver/dynmap/*, keeping them up-to-date.
