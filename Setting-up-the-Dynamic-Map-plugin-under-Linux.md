@@ -24,5 +24,6 @@ If everything went alright, you should now find some new `.png` files in `/srv/h
 
 To fix this, we need to configure the webserver:
 
+* apache2 under Ubuntu: [[Setting up Dynamic Map with Apache2 under Ubuntu]]
 * httpd: [[Setting up Dynamic Map with httpd under Linux]]
 * lighttpd: [[Setting up Dynamic Map with lighttpd under Linux]]
