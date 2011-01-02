@@ -4,7 +4,7 @@ This example shows how to put dynmap on your httpd webserver in *http://mywebser
 
 In `/etc/httpd/lighttpd.conf`, be sure you have the correct modules enabled. Remove the comment (#) before the following lines:
 
-```httpd
+```cfg
 LoadModule rewrite_module modules/mod_rewrite.so
 LoadModule proxy_module modules/mod_proxy.so
 LoadModule proxy_connect_module modules/mod_proxy_connect.so
@@ -12,7 +12,7 @@ LoadModule proxy_http_module modules/mod_proxy_http.so
 ```
 
 Next, add the following to the bottom. This will 'redirect' requests from *http://mywebserver/dynmap/up* to *http://localhost:8123*, which is dynmap's internal webserver:
-```httpd
+```cfg
 <VirtualHost *:80>
 RewriteEngine on
 RewriteRule /up/(.*) http://localhost:8123/$1 [P,L]
