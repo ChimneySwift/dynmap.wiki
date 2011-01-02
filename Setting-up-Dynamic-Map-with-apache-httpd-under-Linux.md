@@ -1,4 +1,4 @@
-This page assumes your root directory of your webserver is found at `/srv/http/` and that you have apache/httpd installed.
+This page assumes your root directory of your webserver is found at `/srv/http/`, that you have apache/httpd installed and that your apache/httpd configuration is at `/etc/httpd/conf/httpd.conf`. This all depends on your distribution and installation.
 
 This example shows how to put dynmap on your apache webserver in *http://mywebserver/dynmap/*.
 
