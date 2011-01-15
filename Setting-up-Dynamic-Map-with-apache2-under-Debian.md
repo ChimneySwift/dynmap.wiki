@@ -12,7 +12,7 @@ Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do thi
 ```apache
     ...
         RewriteEngine on
-        RewriteRule /dynmap/up/(.*) http://localhost:8123/$1 [P,L]
+        RewriteRule /dynmap/up/(.*) http://localhost:8123/up/$1 [P,L]
     </VirtualHost>
     
     <Proxy http://localhost:8123/*>
