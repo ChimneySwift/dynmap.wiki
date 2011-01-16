@@ -16,8 +16,8 @@ Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do thi
 
 ```apache
     ...
-    Alias /image /ftp/pub/image
-    <Directory /ftp/pub/image>
+    Alias /dynmap/tiles /opt/minecraft_server/tiles
+    <Directory /opt/minecraft_server/tiles>
         Order allow,deny
         Allow from all
     </Directory>
