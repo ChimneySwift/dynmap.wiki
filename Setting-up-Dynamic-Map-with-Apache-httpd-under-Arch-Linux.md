@@ -17,13 +17,14 @@ Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do thi
 ```apache
     ...
     Alias /dynmap/tiles /opt/minecraft_server/tiles
+
+    RewriteEngine on
+    RewriteRule /dynmap/up/(.*) http://localhost:8123/up/$1 [P,L]
+
     <Directory /opt/minecraft_server/tiles>
         Order allow,deny
         Allow from all
     </Directory>
-
-    RewriteEngine on
-    RewriteRule /dynmap/up/(.*) http://localhost:8123/$1 [P,L]
 
     <Proxy http://localhost:8123/*>
         Order deny,allow
