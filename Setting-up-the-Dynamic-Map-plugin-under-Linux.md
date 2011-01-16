@@ -4,7 +4,7 @@ This page assumes:
 * You have the latest CraftBukkit installed.
 * Your Minecraft server is hosted at `localhost`.
 
-To install dynmap:
+To install and test dynmap:
 
 * Copy `dynmap.jar` to `/opt/minecraft_server/plugins/`.
 * (Re)start your Minecraft server.
