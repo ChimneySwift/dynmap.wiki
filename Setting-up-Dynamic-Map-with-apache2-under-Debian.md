@@ -1,4 +1,7 @@
-This page assumes your root directory of your webserver is found at `/var/www/` and that you have apache2 installed.
+This page assumes:
+* You have apache2 installed.
+* Your www-root directory to be: `/srv/http/`.
+* You could access your Dynmap-map succesfully through *http://localhost:8123/*.
 
 This example shows how to put dynmap on your apache2 webserver in *http://mywebserver/dynmap/*.
 
