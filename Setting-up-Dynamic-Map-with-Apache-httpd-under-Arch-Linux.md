@@ -1,4 +1,7 @@
-This page assumes your root directory of your webserver is found at `/srv/http/`, that you have apache/httpd installed and that your apache/httpd configuration is at `/etc/httpd/conf/httpd.conf`. This all depends on your distribution and installation.
+This page assumes:
+* You have apache-httpd installed.
+* Your www-root directory to be: `/srv/http/`.
+* You could access your Dynmap-map succesfully through *http://localhost:8123/*.
 
 This example shows how to put dynmap on your apache webserver in *http://mywebserver/dynmap/*.
 
@@ -13,6 +16,12 @@ Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do thi
 
 ```apache
     ...
+    Alias /image /ftp/pub/image
+    <Directory /ftp/pub/image>
+        Order allow,deny
+        Allow from all
+    </Directory>
+
     RewriteEngine on
     RewriteRule /dynmap/up/(.*) http://localhost:8123/$1 [P,L]
 
