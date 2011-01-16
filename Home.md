@@ -2,9 +2,9 @@ Dynamic Map, or dynmap for short, is a plugin for Minecraft's hMod and Bukkit se
 
 This project is mainly maintained by k-zed and fescen9 on SVN ([[https://port70.net/svn/dynmap/trunk]] and [[https://port70.net/svn/dynmap/branches/fescen9]]) and is actively discussed on hMod's forums ([[http://forum.hey0.net/showthread.php?tid=1295]]).
 
-The port to Bukkit is available in the bukkit branch and is discussed on Bukkit's forums ([[http://forums.bukkit.org/threads/dynmap-realtime-minecraft-maps.489/]])
+The master branch here on Github is quite similar to the one on SVN, but not maintained by k-zen or fescen9. See this as just another fork.
 
-The repository here on Github is quite similar to the one on SVN, but not maintained by k-zen or fescen9. See this as just another branch.
+The bukkit branch here on Github is a port from the original hMod plugin to Bukkit with nowadays different features. The port is discussed on Bukkit's forums ([[http://forums.bukkit.org/threads/dynmap-realtime-minecraft-maps.489/]])
 
 # Setup #
 *Note: these manuals compatible with Bukkit's version of Dynmap*
