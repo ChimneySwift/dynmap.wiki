@@ -1,4 +1,5 @@
 This page assumes:
+
 * Your Minecraft-server directory to be: `/opt/minecraft_server/`.
 * You have the latest CraftBukkit installed.
 * Your Minecraft server is hosted at `localhost`.
