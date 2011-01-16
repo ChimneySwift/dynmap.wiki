@@ -6,6 +6,9 @@ The master branch here on Github is quite similar to the one on SVN, but not mai
 
 The bukkit branch here on Github is a port from the original hMod plugin to Bukkit with nowadays different features. The port is discussed on Bukkit's forums ([[http://forums.bukkit.org/threads/dynmap-realtime-minecraft-maps.489/]])
 
+# Compiling #
+Use `ant` to compile the code. Note that the plugin requires Bukkit. Edit `build_parameters.xml` to supply ant with the correct paths.
+
 # Setup #
 *Note: these manuals compatible with Bukkit's version of Dynmap*
 
