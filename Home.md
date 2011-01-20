@@ -13,4 +13,4 @@ Use `ant` to compile the code. Note that the plugin requires Bukkit. Edit `build
 *Note: these manuals compatible with Bukkit's version of Dynmap*
 
 * [[Setting up the Dynamic Map plugin under Linux]]
-* [[Setting up the Dynamic Map plugin with IIS]]
+* [[Setting up the Dynamic Map plugin under Windows]]
