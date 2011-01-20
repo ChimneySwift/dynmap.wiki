@@ -18,5 +18,6 @@ You should see your map with your name in the top-left. Once you click on your n
 # Big Webservers #
 If you are hosting a IIS or any other webserver, you might want to be able to get to the Dynmap-map from the same url as your website. Like *http://www.yourwebsite.com/dynmap/* instead of *http://www.yourwebsite.com:8123/*. If this is the case, you can pick your webserver from the list below.
 
-* IIS: [[Setting up the Dynamic Map plugin with IIS]]
+* IIS: [[Setting up Dynamic Map with IIS]]
+
 (This is not really a list eh? If you have another server and know how to configure it, please add it to the wiki)
