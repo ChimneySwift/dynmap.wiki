@@ -22,8 +22,10 @@ Open up `C:\Inetpub\wwwroot\dynmap\config.js` in Notepad and change the followin
 ```js
             updateUrl:   'up/',
 ```
+
 To:
 ```js
             updateUrl:   'up.aspx?path=',
 ```
+
 Now refresh your browser. It should now display online players on *http://mywebserver/dynmap/*, keeping them up-to-date.
