@@ -21,7 +21,7 @@ In `/etc/lighttpd/lighttpd.conf`, be sure you have the correct modules enabled:
 Now we must make the tiles available from the webserver and also 'redirect'/proxy `/dynmap/up/` to dynmap's internal webserver. To do this, put the following at the end of `/etc/lighttpd/lighttpd.conf`:
 
 ```lighttpd
-alias.url = ( "/dynmap/tiles/" => "/opt/minecraft_server/tiles/" )
+alias.url = ( "/dynmap/tiles/" => "/opt/minecraft_server/plugins/dynmap/web/tiles/" )
 
 url.rewrite = ( "^/dynmap/up/(.*)" => "/up/$1" )
 $HTTP["url"] =~ "^/up/" {
