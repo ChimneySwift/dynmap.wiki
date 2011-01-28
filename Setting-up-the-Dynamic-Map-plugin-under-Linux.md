@@ -17,6 +17,7 @@ You should see your map with your name in the top-left. Once you click on your n
 
 # Publishing #
 If you want the map to be accessible for others, you have two options:
+
 * Forward an external port to your internal minecraft server with TCP port 8123. For more information on port-forwarding: http://portforward.com/.
 * Host the map partly on your big webserver. Note that the webserver must already have access to the Minecraft server. See below.
 
