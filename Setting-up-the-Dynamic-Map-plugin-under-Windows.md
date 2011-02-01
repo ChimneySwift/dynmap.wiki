@@ -6,7 +6,7 @@ This page assumes:
 
 To install and test dynmap:
 
-* Copy the file `dynmap.jar` and the folder `dynmap` from the zip-file to `D:\minecraft_server\`.
+* Copy the file `dynmap.jar` and the folder `dynmap` from the zip-file to `D:\minecraft_server\plugins\`.
 * (Re)start your Minecraft server.
 * Join your Minecraft server.
 * Place a few blocks.
