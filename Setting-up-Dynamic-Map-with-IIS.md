@@ -6,11 +6,11 @@ This page assumes your root directory of your webserver is found at `C:\Inetpub\
 
 You should now have the following file: `C:\Inetpub\wwwroot\dynmap\up.aspx`.
 
-* Go to `minecraft_server/plugins/dynmap/configuration.txt` and make sure you have the property `tilepath` set to `C:\Inetpub\wwwroot\dynmap\tiles\`:
+* Go to `minecraft_server/plugins/dynmap/configuration.txt` and make sure you have the property `tilespath` set to `C:\Inetpub\wwwroot\dynmap\tiles\`:
 
 ```yaml
 # The path where the tile-files are placed.
-tilepath: C:\Inetpub\wwwroot\dynmap\tile
+tilespath: C:\Inetpub\wwwroot\dynmap\tile
 ```
 
 * Restart your Minecraft server.
