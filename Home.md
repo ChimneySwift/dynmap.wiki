@@ -8,7 +8,7 @@ A somewhat modified version of the original Dynmap for hMod is still available i
 
 # Contact #
 * Bukkit Forums: [[http://forums.bukkit.org/threads/misc-dynmap-v0-12-1-realtime-minecraft-maps-314.489/]]
-* IRC: irc.esper.net #dynmap
+* IRC: <a href="irc://irc.esper.net/#dynmap">irc://irc.esper.net/#dynmap</a>
 
 # Compiling #
 Use maven to compile the code, just like Bukkit/CraftBukkit. For this, first 'install' Bukkit with maven (`mvn install` inside the Bukkit repo).
