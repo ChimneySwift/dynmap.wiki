@@ -5,6 +5,7 @@ This page assumes:
 * You could access your Dynmap-map succesfully through *http://localhost:8123/*.
 
 Start:
+
 * To start, create the directory `/srv/http/dynmap/`.
 * Copy the contents of the `web` directory found in the zip to `/srv/http/dynmap/`.
 
