@@ -15,7 +15,7 @@ Use maven to compile the code, just like Bukkit/CraftBukkit. For this, first 'in
 Alternatively use `ant` to compile the code. Note that the plugin requires Bukkit. Edit `build_parameters.xml` to supply ant with the correct paths.
 
 # Setup #
-*Note: these manuals compatible with Bukkit's version of Dynmap*
 
 * [[Setting up the Dynamic Map plugin under Linux]]
 * [[Setting up the Dynamic Map plugin under Windows]]
+* [[Commands]]
