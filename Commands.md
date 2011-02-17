@@ -1,11 +1,11 @@
-Hiding and showing players:
+# Hiding and showing players #
 
 * `/dynmap hide`: Hides the player from the map.
 * `/dynmap hide thedude`: Hides the player _thedude_ from the map.
 * `/dynmap show`: Shows the player on the map again.
 * `/dynmap hide thedude`: Shows the player _thedude_ from the map again.
 
-Fullrender:
+# Fullrender #
 
 To do a full render, you must first enable the command. Go to `minecraft_server/plugins/dynmap/configuration.txt` and replace the following:
 ```yaml
