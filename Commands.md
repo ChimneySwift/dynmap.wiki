@@ -1,11 +1,12 @@
-# Hiding and showing players #
+# Commands #
+## Hiding and showing players ##
 
 * `/dynmap hide`: Hides the player from the map.
 * `/dynmap hide thedude`: Hides the player _thedude_ from the map.
 * `/dynmap show`: Shows the player on the map again.
 * `/dynmap hide thedude`: Shows the player _thedude_ from the map again.
 
-# Rendering #
+## Rendering ##
 
 With `/dynmap render` you can render one tile of the map.
 
