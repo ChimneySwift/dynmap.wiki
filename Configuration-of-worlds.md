@@ -2,7 +2,7 @@
 
 There are two parts in `configuration.txt` that need to be checked when setting up Dynmap for multiple worlds. The first one is only for server-side rendering of the maps. Another part (under web-section) is about what and how the browser should show the map.
 
-An example of the first server-side part:
+## Server-side section ##
 ```yaml
 # The maptypes Dynmap will use to render.
 worlds:
@@ -25,7 +25,7 @@ worlds:
             maximumheight: 64
 ```
 
-An example of the world configuration under the web-section:
+## Web section ##
 ```yaml
 web:
     defaultworld: world
@@ -50,5 +50,11 @@ web:
             prefix: nt
 ```
 
-Of these two parts, make sure the names of the worlds match up with your world-directories (case-sensitive!).
-Also make sure the prefixes of the maps under the web-section matches with the prefixes of the first part.
+## How to proceed ##
+Make sure that:
+
+* Your world directories are in the root of `minecraft_server`, for example `minecraft_server/world` and `minecraft_server/nether`.
+* Your world directories do not contain weird characters and only letters, numbers and maybe `_`.
+* The `name` of the world in both the server-side-section and the web-section correctly match the name of your world directory, for example `world` or `nether`. Please note that these names are _case-sensitive_!
+* If you change the `prefix` variable, the prefix in both the server-side section AND the web-section matches.
+* After you start the server, place and remove blocks and see whether the tile is visible. Your character should also be visible on the map. You can click your character to quickly go to the world where your character is located.
