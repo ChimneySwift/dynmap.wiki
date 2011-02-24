@@ -61,5 +61,6 @@ Make sure that:
 * Your world directories are in the root of `minecraft_server`, for example `minecraft_server/world` and `minecraft_server/nether`.
 * Your world directories do not contain weird characters and only letters, numbers and maybe `_`.
 * The `name` of the world in both the server-side-section and the web-section correctly match the name of your world directory, for example `world` or `nether`. Please note that these names are _case-sensitive_!
+* `defaultmap` matches a name of a map in the web-section. Again note that these names are _case-sensitive_!
 * If you change the `prefix` variable, the prefix in both the server-side section AND the web-section matches.
 * After you start the server, place and remove blocks and see whether the tile is visible. Your character should also be visible on the map. You can click your character to quickly go to the world where your character is located.
