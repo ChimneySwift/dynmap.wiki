@@ -1,3 +1,5 @@
+'''Due to the nature of this method all features of Dynmap may not yet be working. See The list at the bottom of the page.'''
+
 This page assumes
 
 * You are reasonably experienced with the standalone web server you are using.
@@ -73,3 +75,7 @@ RewriteRule ^up/world/(.+)/(.*)$ dynmap_$1.json [L]
 ```
 
 Now refresh your browser. It should now display online players on *http://mywebserver/dynmap/*, keeping them up-to-date.
+
+<br>
+This is a list of features not yet working/implemented/workaround, for standalone servers. The reason is since there is no live communication between client <-> server work arounds have to be made such as reading/writing files.
+* Website -> Server Chat
