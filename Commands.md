@@ -4,7 +4,7 @@
 * `/dynmap hide`: Hides the player from the map.
 * `/dynmap hide thedude`: Hides the player _thedude_ from the map.
 * `/dynmap show`: Shows the player on the map again.
-* `/dynmap hide thedude`: Shows the player _thedude_ from the map again.
+* `/dynmap show thedude`: Shows the player _thedude_ on the map again.
 
 ## Rendering ##
 
