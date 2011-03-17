@@ -6,6 +6,7 @@ This page assumes
 * You have the standalone web server and CraftBukkit running on the same machine.
 * You have knowledge of rewriting URLs for your system.
 * Dynamp is already setup for Craftbukkit if not follow a guide in the [[Wiki|https://github.com/FrozenCow/dynmap/wiki]] then return to this page.
+* Your Web Server supports PHP and you know how to chmod
 <br><br>
 
 Start
@@ -64,18 +65,22 @@ For apache you need to create a .htaccess in your Dynmap folder(your webpath)
 Options FollowSymLinks -Indexes
 RewriteEngine On
 
-RewriteRule ^up/configuration$ dynmap_config.json [L]
-RewriteRule ^up/world/(.+)/(.*)$ dynmap_$1.json [L]
+RewriteRule ^up/configuration$ standalone/dynmap_config.json [L]
+RewriteRule ^up/world/(.+)/(.*)$ standalone/dynmap_$1.json [L]
+RewriteRule ^up/sendmessage$ standalone/sendmessage.php [L]
 ```
 
 For IIS(unconfirmed) have IIS import the following apace rules, it should be able to convert them.
 ```apache
-RewriteRule ^up/configuration$ dynmap_config.json [L]
-RewriteRule ^up/world/(.+)/(.*)$ dynmap_$1.json [L]
+RewriteRule ^up/configuration$ standalone/dynmap_config.json [L]
+RewriteRule ^up/world/(.+)/(.*)$ standalone/dynmap_$1.json [L]
+RewriteRule ^up/sendmessage$ standalone/sendmessage.php [L]
 ```
+
+Now you simply need to chmod the 'standalone' folder to 775 or 777, this is to allow sendmessage.php to create the jsonfile. This is needed because its your Web Server creating the file and not the minecraft server.
 
 Now refresh your browser. It should now display online players on *http://mywebserver/dynmap/*, keeping them up-to-date.
 
 <br>
 This is a list of features not yet working/implemented/workaround, for standalone servers. The reason is since there is no live communication between client <-> server work arounds have to be made such as reading/writing files.
-* Website -> Server Chat
+* None!
