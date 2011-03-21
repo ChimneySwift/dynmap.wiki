@@ -19,5 +19,5 @@ Alternatively use `ant` to compile the code. Note that the plugin requires Bukki
 * [[Setting up the Dynamic Map plugin under Linux]]
 * [[Setting up the Dynamic Map plugin under Windows]]
 * [[Setting up without the Internal Web Server(Advanced)]]
-* [[Configuration of worlds]]
+* [[Configuration]]
 * [[Commands]]
