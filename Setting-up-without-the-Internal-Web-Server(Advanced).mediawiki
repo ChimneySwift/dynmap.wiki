@@ -77,6 +77,13 @@ RewriteRule ^up/world/(.+)/(.*)$ standalone/dynmap_$1.json [L]
 RewriteRule ^up/sendmessage$ standalone/sendmessage.php [L]
 ```
 
+For Nginx, add this under the root of your dynmap's site config (Normally location /dynmap {} if using a subfolder, or just location / {} if using a subdomain
+```nginx
+rewrite ^/up/configuration$ /standalone/dynmap_config.json last;
+rewrite ^/up/world/(.+)/(.*)$ /standalone/dynmap_$1.json last;
+rewrite ^/up/sendmessage$ /standalone/sendmessage.php last;
+```
+
 Now you simply need to chmod the 'standalone' folder to 775 or 777, this is to allow sendmessage.php to create the jsonfile. This is needed because its your Web Server creating the file and not the minecraft server.
 
 Now refresh your browser. It should now display online players on *http://mywebserver/dynmap/*, keeping them up-to-date.
