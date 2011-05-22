@@ -16,7 +16,7 @@ You should now have the following file: `C:\Inetpub\wwwroot\dynmap\up.aspx`.
 
 ```yaml
 # The path where the tile-files are placed.
-tilespath: C:\Inetpub\wwwroot\dynmap\tile
+tilespath: C:\Inetpub\wwwroot\dynmap\tiles
 ```
 
 * Restart your Minecraft server.
