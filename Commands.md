@@ -21,4 +21,5 @@ Permissions-based access control is currently supported, and the following nodes
 * `dynmap.hide.self` - allows /dynmap hide (on self)
 * `dynmap.hide.others` - allows /dynmap hide <player>
 * `dynmap.fullrender` - allows /dynmap fullrender or /dynmap fullrender <world>
+* `dynmap.reload` - allows /dynmap reload
 
