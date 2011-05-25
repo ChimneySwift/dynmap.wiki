@@ -77,6 +77,10 @@ RewriteRule ^up/world/(.+)/(.*)$ standalone/dynmap_$1.json [L]
 RewriteRule ^up/sendmessage$ standalone/sendmessage.php [L]
 ```
 
+Open the properties for the server in IIS Manager and click MIME Types
+Click "New". Enter "JSON" for the extension and "application/json" for the MIME type
+
+
 For Nginx, add this under the root of your dynmap's site config (Normally location /dynmap {} if using a subfolder, or just location / {} if using a subdomain
 ```nginx
 rewrite ^/up/configuration$ /standalone/dynmap_config.json last;
