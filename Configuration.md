@@ -128,3 +128,5 @@ worlds:
   - name: alternative
 ```
 Here `world` and `nether` both use the `custom` template, but `alternative` will still use the `normal` template (since `alternative` has an normal environment in this example).
+
+As you can see above, for each map a certain colorscheme can be set. The colorschemes can be found in `plugins/dynmap/colorschemes/`, as seen here https://github.com/webbukkit/dynmap/tree/recommended/colorschemes. An overview of how these look like can be found here [[Color Schemes]].
