@@ -1,6 +1,6 @@
 Here we'll describe how the configuration is structured and how to edit the configuration.
 
-The configuration is inside `plugins/dynmap/configuration.txt` in YAML format. It has a hierarchical structure that is defined using indentation. The indentation in **the configuration may NOT contain any tabs**, only spaces. This also means that you need to be sure to put the correct number of spaces in front of configuration-lines.
+The configuration in the file `plugins/dynmap/configuration.txt` which is in YAML format. It has a hierarchical structure that is defined using indentation. The indentation in **the configuration may NOT contain any tabs**, only spaces. This also means that you need to be sure to put the correct number of spaces in front of configuration-lines.
 
 Just as a reference, you can view the default configuration here: https://github.com/webbukkit/dynmap/blob/recommended/configuration.txt.
 
