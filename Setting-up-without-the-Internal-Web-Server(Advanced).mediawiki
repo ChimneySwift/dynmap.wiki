@@ -1,38 +1,38 @@
-'''Due to the nature of this method all features of Dynmap may not yet be working. See The list at the bottom of the page.'''
+'''Due to the nature of this method, not all features of Dynmap may be working yet'''
 
 This page assumes
 
 * You are reasonably experienced with the standalone web server you are using.
 * You have the standalone web server and CraftBukkit running on the same machine.
-* You have knowledge of rewriting URLs for your system.
-* Dynamp is already setup for Craftbukkit if not follow a guide in the [[Wiki|https://github.com/FrozenCow/dynmap/wiki]] then return to this page.
-* Your Web Server supports PHP and you know how to chmod
-<br><br>
+* Your Web Server supports PHP.
+* If you are on Linux, you should know how to use the terminal and `chmod`.
 
-Start
-<br>
-* Modify your `minecraft_server/plugins/dynmap/configuration.txt`.
-** In your file find disable-webserver and jsonfile (there are 2) and set them to true.  
-** jsonfile-interval should be a lower value(atleast 1s or 25-50%) than your updaterate for the web.  
-*** This prevents the possibility of a client trying to update and receiving the same data more than once. Since the client simply reads a file it this is the only solution, since data update is not requested live on the spot.
+Change the following:
 ```yaml
-# Disables Webserver portion of Dynmap (Advanced users only)
-disable-webserver: true
-
-# Writes JSON to file in the webpath
-jsonfile: true
-
-# How often the json file gets written to(in seconds)
-jsonfile-interval: 1
-
-web:
-    # Handles the clientside updates differently only enable if using jsonfile
-    jsonfile: true
+  - class: org.dynmap.InternalClientUpdateComponent
+    sendhealth: true
+    allowwebchat: true
+    webchat-interval: 5
+  #- class: org.dynmap.JsonFileClientUpdateComponent
+  #  writeinterval: 1
+  #  sendhealth: true
+  #  allowwebchat: false
 ```
-<br>
-* You also need to modify your tilespath and webpath if you haven't already to point to your webserver.
 
+To:
+```yaml
+  #- class: org.dynmap.InternalClientUpdateComponent
+  #  sendhealth: true
+  #  allowwebchat: true
+  #  webchat-interval: 5
+  - class: org.dynmap.JsonFileClientUpdateComponent
+    writeinterval: 1
+    sendhealth: true
+    allowwebchat: false
+```
+To disable the internal updating mechanism and enable the json-file updating mechanism. This will write to the file `standalone/dynmap_world.json` in your web-path at an interval that is specified with `writeinterval`.
 
+Copy your files in `plugins/dynmap/web` to a directory of your webserver. Change configuration.txt so that it points with both `tilespath` and `webpath` to the paths where you placed the web-files.
 For *nix
 ```yaml
 # The path where the tile-files are placed.
@@ -42,7 +42,7 @@ tilespath: /path/to/web/server/dynmap/web/tiles
 webpath: /path/to/web/server/dynmap/web
 ```
 
-Or for windows
+Or for Windows
 ```yaml
 # The path where the tile-files are placed.
 tilespath: c:\\path\\to\\web\\server\\dynmap\\web\\tiles
@@ -50,48 +50,41 @@ tilespath: c:\\path\\to\\web\\server\\dynmap\\web\\tiles
 # The path where the web-files are located.
 webpath: c:\\path\\to\\web\\server\\dynmap\\web
 ```
-* Restart your Minecraft server.
-* Join your Minecraft server and place a few blocks (randomly) to trigger dynmap to generate tiles for your map.
-* If everything went alright, you should now find some new `.png` files in your tiles folder you set above.
-<br>
 
-Now all your web files for dynmap should be in their default forms. But at this point your maps is not working. We need to link the jsonfiles to the web files so it can find them.
-<br><br>
-
-For apache you need to create a .htaccess in your Dynmap folder(your webpath)
-```apache
-
-# Rewrite engine options
-Options FollowSymLinks -Indexes
-RewriteEngine On
-
-RewriteRule ^up/configuration$ standalone/dynmap_config.json [L]
-RewriteRule ^up/world/(.+)/(.*)$ standalone/dynmap_$1.json [L]
-RewriteRule ^up/sendmessage$ standalone/sendmessage.php [L]
+Now go to your web-directory and comment the internal server section in `config.js`, so that you have this:
+```yaml
+        // For internal server or proxying webserver.
+        //url : {
+        //        configuration : 'up/configuration',
+        //        update : 'up/world/{world}/{timestamp}',
+        //        sendmessage : 'up/sendmessage'
+        //},
+```
+Also uncomment the standalone (jsonfile) section, so that you have this:
+```yaml
+        // For standalone (jsonfile) webserver.
+        url: {
+        configuration: 'standalone/dynmap_config.json',
+        update: 'standalone/dynmap_{world}.json',
+        sendmessage: 'standalone/sendmessage.php'
+        },
 ```
 
-For IIS(unconfirmed) have IIS import the following apace rules, it should be able to convert them.
-```apache
-RewriteRule ^up/configuration$ standalone/dynmap_config.json [L]
-RewriteRule ^up/world/(.+)/(.*)$ standalone/dynmap_$1.json [L]
-RewriteRule ^up/sendmessage$ standalone/sendmessage.php [L]
-```
-
-Open the properties for the server in IIS Manager and click MIME Types
-Click "New". Enter "JSON" for the extension and "application/json" for the MIME type
-
-
-For Nginx, add this under the root of your dynmap's site config (Normally location /dynmap {} if using a subfolder, or just location / {} if using a subdomain
-```nginx
-rewrite ^/up/configuration$ /standalone/dynmap_config.json last;
-rewrite ^/up/world/(.+)/(.*)$ /standalone/dynmap_$1.json last;
-rewrite ^/up/sendmessage$ /standalone/sendmessage.php last;
-```
-
-Now you simply need to chmod the 'standalone' folder to 775 or 777, this is to allow sendmessage.php to create the jsonfile. This is needed because its your Web Server creating the file and not the minecraft server.
+Now *restart* your Minecraft server. Join your Minecraft server and place a few blocks (randomly) to trigger dynmap to generate tiles for your map.
+You can also type `dynmap fullrender worldname` in your server console to render the whole world with the name `worldname`.
 
 Now refresh your browser. It should now display online players on *http://mywebserver/dynmap/*, keeping them up-to-date.
 
-<br>
-This is a list of features not yet working/implemented/workaround, for standalone servers. The reason is since there is no live communication between client <-> server work arounds have to be made such as reading/writing files.
-* None!
+## Troubleshooting ##
+
+**If you don't see any tiles on the map**, check the tiles directory to see whether they get actually generated. If there are no tiles, it is likely that Minecraft does not have rights to write the tiles in the web-path directory your chose. Another possibility is that you have not filled in `tilespath` correctly.
+
+**If you don't see any players or don't see the players moving**, go to *http://mywebserver/standalone/dynmap_world.json* (where *world* is the name of your world). You should see some code and hitting refresh every few seconds should change that code (the servertime should be updated). If this file is not there or you don't see the file changing, you likely have filled in the wrong `webpath` in the configuration.
+
+In Linux, **if web-to-mc-chat does not work**, you also need to chmod the 'standalone' folder to 775 or 777:
+```bash
+$ chmod -R 775 standalone
+```
+This is to allow `sendmessage.php` to create the jsonfile. This is needed because its your Web Server creating the file and not the minecraft server.
+
+**If web-to-mc-chat does not work on IIS**, you likely need to install PHP.
