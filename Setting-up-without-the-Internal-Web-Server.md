@@ -4,7 +4,7 @@ This page assumes
 
 * You are reasonably experienced with the standalone web server you are using.
 * You have the standalone web server and CraftBukkit running on the same machine.
-* Your Web Server supports PHP.
+* Your Web Server supports PHP. (Only needed for web-to-Minecraft chat)
 * If you are on Linux, you should know how to use the terminal and `chmod`.
 
 Change the following:
