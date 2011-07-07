@@ -19,6 +19,6 @@ Alternatively use `ant` to compile the code. Note that the plugin requires Bukki
 * [[Setting up without the Internal Web Server]]
 * [[Setting up the Dynamic Map plugin under Linux]]
 * [[Setting up the Dynamic Map plugin under Windows]]
-* [[Setting-up-Dynmap-through-hosting-services]]
+* [[Setting up Dynmap through hosting services]]
 * [[Configuration]]
 * [[Commands]]
