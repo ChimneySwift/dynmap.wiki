@@ -1,0 +1,113 @@
+With their introduction in v0.20, the HDMap map type provides a new, more flexible, and (arguably) more complex means of defining and customizing the maps a user can define for their server.  Several details on how HDMaps are defined and structured are intended to offset the additional complexity - but it is important to understand the basic "theory of operations" behind an HDMap definition, in order to know what you need to do to get what you want out of your maps (and not have to work any harder than necessary to get it).
+
+## The Basics: How to add an HDMap to templates or worlds
+
+Defining an HDMap is, at the high level, the same as it is for the existing map type.  As with other maps, an HDMap definition is provided under the _maps:_ section of either a template (in either configuration.txt or one of the files in the templates/ directory) or in a world definition under the _worlds:_ section (in either **configuration.txt** or the **worlds.txt** file).  The following is a complete example of an HDMap definition:
+
+    maps:
+      - class: org.dynmap.hdmap.HDMap
+        name: myhdmap
+        title: "My HD Map"
+        prefix: hdm1
+        perspective: iso_S_90_lowres
+        shader: stdtexture
+        lighting: default
+
+As with all maps, an HDMap definition needs 3 basic parameters:
+
+- A _class:_ setting - this identifies the general type of map: for HDMaps, this is org.dynmap.hdmap.HDMap
+
+- A _name:_ setting - this is a unique name for the map (unique among the other maps on a given world).  This is used for identifying the map, including when selecting the map using the _defaultmap_ setting, or in the URL parameters.
+
+- A _prefix:_ setting - if not provided, the _name_ setting is used for this.  This is used as part of the file and directory names used for the map - so it also needs to be unique among the other -prefix- values for the other maps on a given world.
+
+Now, the settings specific to HDMaps are used to define three specific aspects of how a map is drawn:
+
+- What determines what we see in the scene?
+
+- How do we decide how to color what we see?
+
+- What effects do lighting have on the colors we see?
+
+With HDMaps, the answer to these three questions is determined by the next three settings:
+
+- The _perspective:_ setting provides the name of the perspective definition we use to show the map.  The perspective controls the type of projection (currently, only an isometric projection), the direction of view into the map (both angle from North, and angle from horizontal), and the scale of the view (how many pixels per block edge).
+
+- The _shader:_ setting provides the name of the shader definition we use to color the map - how we decide the color of what the -perspective- shows us.  This can include shaders that work with specific Minecraft Texture Packs, shaders that use the legacy colorschemes (like those used on the FlatMap and KzedMap definitions), shaders that present biome-based coloring, or shaders for cave rendering.
+
+- The _lighting:_ setting provides the name of the lighting definition we used to modify the colors of the map, based on lighting conditions.  This can include rendering shadows, rendering night views, or both night and day views.
+
+To simplify the configuration of these settings, Dynmap comes with a number of predefined perspectives, shaders, and lightings.  These definitions can be modified, if needed, or used as examples to allow creation of new definitions specific to a user's needs.
+
+### Predefined Perspectives
+
+There are quite a few predefined perspectives, which can be found in _perspectives.txt_.  The names of the predefined settings follow a strict naming pattern, to make it easier to tell which setting to use:
+
+_projection_ _ _direction_ _ _angle_ _ _scale_
+
+Where:
+
+- _projection_ is the type of viewpoint: currently, only **iso** (isometric) is supported.
+_direction_ is the direction of view: each of the 8 cardinal directions are supported (**N**, **NE**, **E**, **SE**, **S**, **SW**, **W**, **NW**)
+
+- _angle_ is the angle from horizontal of the view: **30** (30 degrees) and **60** (60 degrees) are supported for all cardinal directions, **90** (90 degrees - top-down) is defined for **N** (from North) and **S** (from South) view directions.
+
+- _scale_ is the scale of magnification or detail of the view: **lowres** corresponds to 4 pixels per block edge (about 2x the KzedMap resolution), **medres** corresponds to 8 pixels per block edge, and **hires** corresponds to 16 pixels per block edge.
+
+### Predefined shaders
+
+The predefined shader settings (which are found in **shaders.txt**) include the following:
+
+- **default** : the default shader, which uses the standard Minecraft Texture Pack for coloring maps
+
+- **defaultscheme** : this uses the 'default' colorscheme (as defined in **colorschemes/default.txt**) for coloring maps
+
+- **ovocean** : this uses the 'ovocean' colorscheme (as defined in **colorschemes/ovocean.txt**) for coloring maps
+
+- **flames** : this uses the 'flames' colorscheme (as defined in **colorschemes/flames.txt**) for coloring maps
+
+- **sk89q** : this uses the 'sk89q' colorscheme (as defined in **colorschemes/sk89q.txt**) for coloring maps
+
+- **biome** : this uses the biome types for coloring the maps
+
+- **temperature** : this uses the biome temperature data for coloring the maps
+
+- **rainfall** : this uses the biome rainfall/humidity data for coloring the maps
+
+- **no_transparency** : this uses the 'default' colorscheme (as defined in **colorschemes/default.txt**) for coloring maps, and disables all transparency processing (water, glass, leaves are solid)
+
+- **cave** : this renders the 'cave view' - showing the boundaries between non-air and air below the ground, color coded from green to blue, based on depth
+
+- **stdtexture** : this uses the standard Minecraft Texture pack (in **texturepack/standard/**) to color the maps
+
+- **stdtexture-nobiome** : this uses the standard Minecraft Texture pack (in **texturepack/standard/**) to color the maps, but disables biome-based shading of grass and leaves
+
+### Predefined lightings
+
+The predefined lighting configuration, which can be found in **lightings.txt**, include the following:
+
+- **default** : this is the default: no special processing, no shadows, full daylight
+
+- **shadows** : this uses full daylight, with shadow and emitted light processing enabled
+
+- **night** : this uses standard moon-light, with shadow and emitted light processing enabled
+
+- **brightnight** : this uses an extra bright moon-light (which makes unlit terrain more visible), with shadow and emitted light processing enabled
+
+- **nightandday** : this causes two sets of tiles to be rendered, one for daytime (corresponding to the **shadows** settings) and one for night (corresponding to the **night** settings), which will be automatically presented based on what the time of day is on the corresponding world
+
+- **brightnightandday** : this is the same as **nightandday**, except the night tile set is rendered using the same settings as **brightnight**.
+
+The choice of perspective has a VERY significant impact on both the ultimate size of the map rendered, and the quality of the rendered map.  Specifically, the -scale- will radically impact this: as each block on a map will be shown with more pixels, the number of tiles needed to render will go up as the -scale- goes up.  **lowres** maps will involve about 4x as many tiles as a KzedMap (since its about 2x the resolution horizontally and vertically - 2 x 2 = 4). **medres** is twice the resolution, so another 4x the number of tiles (or 16x from Kzed), **hires** is twice the resolution again - so 64x the KzedMap tile population!  -hires- maps look VERY nice, but be prepared for the initial -fullrender- of the map to take some time (hours to a day or more for larger maps).  Low view angles (the **30** degree angle) results in fewer tiles that take a bit more processing to render (a low view angle means more chunks of map needed to render a given tile - as the view cuts more -across- the map than a more vertical view does).  Other settings - -shader- and -lighting- have little to no impact on map size, and very small impacts on render time.
+
+### Customizing perspectives, shaders, and lightings
+
+For details on defining custom perspectives, shaders or lightings, see the following pages:
+
+[[Defining Custom Perspectives]]
+
+[[Defining Custom Shaders]]
+
+[[Defining Custom Lightings]]
+
+Once a custom perspective, shader or lighting is defined, maps can use them by name, the same as any of the predefined configurations.
