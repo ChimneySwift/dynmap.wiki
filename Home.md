@@ -21,4 +21,5 @@ Alternatively use `ant` to compile the code. Note that the plugin requires Bukki
 * [[Setting up the Dynamic Map plugin under Windows]]
 * [[Setting up Dynmap through hosting services]]
 * [[Configuration]]
+* [[HD Map Configuration]]
 * [[Commands]]
