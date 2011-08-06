@@ -54,6 +54,8 @@ _direction_ is the direction of view: each of the 8 cardinal directions are supp
 
 - _scale_ is the scale of magnification or detail of the view: **lowres** corresponds to 4 pixels per block edge (about 2x the KzedMap resolution), **medres** corresponds to 8 pixels per block edge, and **hires** corresponds to 16 pixels per block edge.
 
+[[Full List of Predefined Perspectives]]
+
 ### Predefined shaders
 
 The predefined shader settings (which are found in **shaders.txt**) include the following:
