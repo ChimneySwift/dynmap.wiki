@@ -9,6 +9,7 @@ The configuration consists of 4 parts in the following order: components, global
 # How often a tile gets rendered (in seconds).
 renderinterval: 1
 ```
+**Note:** As of v0.20, the default configuration.txt file has been split, with the _templates:_ section being moved to the **templates/** directory and the _worlds:_ section being moved to the **worlds.txt** file.  Users are NOT required to change their existing configuration.txt - templates or worlds defined in configuration.txt are still processed, and templates found there supersede those of the same name from the templates/ directory.  It is recommended the existing users, at their convenience, move their _worlds:_ section (if they have one defined) from **configuration.txt** to **worlds.txt**, to prevent future impacts on that configuration due to future updates of **configuration.txt**.  Likewise, it is suggested that existing users move their _templates:_ section from **configuration.txt** to a new file, **templates/custom-templates.txt**.
 
 ## Components ##
 
