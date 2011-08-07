@@ -2,7 +2,7 @@ Here we'll describe how the configuration is structured and how to edit the conf
 
 The configuration in the file `plugins/dynmap/configuration.txt` which is in YAML format. It has a hierarchical structure that is defined using indentation. The indentation in **the configuration may NOT contain any tabs**, only spaces. This also means that you need to be sure to put the correct number of spaces in front of configuration-lines.
 
-Just as a reference, you can view the default configuration here: https://github.com/webbukkit/dynmap/blob/recommended/configuration.txt.
+Just as a reference, you can view the default configuration here: https://github.com/webbukkit/dynmap/blob/recommended/src/main/resources/configuration.txt.
 
 The configuration consists of 4 parts in the following order: components, global settings, world-templates and worlds. The global settings change behaviour of the rendering and the (internal) webserver of Dynmap. It should be obvious how these work. An example of a global setting is:
 ```yaml
