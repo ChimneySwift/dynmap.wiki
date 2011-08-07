@@ -1,3 +1,5 @@
+Custom shader definitions can be made by modifying the standard shader definitions, found in **shaders.txt**, or by adding new or updated definitions to the **custom-shaders.txt** file (the preferred method).
+
 There are currently three basic classes of shaders, any of which can be used to define a custom shader:
 
 - **org.dynmap.hdmap.DefaultHDShader** - this shader supports the equivalents of the FlatMap and KzedMap color models, including the use of colorschemes, and various biome-based coloring
