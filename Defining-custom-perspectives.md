@@ -1,5 +1,7 @@
 If the standard, predefined perspectives are not suitable for a user's needs, custom perspectives can be defined.  With custom perspectives, a user is free to utilize the full flexibility and capabilities of the rendering engine.
 
+Custom perspective definitions can be made by modifying the standard perspective definitions, found in **perspectives.txt**, or by adding new or updated definitions to the **custom-perspectives.txt** file (the preferred method).
+
 At present, only one class of perspective is supported: the IsoHDPerspective class.  This class defines an isometric viewpoint, with full control of the direction of view, angle of view, and scale of view.  The definition of a perspective is structured as follows:
 
     perspectives:
