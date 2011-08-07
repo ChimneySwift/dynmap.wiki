@@ -1,3 +1,5 @@
+Custom lighting definitions can be made by modifying the standard lighting definitions, found in **lightings.txt**, or by adding new or updated definitions to the **custom-lightings.txt** file (the preferred method).
+
 There are currently two type of lighting classes - the DefaultHDLighting class and the ShadowHDLighting class.  
 
 The DefaultHDLighting class does not modify the color data from the shader - yielding the equivalent of full daylight with no shadows - and has no configurable settings.
