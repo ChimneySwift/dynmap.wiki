@@ -55,11 +55,23 @@ The same method can be used to enable already disabled components.
 
 ## Worlds and templates ##
 
-In the configuration you'll also see a worlds section. Since 0.17 this section can be left empty: Dynmap will automatically show all worlds in its map.
+In the configuration you'll also see a worlds section (since 0.20, this is found in the **worlds.txt** file; previously, it was found near the bottom of the **configuration,txt** file). This section can be left empty - Dynmap will automatically find all worlds defined for a server, and provide them with a default map configuration, based on using **templates**, as defined in the _templates:_ section.  Since 0.20, the templates definitions have been moved from **configuration.txt** into separate files found in the **templates/** directory, but otherwise function as they have previously.
 
-This is where the templates come into play. By default there are two templates: normal and nether. The template that is chosen by default for a certain world depends on the environment of the world. Look for the individual properties of the templates to see what is possible to change.
+### Templates
+By default there are three templates: normal, nether and skylands. The template that is chosen for a certain world depends on the environment of the world - **normal** for normal worlds, **nether** for nether worlds, **skylands** for skyland worlds.  As of 0.20, these definitions are found in files under the **templates/** directory, with filenames corresponding to the template's name: **templates/normal.txt**, **templates/nether.txt**, and **templates/skylands.txt**, respectively.
 
-Next to the templates we also have a worlds section in the configuration. Here we can specify options for each individual world. We'll describe the uses by examples.
+In 0.20, the names of the templates chosen can be modified by using the _deftemplatesuffix_ setting in configuration.txt.  If defined, the name of the template used for a world with a given environment will have a hyphen followed by the value of the _deftemplatesuffix_ setting added: so, setting _deftemplatessuffix_ to **hires** causes the template **normal-hires** to be used for normal worlds, **nether-hires** to be used for nether worlds, and **skylands-hires** to be used for skylands worlds.  This allows dynmap (and other users) to supply matched "sets" of templates, with a common suffix, that can be easily selected using the _deftemplatessuffix_ setting.  In 0.20, 3 sets of templates are provided: 
+
+- the default (**normal**,**nether**,**skylands**)
+
+- **lowres** template set (**normal-lowres**, **nether-lowres**, **skylands-lowres** - which provide HD maps with the 'lowres' resolution - about 2x the default maps)
+
+- **hires** template set (**normal-hires**, **nether-hires**, **skylands-hires** - which provide HD surface maps with the 'hires' resolution - about 8x the default maps - and 'lowres' versions of the flat and cave maps)
+
+In all cases, the template definition can be found in the file under the **templates/** directory with the corresponding name, plus **.txt** (e.g. **normal-hires** is found in **templates/normal-hires.txt**).
+
+### Worlds
+Next to the templates we also have a worlds section in the configuration.  As of 0.20, the preferred location for this section is the **worlds.txt** file.  Here we can specify options for each individual world. We'll describe the uses by examples.
 
 Basically each world has a few default values. `title` is set to the name of the world, `template` is set to the environment of the world and `enabled` is by default true (the meaning of these values are explained below). The template of the world can override these values, but the properties in the world-section can in turn override the values of the template.
 
@@ -110,10 +122,10 @@ If you want to **change some of the properties for one specific world**, you can
 ```
 This will, for this particular world, set the center of the world to (100,64,0) and shows only flatmap in the sidebar.
 
-Finally if you have **multiple worlds that have the same configuration in common**, you can add a template to the `templates:` section and specify for those worlds in particular the name of that template.
+Finally if you have **multiple worlds that have the same configuration in common**, you can add a template to the `templates:` section (or, better yet, as a custom template file under the **templates** directory) and specify for those worlds in particular the name of that template.
 ```yaml
 templates:
-  custom:
+  mycustomtemplate:
     enabled: true
     maps:
       - class: org.dynmap.flat.FlatMap
@@ -124,11 +136,13 @@ templates:
 ...
 worlds:
   - name: world
-    template: custom
+    template: mycustomtemplate
   - name: nether
-    template: custom
+    template: mycustomtemplate
   - name: alternative
 ```
-Here `world` and `nether` both use the `custom` template, but `alternative` will still use the `normal` template (since `alternative` has an normal environment in this example).
+Here `world` and `nether` both use the `mycustomtemplate` template, but `alternative` will still use the `normal` template (since `alternative` has an normal environment in this example).
 
-As you can see above, for each map a certain colorscheme can be set. The colorschemes can be found in `plugins/dynmap/colorschemes/`, as seen here https://github.com/webbukkit/dynmap/tree/recommended/colorschemes. An overview of how these look like can be found here [[Color Schemes]].
+As you can see above, for each FlatMap or KzedMap map, a certain colorscheme can be set. The colorschemes can be found in `plugins/dynmap/colorschemes/`, as seen here https://github.com/webbukkit/dynmap/tree/recommended/colorschemes. An overview of how these look like can be found here [[Color Schemes]].
+
+As of 0.20, a new type of map definition has been provided - the HDMap.  This map type, besides supporting higher resolution map rendering and use of texture packs, also supports all existing FlatMap and KzedMap features, but with more flexibility (allowing customized direction of view, angle of view, scale, etc).  For details on configuring HDMaps, see [[HD Map Configuration]].
