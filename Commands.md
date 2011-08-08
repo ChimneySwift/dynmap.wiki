@@ -9,7 +9,9 @@
 ## Rendering ##
 
 * `/dynmap render`: renders one tile of the map where you are standing.
-* `/dynmap fullrender`: (attempts) to render the entire world from your location. For many servers this command will result in OutOfMemory-errors, since unloading parts of the world will not correctly work with Minecraft/CraftBukkit. Restart your server and try from somewhere else. (only available for ops)
+* `/dynmap fullrender`: Attempts to render the entire world from your location (or from 0,64,0, if issued from the server console). 
+* `/dynmap radiusrender radius`: attempts to render at least a `radius` block area, centered on your current location.
+* `/dynmap cancelrender world`: cancels any active fullrender or radiusrender on the given world.
 
 ## Statistics ##
 
@@ -28,6 +30,8 @@ Permissions-based access control is currently supported, and the following nodes
 * `dynmap.hide.self` - allows /dynmap hide (on self)
 * `dynmap.hide.others` - allows /dynmap hide <player>
 * `dynmap.fullrender` - allows /dynmap fullrender or /dynmap fullrender <world>
+* `dynmap.radiusrender` - allows /dynmap radiusrender
+* `dynmap.cancelrender` - allows /dynmap cancelrender <world>
 * `dynmap.reload` - allows /dynmap reload
 * `dynmap.stats` - allows /dynmap stats or /dynmap stats <world>
 * `dynmap.resetstats` - allows /dynmap resetstats or /dynmap resetstats <world>
