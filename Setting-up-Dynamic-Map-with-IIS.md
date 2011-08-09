@@ -14,10 +14,8 @@ You should now have the following file: `C:\Inetpub\wwwroot\dynmap\up.aspx`.
 
 * Go to `minecraft_server/plugins/dynmap/configuration.txt` and make sure you have the property `tilespath` set to `C:\Inetpub\wwwroot\dynmap\tiles\`:
 
-```yaml
-# The path where the tile-files are placed.
-tilespath: C:\Inetpub\wwwroot\dynmap\tiles
-```
+    # The path where the tile-files are placed.
+    tilespath: C:\Inetpub\wwwroot\dynmap\tiles
 
 * Restart your Minecraft server.
 * Join your Minecraft server and place a few blocks (randomly) to trigger dynmap to generate tiles for your map.
@@ -25,23 +23,22 @@ tilespath: C:\Inetpub\wwwroot\dynmap\tiles
 If everything went alright, you should now find some new `.png` files in `C:\Inetpub\wwwroot\dynmap\tiles\`. You can also go to *http://yourwebserver/dynmap/* in your browser. It should display the map, but also display an error not being able to update (player locations and map changes).
 
 Open up `C:\Inetpub\wwwroot\dynmap\config.js` in Notepad and uncomment the following section below the line 'For proxying webserver through aspx.':
-```js
+
         // For proxying webserver through aspx.
         url: {
         configuration: 'up.aspx?path=configuration',
         update: 'up.aspx?path=world/{world}/?{timestamp}',
         sendmessage: 'up.aspx?path=sendmessage'
         },
-```
+
 Also make sure to comment the section in the top of `config.js`:
-```js
+
         // For internal server or proxying webserver.
         //url : {
         //      configuration : 'up/configuration',
         //      update : 'up/world/{world}/{timestamp}',
         //      sendmessage : 'up/sendmessage'
         //},
-```
 
 Now refresh your browser. It should now display online players on *http://mywebserver/dynmap/*, keeping them up-to-date.
 
