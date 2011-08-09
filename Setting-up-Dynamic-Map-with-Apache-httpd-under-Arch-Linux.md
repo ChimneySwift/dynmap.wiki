@@ -9,11 +9,10 @@ This example shows how to put dynmap on your apache webserver in *http://mywebse
 * Copy the contents of the `web` directory found in the zip to `/srv/http/dynmap/`.
 
 In `/etc/httpd/conf/httpd.conf`, make sure you have the following (uncommented) lines. Note that they don't have to be adjacent:
-```apache
-    LoadModule proxy_module modules/mod_proxy.so
-    LoadModule proxy_http_module modules/mod_proxy_http.so
-    LoadModule rewrite_module modules/mod_rewrite.so
-```
+
+        LoadModule proxy_module modules/mod_proxy.so
+        LoadModule proxy_http_module modules/mod_proxy_http.so
+        LoadModule rewrite_module modules/mod_rewrite.so
 
 Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do this, add the following to the end of your `/etc/httpd/conf/httpd.conf`:
 
