@@ -64,6 +64,7 @@ The same method can be used to enable already disabled components.
 
 In the configuration you'll also see a worlds section (since 0.20, this is found in the **worlds.txt** file; previously, it was found near the bottom of the **configuration,txt** file). This section can be left empty - Dynmap will automatically find all worlds defined for a server, and provide them with a default map configuration, based on using **templates**, as defined in the _templates:_ section.  Since 0.20, the templates definitions have been moved from **configuration.txt** into separate files found in the **templates/** directory, but otherwise function as they have previously.
 
+For a comprehensive description of all world settings, see [[World And Template Settings]].
 ### Templates
 
 By default there are three templates: normal, nether and skylands. The template that is chosen for a certain world depends on the environment of the world - **normal** for normal worlds, **nether** for nether worlds, **skylands** for skyland worlds.  As of 0.20, these definitions are found in files under the **templates/** directory, with filenames corresponding to the template's name: **templates/normal.txt**, **templates/nether.txt**, and **templates/skylands.txt**, respectively.
