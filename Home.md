@@ -22,5 +22,6 @@ Alternatively use `ant` to compile the code. Note that the plugin requires Bukki
 * [[Setting up Dynmap through hosting services]]
 * [[Configuration]]
     + [[Component Configuration]]
-* [[HD Map Configuration]]
+    + [[World and Template Settings]]
+    + [[HD Map Configuration]]
 * [[Commands]]
