@@ -316,7 +316,7 @@ The parameters for this component are the same as those of the WorldGuard Region
 
 * _groupstyle_ : This works like the _customstyle_ attribute, but applies to the group of subareas under the residence with the given name.  That is, to tailor the display style for the subareas of residence XYZ, add a section named _XYZ_ under _groupstyle_ and set its attributes to the appropriate colors.  Put another way, _customstyle_ tailors the attributes of a specific region, while _groupstyle_ tailors the attributes of the children of that region.
 
-** Towny Region Component
+## Towny Region Component
 
 The Towny Region Component is also very similar in function to the WorldGuard Region Component.  As with Residence, most of the settings are common.  With the Towny Component, all regions refer to towns, while region groups refer to nations.  The component is defined by the following set of lines in the _components_ section:
 
