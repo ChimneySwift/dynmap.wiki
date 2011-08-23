@@ -60,6 +60,8 @@ Be sure to have still the correct number of spaces in front of the `#`.
 After saving the configuration, reloading Dynmap and refreshing the browser, chat balloons won't pop up anymore.
 The same method can be used to enable already disabled components.
 
+For details on all components, and their settings, see [[Component Configuration]].
+
 ## Worlds and templates ##
 
 In the configuration you'll also see a worlds section (since 0.20, this is found in the **worlds.txt** file; previously, it was found near the bottom of the **configuration,txt** file). This section can be left empty - Dynmap will automatically find all worlds defined for a server, and provide them with a default map configuration, based on using **templates**, as defined in the _templates:_ section.  Since 0.20, the templates definitions have been moved from **configuration.txt** into separate files found in the **templates/** directory, but otherwise function as they have previously.
