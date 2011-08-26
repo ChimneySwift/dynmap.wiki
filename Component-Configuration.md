@@ -218,6 +218,7 @@ This component supports the display of regions defined in the WorldGuard plugin,
          customstyle:
            homebase:
              strokeColor: "#00FF00"
+         hidebydefault: false
 
 The settings for this component include the following:
 
@@ -271,6 +272,8 @@ The settings for this component include the following:
 
 * _customstyle_ : this optional parameter, if defined, allows the _regionstyle_ attributes used for specific regions to be overridden.  The sections under the _customstyle_ correspond to the name of the region to be customized, and the attributes within that section are the style settings (_strokeColor_, _strokeOpacity_, _strokeWeight_, _fillColor_, _fillOpacity_) that will be used in place of the defaults from the _regionstyle_ setting.
 
+* _hidebydefault_ : this optional parameter, if defined and set to true, changes the default visibility state for the map layer with the region information to be hidden.  The layer can still be made visible with the layer control on the web client UI.
+
 ## Residence Regions Component
 
 The Residence Regions Component functions in a very similar fashion to the WorldGuard component, and shares many of the same settings.  The component supports the display of Residences and the first level of subareas within those residences.  The Residence component is defined by the following lines in the _components_ section:
@@ -301,6 +304,7 @@ The Residence Regions Component functions in a very similar fashion to the World
          groupstyle:
            homebase:
              strokeColor: "#007F00"
+         hidebydefault: false
 
 The parameters for this component are the same as those of the WorldGuard Regions Component, with the following differences and additions:
 
@@ -343,6 +347,7 @@ The Towny Region Component is also very similar in function to the WorldGuard Re
         groupstyle:
            MyNation:
              strokeColor: "#007F00"
+        hidebydefault: false
 
 The settings for this component are common with the WorldGuard Region Component, with the following exceptions and additions:
 
