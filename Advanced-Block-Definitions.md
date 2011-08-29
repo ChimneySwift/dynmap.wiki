@@ -18,7 +18,7 @@ Where:
 
 * _id_ defines the block ID of the block being modeled.  There must be at least one _id=N_ attribute, but there may be as many as are needed (different block often share the same shaped model).
 
-* _data_ defines the value of the block data for the block being modeled.  There must be at least one _data=D_ attribute, where _D_ can be '*' (meaning all data values - 0-15) or any value from 0 to 15.  There can be as many as are needed.
+* _data_ defines the value of the block data for the block being modeled.  There must be at least one _data=D_ attribute, where _D_ can be '*' (meaning all data values - 0-15) or any value from 0 to 15.  There can be as many as are needed.  Note: for certain, special case block types, an additional data value (called the _render data_) is generated and used in preference to the normal _data_ value.  Currently, the special case blocks are those where the block ID and data are insufficient to select the model - chests, redstone wire, and fences.
 
 * _scale_ defines the scale of the grid of 'sub-blocks' composing the volume of the block.  A scale of X implies that the model for the block is being described relative to an X by X by X grid of cells.  X must be at least 2.  
 
@@ -128,3 +128,6 @@ The _textureval_ can also have a modifier function applied by adding one of the 
 
     + 12000 : the texture is transparent when it represents an interior surface next to another block of the same type (interior of glass or water, for example)
 
+For the special case blocks that have _render data_ generated, an additional attribute can be defined:
+
+* _userenderdata_ : if defined and set to _true_, the generated _render data_ value for the block is used for selecting the matching textures, instead of the block data value.  At present, this is only applicable to the redstone wire, chest, and fence blocks (and is only used by the first two).
