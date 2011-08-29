@@ -86,7 +86,7 @@ Where:
 
     + _allfaces_ - all faces of the block (all sides, plus top and bottom)
 
-The _textureval_ defines the resource used for the face.  Defined values include:
+* _textureval_ defines the resource used for the face.  Defined values include:
 
     + 0 to 255 : The index of the patch within terrain.png, with 0 being the first texture on the first row, 16 being the first on the second row, etc.
 
@@ -104,7 +104,7 @@ The _textureval_ defines the resource used for the face.  Defined values include
 
     + 262 : the texture for the side of a piston that is extended (build from piston block side)
 
-The _textureval_ can also have a modifier function applied by adding one of the following values to the value encoded:
+* _textureval_ can also have a modifier function applied by adding one of the following values to the value encoded:
 
     + 1000 : the texture should be tinted using the biome-based coloring from misc/grasscolor.png
 
