@@ -129,3 +129,22 @@ HDMaps support a number of additional, optional settings, that allow more contro
 - _backgroundnight_ : this setting provides a color value for the background of the map during nighttime - it overrides the _background_ setting, if defined, when nighttime maps are shown.  Formatting is CSS style: #rrggbb.  Only applicable to night-and-day type maps.
 
 - _mapzoomin_ : this setting controls the number of zoom-in steps offered for the map beyond the 'native' resolution of the map.  These zoom levels stretch the map without showing more map data - the same pixels are shown larger (2x bigger for one step, 4x for two steps, 8x for three steps, etc).  By default, the value is 2 (allowing 2 extra zoom ins, corresponding to 2x and 4x).
+
+- _image-format_ : this setting controls the format of the tiles generated for the map.  The default is PNG, which is a lossless compression format that maximizes quality, but can yield large files that use significant bandwidth.  JPG is a lossy compression option that can trade quality for file size.  At very high quality levels, JPG will still tend to be significantly smaller than PNG - 2x is common - with little loss of quality.  Lower quality levels can still yield very good map quality and MUCH lower file sizes (6x-10x).  The supported values are:
+
+    + _png_ : lossless (but potentially big) PNG (this is the default)
+
+    + _jpg_ : good quality JPG (85% quality) - same as jpg-q85
+
+    + _jpg-q75_ : fair quality JPG (75% quality)
+
+    + _jpg-q80_ : fair quality JPG (80% quality)
+
+    + _jpg-q85_ : good quality JPG (85% quality)
+
+    + _jpg-q90_ : good quality JPG (90% quality)
+
+    + _jpg-q95_ : very good quality JPG (95% quality)
+
+    + _jpg-q100_ : very good quality JPG (100% quality)
+
