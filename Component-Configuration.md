@@ -357,3 +357,32 @@ The settings for this component are common with the WorldGuard Region Component,
 * _name_ : this must be _Towny_
 
 * _groupstyle_ : This works like the _customstyle_ attribute, but applies to all the towns that are members of the nation with the given name.  That is, to tailor the display style for all the towns of nation XYZ, add a section named _XYZ_ under _groupstyle_ and set its attributes to the appropriate colors.  Put another way, _customstyle_ tailors the attributes of a specific town, while _groupstyle_ tailors the attributes of all the towns of a given nation.  If both apply to a given town, _customstyle_ has priority over _groupstyle_.
+
+## Factions Region Component
+
+The Factions Region Component is also very similar in function to the WorldGuard Region Component.  As with Towny, most of the settings are common.  With the Factions Component, all regions refer to factions, including 'War Zone' and 'Safe Zone'.  The component is defined by the following set of lines in the _components_ section:
+
+       - class: org.dynmap.regions.RegionsComponent
+         type: regions
+         name: Factions
+         use3dregions: false
+         infowindow: '<div class="infowindow"><span style="font-size:120%;">%regionname%</span><br />Flags<br /><span style="font-weight:bold;">%flags%</span></div>'
+         regionstyle:
+           strokeColor: "#FF0000"
+           strokeOpacity: 0.8
+           strokeWeight: 3
+           fillColor: "#FF0000"
+           fillOpacity: 0.35
+         visibleregions:
+           - faction1
+           - faction2
+         hiddenregions:
+           - hiddenfaction
+        customstyle:
+           faction1:
+             strokeColor: "#00FF00"
+        hidebydefault: false
+
+The settings for this component are common with the WorldGuard Region Component, with the following exceptions and additions:
+
+* _name_ : this must be _Factions_
