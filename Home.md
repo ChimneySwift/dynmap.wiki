@@ -26,3 +26,4 @@ Alternatively use `ant` to compile the code. Note that the plugin requires Bukki
     + [[World and Template Settings]]
     + [[HD Map Configuration]]
 * [[Commands]]
+* [[Advanced Block Definitions]]
