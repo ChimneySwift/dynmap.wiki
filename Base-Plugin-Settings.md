@@ -52,6 +52,12 @@ The core settings defined include the following:
 
 * _max-sessions_ : this setting, an integer, sets the limit on the number of concurrent sessions that the internal web server will allow to be active (limiting the resources used by the sessions and threads associated with those sessions).  Default value is 30.
 
+* _http-response-headers_ : this setting, a set of attribute/value pairs, provides a way to have the internal web server include custom header values in all HTTP responses.  The values under the attribute are formatted with the header field ID as the attribute ID, and the value of the header field as the string value of the attribute.  For example:
+
+    http-response-headers:
+        Access-Control-Allow-Origin: "http://mydomain.com"
+        X-Another-Header: "Another Header Value"
+
 * _disable-webserver_ : if set to _true_, the internal web server is disabled (this requires using an external web server, and the JSONFileClientUpdateComponent).  Other configuration options require this setting to be _false_.
 
 * _allow-symlinks_ : if set to _true_, the directories under _webpath_ or _tilespath_ are allowed to contain symbolic links.  If _false_, the internal web server will not follow symbolic links (this is a recommended practice that is followed by nearly all external web servers).
