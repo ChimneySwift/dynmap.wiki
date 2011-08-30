@@ -68,7 +68,7 @@ The core settings defined include the following:
 
 * _showplayerfacesinmenu_ : this setting, a boolean, is used to control whether to show online players in the tray meny on the web clients.  Default is to show the players (true).
 
-* _sidebaropened_ : this setting, a boolean, is used to optionally pin the sidebar menu open by default (true).  Default is false.
+* _sidebaropened_ : this setting, a string, is used to optionally pin the sidebar menu permanently open ('true'), pinned by default ('pinned') or closed by default ('false').  Default is false.
 
 * _joinmessage_ : this setting, a string, is used to control the message reported in web chat when a player logs in to the server.  The substitution macro, %playername%, is used to provide the player's name.
 
