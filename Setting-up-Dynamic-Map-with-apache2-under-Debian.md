@@ -14,7 +14,7 @@ First, we need to enable the modules we need. Type in bash:
     sudo a2enmod rewrite proxy_http
 ```
 
-Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do this, make sure you have the following at the end of `/etc/apache2/sites-available/default`:
+Next, we must 'redirect' `/dynmap/up/` and `/dynmap/standalone` to dynmap's internal webserver. To do this, make sure you have the following at the end of `/etc/apache2/sites-available/default`:
 
 ```apache
     ...
@@ -22,6 +22,7 @@ Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do thi
     
         RewriteEngine on
         RewriteRule /dynmap/up/(.*) http://localhost:8123/up/$1 [P,L]
+        RewriteRule /dynmap/standalone/(.*) http://localhost:8123/standalone/$1 [P,L]
     </VirtualHost>
     
     <Directory /opt/minecraft_server/plugins/dynmap/web/tiles/>
