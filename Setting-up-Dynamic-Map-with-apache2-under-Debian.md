@@ -14,7 +14,7 @@ First, we need to enable the modules we need. Type in bash:
     sudo a2enmod rewrite proxy_http
 ```
 
-Next, we must 'redirect' `/dynmap/up/` and `/dynmap/standalone` to dynmap's internal webserver. To do this, make sure you have the following at the end of `/etc/apache2/sites-available/default`:
+Next, we must 'redirect' `/dynmap/up/` and `/dynmap/standalone/` to dynmap's internal webserver. To do this, make sure you have the following at the end of `/etc/apache2/sites-available/default`:
 
 ```apache
     ...
