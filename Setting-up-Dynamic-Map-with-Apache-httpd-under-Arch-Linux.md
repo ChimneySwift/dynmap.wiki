@@ -14,7 +14,7 @@ In `/etc/httpd/conf/httpd.conf`, make sure you have the following (uncommented) 
         LoadModule proxy_http_module modules/mod_proxy_http.so
         LoadModule rewrite_module modules/mod_rewrite.so
 
-Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do this, add the following to the end of your `/etc/httpd/conf/httpd.conf`:
+Next, we must 'redirect' `/dynmap/up/` and `/dynmap/standalone` to dynmap's internal webserver. To do this, add the following to the end of your `/etc/httpd/conf/httpd.conf`:
 
 ```apache
     ...
@@ -22,6 +22,7 @@ Next, we must 'redirect' `/dynmap/up/` to dynmap's internal webserver. To do thi
 
     RewriteEngine on
     RewriteRule /dynmap/up/(.*) http://localhost:8123/up/$1 [P,L]
+    RewriteRule /dynmap/standalone/(.*) http://localhost:8123/standalone/$1 [P,L]
 
     <Directory /opt/minecraft_server/plugins/dynmap/web/tiles/>
         Order allow,deny
