@@ -35,6 +35,11 @@ These commands are only available if the Markers Component has been enabled (v0.
 * `/dmarker delete id:<id>` : deletes the marker with the given ID
 * `/dmarker list` : lists the attributes of all the defined markers
 * `/dmarker icons` : lists the attributes of all the icons defined for use by markers
+* `/dmarker addset <label>` : add new marker set with given label (ID = label)
+* `/dmarker addset id:<id> <label> : add new marker set with given ID and label
+* `/dmarker deleteset <label>` : delete marker set with given label
+* `/dmarker deleteset id:<id> : delete marker set with given ID
+* `/dmarker listsets` : list all markers
 
 ## Permissions ##
 
@@ -57,3 +62,6 @@ Permissions-based access control is currently supported, and the following nodes
 * `dynmap.marker.delete` - allows /dmarker delete
 * `dynmap.marker.list` - allows /dmarker list
 * `dynmap.marker.icons` - allows /dmarker icons
+* `dynmap.marker.addset` - allows /dmarker addset
+* `dynmap.marker.deleteset` - allows /dmarker deleteset
+* `dynmap.marker.listsets` - allows /dmarker listsets
