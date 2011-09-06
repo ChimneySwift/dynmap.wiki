@@ -148,3 +148,4 @@ HDMaps support a number of additional, optional settings, that allow more contro
 
     + _jpg-q100_ : very good quality JPG (100% quality)
 
+Note: As JPEG does not support transparency, the background color for the tiles is rendered into the tiles (particularly for pixels that pass through the scene to the background).  If the _backgroundday_ or _backgroundnight_ colors are changed, all tiles will need to be rerendered.  Also, if the day and night colors are not the same, a _night-and-day_ enabled lighting option (e.g. the _nightandday_ or _brightnightandday_ lightings) must be used to generate the two tile sets needed (each with the corresponding night and day backgrounds).
