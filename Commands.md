@@ -40,7 +40,7 @@ These commands are only available if the Markers Component has been enabled (v0.
 * `/dmarker deleteset <label>` : delete marker set with given label
 * `/dmarker deleteset id:<id> : delete marker set with given ID
 * `/dmarker listsets` : list all markers
-* `/dmarker addicon id:<id> <label> file:"filename" : Install new icon, with given ID and label, and using given file (path is handled relative to MC server directory, and file contents are copied).
+* `/dmarker addicon id:<id> <label> file:"filename"` : Install new icon, with given ID and label, and using given file (path is handled relative to MC server directory, and file contents are copied).
 
 ## Permissions ##
 
