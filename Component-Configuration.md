@@ -59,7 +59,7 @@ The definitions of the attributes are the same as the corresponding attributes i
 This component, added in v0.22, provides built-in support for map markers, both through the /dmarker commands and through an API published for use by other plugins.  The component is configured via the following lines in the _components_ section:
 
       - class: org.dynmap.MarkersComponent
-        type: Markers
+        type: markers
         showlabel: false
         enablesigns: false
         showspawn: false
