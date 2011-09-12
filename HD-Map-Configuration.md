@@ -2,7 +2,7 @@ With their introduction in v0.20, the HDMap map type provides a new, more flexib
 
 ## Getting Started Quickly: Enabling the default HD templates
 
-Dynmap includes 3 sets of templates, each defining a set of map definitions for the various types of worlds (normal, nether, and skylands).  To select between the three template sets, edit the _configuration.txt_ file, and change the setting of the _deftemplatesuffix_ setting (found near the top of the default _configuration.txt_ file).  The currently defined values for this setting include:
+Dynmap includes 3 sets of templates, each providing map definitions for the various types of worlds (normal, nether, and skylands).  To select between the three template sets, edit the _configuration.txt_ file, and change the setting of the _deftemplatesuffix_ setting (found near the top of the default _configuration.txt_ file).  The currently defined values for this setting include:
 
 * _deftemplatesuffix: ""_ : This is the default, and causes dynmap to use the 'classic' default templates - these are low resolution and very quick to render, but are far from the most attractive maps.  The template files used for this mode are _templates/normal.txt_, _templates/nether.txt_, and _templates/skylands.txt_.
 
