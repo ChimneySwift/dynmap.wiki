@@ -1,5 +1,17 @@
 With their introduction in v0.20, the HDMap map type provides a new, more flexible, and (arguably) more complex means of defining and customizing the maps a user can make available on their server.  Several details on how HDMaps are defined and structured are intended to offset the additional complexity - but it is important to understand the basic "theory of operations" behind an HDMap definition, in order to know what you need to do to get what you want out of your maps (and not have to work any harder than necessary to get it).
 
+## Getting Started Quickly: Enabling the default HD templates
+
+Dynmap includes 3 sets of templates, each defining a set of map definitions for the various types of worlds (normal, nether, and skylands).  To select between the three template sets, edit the _configuration.txt_ file, and change the setting of the _deftemplatesuffix_ setting (found near the top of the default _configuration.txt_ file).  The currently defined values for this setting include:
+
+* _deftemplatesuffix:_ : This is the default, and causes dynmap to use the 'classic' default templates - these are low resolution and very quick to render, but are far from the most attractive maps.  The template files used for this mode are _templates/normal.txt_, _templates/nether.txt_, and _templates/skylands.txt_.
+
+* _deftemplatesuffix: lowres_ : this selects the "low-res" HD maps.  These maps are similar to the 'classic' defaults (a surface map, an isometric view from the south-east, and a cave map), but they are rendered using the HD renderer with about 2-3x the resolution of the "classic" maps.  Also, by default the standard Minecraft texture pack will be used to color the blocks, yielding a much more accurate representation of the map.  Rendering these maps will take 4-6 times as long as the default 'classic' maps, and about 4x the disk space.  The template files used for this mode are in _templates/normal-lowres.txt_, _templates/nether-lowres.txt_, and _templates/skylands-lowres.txt_.
+
+* _deftemplatesuffix: hires_ : this selects the "high-res" HD maps.  These maps are the same as the _lowres_ HD maps, except that the _surface_ map (the isometric map) is much higher resolution (4x higher than on _lowres_, about 8x higher than _classic_), and rendered from a lower view angle (30 degrees from horizontal versus 60 degrees).  The resulting view is VERY nice, but will take quite some time to render (approximately 16x the render time of the _lowres_ map, and about 64x that of the _classic_ map), and much more space (about 16x that of _lowres_, 64x that of _classic_).  The template files used for this mode are in _templates/normal-hires.txt_, _templates/nether-hires.txt_, and _templates/skylands-hires.txt_.
+
+Once a template set has been selected, the maps can be further customized by editing the template files in use.  The following sections describe all the details needed to fully control the map definitions.
+
 ## The Basics: How to add an HDMap to templates or worlds
 
 Defining an HDMap is, at the high level, the same as it is for the existing map type.  As with other maps, an HDMap definition is provided under the _maps:_ section of either a template (in either configuration.txt or one of the files in the templates/ directory) or in a world definition under the _worlds:_ section (in either **configuration.txt** or the **worlds.txt** file).  The following is a complete example of an HDMap definition:
