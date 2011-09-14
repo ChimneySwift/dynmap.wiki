@@ -165,6 +165,7 @@ This component is used to show player positions and names as markers on the disp
         smallplayerfaces: false
         hidebydefault: false
         layerprio: 0
+        label: "Players"
 
 The settings for the component include the following:
 
@@ -177,6 +178,8 @@ The settings for the component include the following:
 * _hidebydefault_ : this optional parameter, if defined and set to true, changes the default visibility state for the map layer with the player markers to be hidden.  The layer can still be made visible with the layer control on the web client UI.
 
 * _layerprio_ : this optional parameter provides an ordering weight for the layer in the layer selection control, which orders from lowest to highest _layerprio_ (and then alphabetically for equal priority layers).  Default is 0.
+
+* _label_ : this optional parameter provides the label used for the layer selection control for this layer set.  Default is 'Players'.
 
 ## Digital Clock Component
 
