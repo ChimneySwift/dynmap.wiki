@@ -164,6 +164,7 @@ This component is used to show player positions and names as markers on the disp
         showplayerhealth: true
         smallplayerfaces: false
         hidebydefault: false
+        layerprio: 0
 
 The settings for the component include the following:
 
@@ -174,6 +175,8 @@ The settings for the component include the following:
 * _smallplayerfaces_ : if enabled, player faces are shown (assuming _showplayerfaces_ is true), but at 1/2 the normal size (equivalent to the small generic markers used when _showplayerfaces_ is false).
 
 * _hidebydefault_ : this optional parameter, if defined and set to true, changes the default visibility state for the map layer with the player markers to be hidden.  The layer can still be made visible with the layer control on the web client UI.
+
+* _layerprio_ : this optional parameter provides an ordering weight for the layer in the layer selection control, which orders from lowest to highest _layerprio_ (and then alphabetically for equal priority layers).  Default is 0.
 
 ## Digital Clock Component
 
@@ -258,6 +261,7 @@ This component supports the display of regions defined in the WorldGuard plugin,
            homebase:
              strokeColor: "#00FF00"
          hidebydefault: false
+         layerprio: 0
 
 The settings for this component include the following:
 
@@ -313,6 +317,8 @@ The settings for this component include the following:
 
 * _hidebydefault_ : this optional parameter, if defined and set to true, changes the default visibility state for the map layer with the region information to be hidden.  The layer can still be made visible with the layer control on the web client UI.
 
+* _layerprio_ : this optional parameter provides an ordering weight for the layer in the layer selection control, which orders from lowest to highest _layerprio_ (and then alphabetically for equal priority layers).  Default is 0.
+
 ## Residence Regions Component
 
 The Residence Regions Component functions in a very similar fashion to the WorldGuard component, and shares many of the same settings.  The component supports the display of Residences and the first level of subareas within those residences.  The Residence component is defined by the following lines in the _components_ section:
@@ -344,6 +350,7 @@ The Residence Regions Component functions in a very similar fashion to the World
            homebase:
              strokeColor: "#007F00"
          hidebydefault: false
+         layerprio: 0
 
 The parameters for this component are the same as those of the WorldGuard Regions Component, with the following differences and additions:
 
@@ -387,6 +394,7 @@ The Towny Region Component is also very similar in function to the WorldGuard Re
            MyNation:
              strokeColor: "#007F00"
         hidebydefault: false
+        layerprio: 0
 
 The settings for this component are common with the WorldGuard Region Component, with the following exceptions and additions:
 
@@ -418,6 +426,7 @@ The Factions Region Component is also very similar in function to the WorldGuard
            faction1:
              strokeColor: "#00FF00"
         hidebydefault: false
+        layerprio: 0
 
 The settings for this component are common with the WorldGuard Region Component, with the following exceptions and additions:
 
