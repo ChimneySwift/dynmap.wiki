@@ -1,0 +1,1 @@
+![Standard Marker Icons, courtesy of Blankplanet!](http://dev.bukkit.org/media/images/34/116/Markers.png)
