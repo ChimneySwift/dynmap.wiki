@@ -97,3 +97,6 @@ The core settings defined include the following:
 * _verbose_ : this setting, a boolean, controls how verbose the messages are for the Dynmap plugin during startup.  Setting to _false_ will significantly reduce reported messages and details.
 
 * _swampshaded_ : this setting, a boolean, controls the default for the _swampshaded_ attribute for all shaders (if true, the 1.9+ darkening of swamp biomes is applied; if false, no darkening is done).  Default is true for 1.9.x and later, false for 1.8.x.
+
+* _hideores_ : this setting, a boolean, controls the option to hide any ore blocks, making them appear the same as solid stone (preventing maps from being used to find exposed ores).  Default is false.
+
