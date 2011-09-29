@@ -143,12 +143,15 @@ This implements the box for viewing chat messages received from players on the s
         type: chatbox
         showplayerfaces: true
         messagettl: 5
+        scrollback: 100
 
 The settings for this component are as follows:
 
 * _showplayerfaces_ : if enabled, the face icons for the player that sent a given chat message will be shown next to the message.
 
-* _messagettl_ : this controls the number of seconds that a received chat message is shown on the screen before fading.
+* _messagettl_ : this controls the number of seconds that a received chat message is shown on the screen before fading.  If _scrollback_ is defined, this setting is ignored.
+
+* _scrollback_ : if defined, this specifies the number of messages to keep in the scrollable message list.  If specified, messages will not age out (_messagettl_ is ignored) and will only be dropped as the number of messages exceeds the _scrollback_ count.
 
 # Map Controls Components
 
