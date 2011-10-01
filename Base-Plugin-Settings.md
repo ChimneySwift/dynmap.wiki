@@ -100,3 +100,4 @@ The core settings defined include the following:
 
 * _hideores_ : this setting, a boolean, controls the option to hide any ore blocks, making them appear the same as solid stone (preventing maps from being used to find exposed ores).  Default is false.
 
+* _fence-to-block-join_ : this setting, a boolean, controls the rendering of fences - if true, fences are joined to adjacent solid blocks (as in 1.9 and later); if false, fences are only joined to other fences and gates.  Default is true for 1.9.x and later, false for 1.8.x.
