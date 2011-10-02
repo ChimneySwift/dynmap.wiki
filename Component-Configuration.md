@@ -69,6 +69,10 @@ This component, added in v0.22, provides built-in support for map markers, both 
         showspawn: false
         spawnicon: world
         spawnlabel: "Spawn"
+        showofflineplayers: false
+        offlinelabel: "Offline"
+        offlineicon: offlineuser
+        offlinehidebydefault: true
 
 The settings for the component include the following:
 
@@ -81,6 +85,14 @@ The settings for the component include the following:
 * _spawnicon_ : if defined, provides the ID of the icon to use for the spawn points (if _showspawn_ is true).  Default is 'world'.
 
 * _spawnlabel_ : if defined, provides the label for the spawn point markers (if _showspawn_ is true).  Default is "Spawn".
+
+* _showofflineplayers_ : if defined and set to true, a marker layer is defined to show the positions of offline players (markers will be added as players log off).
+
+* _offlinelabel_ : Label used for the offline player marker layer - default is 'Offline'
+
+* _offlineicon_ : Name of the marker icon used for offline players - default is 'offlineuser'
+
+* _offlinehidebydefault_ : if defined and set true, offline marker layer is hidden by default.  Default is 'true'.
 
 # Server-Side Chat Components
 
