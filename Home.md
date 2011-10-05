@@ -1,6 +1,6 @@
 Dynamic Map, or dynmap for short, is a plugin for Minecraft's hMod and Bukkit server. It gives you a web-based map - which shows you player positions, and updates itself with world changes, both in real time. The web map has a player list with center on player and follow player functionality.
 
-The original project maintained by k-zed and fescen9 is available on SVN ([[https://port70.net/svn/dynmap/trunk]] and [[https://port70.net/svn/dynmap/branches/fescen9]]).
+The original project maintained by k-zed is available on SVN ([[https://port70.net/svn/dynmap/trunk]].
 
 The master branch here on Github is the port from the hMod version to Bukkit with nowadays different features. The port is discussed on Bukkit's forums ([[http://forums.bukkit.org/threads/dynmap-realtime-minecraft-maps.489/]])
 
