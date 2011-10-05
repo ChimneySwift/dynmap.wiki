@@ -41,6 +41,7 @@ An example of a typical texture pack shader configuration is shown below:
         texturepack: my-favorite-texturepack-v2.1.zip
         biomeshaded: true
         swampshaded: true
+        waterbiomeshaded: true
 
 The settings for the TexturePackHDShader include:
 
