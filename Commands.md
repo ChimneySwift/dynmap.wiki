@@ -48,7 +48,7 @@ These commands are only available if the Markers Component has been enabled (v0.
 * `/dmarker updateicon id:<id> newlabel:<label> file:"filename"` : Update icon, replacing existing settings with provided new values.
 * `/dmarker deleteicon id:<id>` : delete icon with given ID
 
-## Miscellaneous @@
+## Miscellaneous ##
 Various other commands.
 
 * `/dynmap sendtoweb message ...` : Send a message to the web UIs only 
