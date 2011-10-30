@@ -53,7 +53,7 @@ Various other commands.
 
 * `/dynmap sendtoweb message ...` : Send a message to the web UIs only 
 
-## Permissions ##
+# Permissions #
 
 Permissions-based access control is currently supported, and the following nodes are defined:
 
