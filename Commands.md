@@ -20,6 +20,7 @@
 
 * `/dynmap stats`: shows rendering statistics for all maps on all worlds.
 * `/dynmap stats world` : shows rendering statistics for maps on world _world_.
+* `/dynmap triggerstats` : shows triggered render statistics for all worlds.
 * `/dynmap resetstats` : resets rendering statistics for all maps on all worlds.
 * `/dynmap resetstats world` : resets rendering statistics for maps on world _world_.
 
@@ -66,7 +67,7 @@ Permissions-based access control is currently supported, and the following nodes
 * `dynmap.radiusrender` - allows /dynmap radiusrender
 * `dynmap.cancelrender` - allows /dynmap cancelrender <world>
 * `dynmap.reload` - allows /dynmap reload
-* `dynmap.stats` - allows /dynmap stats or /dynmap stats <world>
+* `dynmap.stats` - allows /dynmap stats or /dynmap stats <world> or /dynmap triggerstats
 * `dynmap.resetstats` - allows /dynmap resetstats or /dynmap resetstats <world>
 * `dynmap.sendtoweb` - allows /dynmap sendtoweb
 * `dynmap.purgequeue` - allows /dynmap purgequeue
