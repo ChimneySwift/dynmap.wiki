@@ -232,7 +232,7 @@ The settings for the component include the following:
 
 * _showweather_ : if enabled, an icon is shown to indicate weather (rain, thunder) on the world being shown by the map.
 
-## Coord Component (0.23)
+## Coord Component
 
 This component is used to show the world coordinates corresponding to the position of the mouse pointer.  The component is defined via the following lines in the _components_ section:
 
@@ -259,11 +259,11 @@ The settings for the component are as follows:
 
 * _linkurl_ : the URL associated with the link tied to the displayed label
 
-# Region Display Components
+# Region Display Components (DEPRECATED AS OF 0.25, WILL BE REMOVED in 0.26)
 
 These components support the display of overlays on the present maps, corresponding to regions within the world in question.  Regions defined by several different plugins are supported, and most of the settings for the components for these plugins are common, while some are quite specific to each component.
 
-## WorldGuard Region Component
+## WorldGuard Region Component (DEPRECATED - USE SWITCH TO Dynmap-WorldGuard PLUGIN)
 
 This component supports the display of regions defined in the WorldGuard plugin, including both rectangular and polygonal regions (found in WorldGuard 5).  The WorldGuard component is defined via the following lines in the _components_ section:
 
@@ -349,7 +349,7 @@ The settings for this component include the following:
 
 * _layerprio_ : this optional parameter provides an ordering weight for the layer in the layer selection control, which orders from lowest to highest _layerprio_ (and then alphabetically for equal priority layers).  Default is 0.
 
-## Residence Regions Component
+## Residence Regions Component (DEPRECATED - SWITCH TO Dynmap-Residence PLUGIN)
 
 The Residence Regions Component functions in a very similar fashion to the WorldGuard component, and shares many of the same settings.  The component supports the display of Residences and the first level of subareas within those residences.  The Residence component is defined by the following lines in the _components_ section:
 
@@ -396,7 +396,7 @@ The parameters for this component are the same as those of the WorldGuard Region
 
 * _groupstyle_ : This works like the _customstyle_ attribute, but applies to the group of subareas under the residence with the given name.  That is, to tailor the display style for the subareas of residence XYZ, add a section named _XYZ_ under _groupstyle_ and set its attributes to the appropriate colors.  Put another way, _customstyle_ tailors the attributes of a specific region, while _groupstyle_ tailors the attributes of the children of that region.
 
-## Towny Region Component
+## Towny Region Component (DEPRECATED - SWITCH TO Dynmap-Towny PLUGIN)
 
 The Towny Region Component is also very similar in function to the WorldGuard Region Component.  As with Residence, most of the settings are common.  With the Towny Component, all regions refer to towns, while region groups refer to nations.  The component is defined by the following set of lines in the _components_ section:
 
@@ -432,7 +432,7 @@ The settings for this component are common with the WorldGuard Region Component,
 
 * _groupstyle_ : This works like the _customstyle_ attribute, but applies to all the towns that are members of the nation with the given name.  That is, to tailor the display style for all the towns of nation XYZ, add a section named _XYZ_ under _groupstyle_ and set its attributes to the appropriate colors.  Put another way, _customstyle_ tailors the attributes of a specific town, while _groupstyle_ tailors the attributes of all the towns of a given nation.  If both apply to a given town, _customstyle_ has priority over _groupstyle_.
 
-## Factions Region Component
+## Factions Region Component (DEPRECATED - SWITCH TO Dynmap-Factions PLUGIN)
 
 The Factions Region Component is also very similar in function to the WorldGuard Region Component.  As with Towny, most of the settings are common.  With the Factions Component, all regions refer to factions, including 'War Zone' and 'Safe Zone'.  The component is defined by the following set of lines in the _components_ section:
 
