@@ -47,3 +47,5 @@ Now refresh your browser. It should now display online players on *http://mywebs
 Go to your webserver and open up a browser there. Go to *http://localhost/dynmap/up.aspx?path=configuration*. It *should* show some text representing the configuration you have in `configuration.txt`. If it shows some sort of error, analyse the error. If you can't figure out what to do, please come to IRC or the forums.
 
 Also, some version of IIS (7.x in any case) will not automatically assign the proper MIME type for the *.json files that can be needed by dynmap (resulting in a 406 error when attempting to load these files, such as those used by the Markers API).  To address this, follow the procedure here - http://support.microsoft.com/kb/942050 - to define the MIME type 'application/json' to the 'json' file extension.
+
+Also, for more details on how to get IIS6 and IIS7 handing JSON properly, see http://www.sencha.com/forum/showthread.php?33266-Some-Problem-with-JSON&p=229858&viewfull=1#post229858
