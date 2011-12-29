@@ -151,8 +151,11 @@ This component enables the input field for chat messages, allowing the users to 
 
       - class: org.dynmap.ClientComponent
         type: chat
+        allowurlname: false
 
-It currently supports no settings.
+The component supports the following settings:
+
+* _allowurlname_ : if true (and if _trustclientname_ is true in the corresponding ClientUpdateComponent), the user of the web console can supply a chat name using the _chatname_ URL parameter.
 
 ## Chat Balloon Client Component
 
