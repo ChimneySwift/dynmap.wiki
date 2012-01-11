@@ -1,5 +1,3 @@
-'''Due to the nature of this method, not all features of Dynmap may be working yet'''
-
 This page assumes
 
 * You are reasonably experienced with the standalone web server you are using.
