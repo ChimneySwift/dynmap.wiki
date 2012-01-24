@@ -228,6 +228,7 @@ This component is used to show player positions and names as markers on the disp
         type: playermarkers
         showplayerfaces: true
         showplayerhealth: true
+        showplayerbody: false
         smallplayerfaces: false
         hidebydefault: false
         layerprio: 0
@@ -240,6 +241,8 @@ The settings for the component include the following:
 * _showplayerhealth_ : if enabled, the client will attempt to show health and armor attributes for the player, as two rows of small icons below the player's name.  This requires that the player's health information be available (see _sendhealth_, above).
 
 * _smallplayerfaces_ : if enabled, player faces are shown (assuming _showplayerfaces_ is true), but at 1/2 the normal size (equivalent to the small generic markers used when _showplayerfaces_ is false).
+
+* _showplayerbody_ : if enabled, whole body icons will be show instead of just faces.  Only applicable if _showplayerfaces_ is true and _smallplayerfaces_ is false.
 
 * _hidebydefault_ : this optional parameter, if defined and set to true, changes the default visibility state for the map layer with the player markers to be hidden.  The layer can still be made visible with the layer control on the web client UI.
 
