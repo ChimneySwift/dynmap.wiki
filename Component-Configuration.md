@@ -282,12 +282,15 @@ This component is used to show the world coordinates corresponding to the positi
          type: coord
          label: "Location"
          hidey: false
+         show-mcr: false
 
 The settings for the component are as follows:
 
 * _label_ : this allows control of the label used on the control presenting the coordiates.  Default is 'x,y,z'.
 
 * _hidey_ : this option, if defined and set to true, makes the coordinate control only show X,Z coordinates.
+
+* _show-mcr_ : this option, if defined and set to true, causes the display of the Mincraft Region file ID for the current location.
 
 ## Logo Component
 
