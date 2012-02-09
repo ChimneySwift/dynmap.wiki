@@ -63,18 +63,9 @@ These commands are only available if the Markers Component has been enabled (v0.
 * `/dmarker deletearea id:<id> <label>` : delete area with given ID
 * `/dmarker listareas` : list details of all areas
 * `/dmarker updatearea <label> <arg>:<value> ...` : update attributes of area with given label
-* `/dmarker updatearea id:<id> <arg>:<value> ...` : update attributes of area with given ID
-           
-## Miscellaneous ##
-Various other commands.
+* `/dmarker updatearea id:<id> <arg>:<value> ...` : update attributes of area with given ID           
 
-* `/dynmap sendtoweb message ...` : Send a message to the web UIs only 
-* `/dynmap ids-for-ip ip-address` : List player IDs that have logged in from given IP address (most recent to least)
-* `/dynmap ips-for-id player-id` : List IP addresses that have been used to connect to server by given player ID
-* `/dynmap add-id-for-ip player-id ip-address` : Add given player ID to front of list of known IDs for given IP address
-* `/dynmap del-id-for-ip player-id ip-address` : Remove given player ID from list of known IDs for given IP address.
-
-# Map/World Configuration Commands #
+## Map/World Configuration Commands ##
 
 * `/dmap worldlist` : list all worlds configured (enabled or disabled)
 * `/dmap worldset worldname enabled:<true|false>` : Set world 'worldname' enabled or disabled
@@ -98,6 +89,15 @@ Various other commands.
 * `/dmap perspectivelist` : List all defined perspectives
 * `/dmap shaderlist` : List all defined shaders
 * `/dmap lightinglist` : List all defined lightings
+
+## Miscellaneous ##
+Various other commands.
+
+* `/dynmap sendtoweb message ...` : Send a message to the web UIs only 
+* `/dynmap ids-for-ip ip-address` : List player IDs that have logged in from given IP address (most recent to least)
+* `/dynmap ips-for-id player-id` : List IP addresses that have been used to connect to server by given player ID
+* `/dynmap add-id-for-ip player-id ip-address` : Add given player ID to front of list of known IDs for given IP address
+* `/dynmap del-id-for-ip player-id ip-address` : Remove given player ID from list of known IDs for given IP address.
 
 # Permissions #
 
