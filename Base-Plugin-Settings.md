@@ -22,7 +22,7 @@ The core settings defined include the following:
 
 * _render-triggers_ : this setting, a list of strings, is used to enable various mechanisms for detecting the need to generate or update map tiles.  The defined triggers are as follows:
 
-    + _chunkloaded_ : this trigger causes tiles to be updated based on the loading of map chunks.  This trigger is no longer recommended - use _chunkgenerated_ instead, as _chunkloaded_ can cause significant and unnecessary tile recalculation.
+    + _chunkloaded_ : this trigger causes tiles to be updated based on the loading of map chunks.  This trigger is no longer recommended - use _chunkgenerated_ instead, as _chunkloaded_ can cause significant and unnecessary tile recalculation.  Retired in v0.31.
 
     + _playermove_ : this trigger causes tiles to be updated based on the movement of players.  This trigger is not recommended, as it will cause significant and unneeded tile recalculation.
 
@@ -126,6 +126,8 @@ The core settings defined include the following:
 * _fence-to-block-join_ : this setting, a boolean, controls the rendering of fences - if true, fences are joined to adjacent solid blocks (as in 1.9 and later); if false, fences are only joined to other fences and gates.  Default is true for 1.9.x and later, false for 1.8.x.
 
 * _better-grass_ : this setting, a boolean, controls the option to render the sides of grass and snow blocks as they are done with the BetterGrass client mod (if set to true).  Default is false.
+
+* _smooth-lighting_ : this setting, a boolean, provides the default setting for the smooth lighting option on all maps supporting the feature.  Setting it to 'true' is a convenient way to enable smooth lighting on all maps that can use it.  The setting is also defined on a per-shader basis, which can be used to control the feature on an individual map level.  Enabling this feature will add approximately 10% to rendering processing cost.
 
 * _use-generated-textures_: this setting, if defined and set to 'true', will cause texturepack based HD map renders to use generated textures for water, lava, and fire equivalent to those used by the Minecraft client.  If false, the legacy textures in the texture.png and misc/water.png are used (pre-0.29 behavior).  Setting this will require a full map render to see the proper results.
 
