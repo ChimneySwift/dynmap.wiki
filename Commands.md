@@ -64,6 +64,13 @@ These commands are only available if the Markers Component has been enabled (v0.
 * `/dmarker listareas` : list details of all areas
 * `/dmarker updatearea <label> <arg>:<value> ...` : update attributes of area with given label
 * `/dmarker updatearea id:<id> <arg>:<value> ...` : update attributes of area with given ID           
+* `/dmarker addline <label>` : add new line with given label using corner list
+* `/dmarker addline id:<id> <label>` : add new line with given ID using corner list
+* `/dmarker deleteline <label>` : delete line with given label
+* `/dmarker deleteline id:<id> <label>` : delete line with given ID
+* `/dmarker listlines` : list details of all lines
+* `/dmarker updateline <label> <arg>:<value> ...` : update attributes of line with given label
+* `/dmarker updateline id:<id> <arg>:<value> ...` : update attributes of line with given ID           
 
 ## Map/World Configuration Commands ##
 
@@ -134,6 +141,14 @@ Permissions-based access control is currently supported, and the following nodes
 * `dynmap.marker.addicon` - allows /dmarker addicon
 * `dynmap.marker.updateicon` - allows /dmarker updateicon
 * `dynmap.marker.deleteicon` - allows /dmarker deleteicon
+* `dynmap.marker.addarea` - allows /dmarker addarea
+* `dynmap.marker.updatearea` - allows /dmarker updatearea
+* `dynmap.marker.deletearea` - allows /dmarker deletearea
+* `dynmap.marker.listareas` - allows /dmarker listareas
+* `dynmap.marker.addline` - allows /dmarker addline
+* `dynmap.marker.updateline` - allows /dmarker updateline
+* `dynmap.marker.deleteline` - allows /dmarker deleteline
+* `dynmap.marker.listlines` - allows /dmarker listlines
 * `dynmap.dmap.worldlist` - allows /dmap worldlist
 * `dynmap.dmap.worldset` - allows /dmap worldset
 * `dynmap.dmap.worldreset` - allows /dmap worldreset
