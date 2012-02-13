@@ -48,7 +48,7 @@ To update the image for an existing icon, run the `/dmarker updateicon id:<icon-
 
 To delete an existing image, run the `/dmarker deleteicon id:<icon-id>`.
 
-![Standard Marker Icons, courtesy of Blankplanet!](http://dev.bukkit.org/media/images/34/116/Markers.png)
+![Standard Marker Icons, courtesy of Blankplanet!](http://mikeprimm.com/images/markericons-032.png)
 
 ### Area Markers
 
