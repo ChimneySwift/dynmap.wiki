@@ -64,7 +64,7 @@ To create an area, a list of corners needs to be supplied.  Corners can be enter
 
 If needed, the corner list can be reset using the `/dmarker clearcorners`.  
 
-Once all the corners are entered, an area marker can be created using the `/dmarker addarea <area-label>` or `/dmarker addarea id:<area-id> <area-label>` commands.  Additional attributes can be set with these commands, or later updated using the `/dmarker updatearea id:<area-id>` or `/dmarker updatearea <area-label>` command.  These settings include:
+Once all the corners are entered, an area marker can be created using the `/dmarker addarea <area-label> set:<markerset-id>` or `/dmarker addarea id:<area-id> <area-label> set:<markerset-id>` commands.  Additional attributes can be set with these commands, or later updated using the `/dmarker updatearea id:<area-id> set:<markerset-id>` or `/dmarker updatearea <area-label> set:<markerset-id>` command.  These settings include:
 
 * `color` - outline color (#RRGGBB format)
 
@@ -82,7 +82,7 @@ Once all the corners are entered, an area marker can be created using the `/dmar
 
 Note: The corners in an existing area cannot currently be updated - delete the existing area and add a new area to update these.  Also, the corner list is reset after they are used to create a new area using the `/dmarker addarea` command.
 
-To delete an area marker, use the `/dmarker deletearea id:<area-id>` command.
+To delete an area marker, use the `/dmarker deletearea id:<area-id> set:<markerset-id>` command.
 
 Existing areas, and their attributes, can be shown using the `/dmarker listareas set:<markerset-id>` command.
 
@@ -100,7 +100,7 @@ To create a poly-line, a list of corners needs to be supplied.  Corners can be e
 
 If needed, the corner list can be reset using the `/dmarker clearcorners`.  
 
-Once all the corners are entered, a poly-line marker can be created using the `/dmarker addline <line-label>` or `/dmarker addline id:<line-id> <line-label>` commands.  Additional attributes can be set with these commands, or later updated using the `/dmarker updateline id:<line-id>` or `/dmarker updateline <line-label>` command.  These settings include:
+Once all the corners are entered, a poly-line marker can be created using the `/dmarker addline <line-label> set:<markerset-id>` or `/dmarker addline id:<line-id> <line-label> set:<markerset-id>` commands.  Additional attributes can be set with these commands, or later updated using the `/dmarker updateline id:<line-id> set:<markerset-id>` or `/dmarker updateline <line-label> set:<markerset-id>` command.  These settings include:
 
 * `color` - outline color (#RRGGBB format)
 
@@ -110,6 +110,6 @@ Once all the corners are entered, a poly-line marker can be created using the `/
 
 Note: The corners in an existing poly-line cannot currently be updated - delete the existing poly-line and add a new poly-line to update these.  Also, the corner list is reset after they are used to create a new poly-line using the `/dmarker addline` command.
 
-To delete an existing poly-line, use the `/dmarker deleteline id:<line-id>` command.
+To delete an existing poly-line, use the `/dmarker deleteline id:<line-id> set:<markerset-id>` command.
 
 Existing lines, and their attributes, can be shown using the `/dmarker listlines set:<markerset-id>` command.
