@@ -45,6 +45,7 @@ An example of a typical texture pack shader configuration is shown below:
         swampshaded: true
         waterbiomeshaded: true
         better-grass: false
+        grid-scale: 0
 
 The settings for the TexturePackHDShader include:
 
@@ -59,6 +60,8 @@ The settings for the TexturePackHDShader include:
 - _waterbiomeshaded_ : This setting controls whether water is toned based on biome temperature and rainfall data.  The default is based on the _waterbiomeshaded_ attribute in **configuration.txt** (which defaults to true for 1.9.0 and later, false for 1.8.x).
 
 - _better-grass_ : This setting controls the option to render the sides of grass and snow blocks as done by the BetterGrass client mod.  If not defined, the value for _better-grass_ set in **configuration.txt** applies (which defaults to false).
+
+- _grid-scale_ : This setting, if defined and greater that zero, will result in a grid being drawn on the map tiles, with a white row and column of blocks every N tiles (so _grid-scale: 16_ would result in a grid with whitened blocks on every chunk border).  Since the block color is changed, the grid will conform to the contour of the map.
 
 An example of a typical topological shader configuration is shown below:
 
