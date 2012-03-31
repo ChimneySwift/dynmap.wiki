@@ -81,6 +81,7 @@ The alternative to using the internal web server is for all communications betwe
         require-player-login-ip: false
         block-banned-player-chat: true
         webchat-requires-login: false
+        webchat-permissions: false
         includehiddenplayers: false
         hideifshadow: 15
         hideifundercover: 15
