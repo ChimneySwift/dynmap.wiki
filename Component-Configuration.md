@@ -27,6 +27,7 @@ This component defines the primary interface for the web client via Dynmap's int
         require-player-login-ip: false
         block-banned-player-chat: true
         webchat-requires-login: false
+        webchat-permissions: false
         includehiddenplayers: false
         hideifshadow: 15
         hideifundercover: 15
@@ -53,6 +54,8 @@ The settings are defined as follows:
 * _block-banned-player-chat_ : if _use-player-login-ip_ is true, and this setting is true, web chat messages that match a previous player address of a currently banned player will be ignored.  Default is true (0.29 or later).  Note: does not work with plugins that implement their own ban independent of Bukkit/Minecraft's ban (currently, this is true of CommandBook).
 
 * _webchat-requires-login_ : if _login-enabled_ is true, and this setting is trye, web chat messages can only be sent from web users that have successfully logged in.
+
+* _webchat-permissions_ : if defined and set to 'true', web chat requests tied to players (via login or ID-by-IP) will be checked for the `dynmap.webchat` permission, with those not possessing the permission being denied the right to send.  This requires a permission system that supports reading permissions for offline players - currently PermissionsEx and bPermissions - in order to work for web users that are not currently logged in using the Minecraft client, as well.
 
 * _includehiddenplayers_ : if set to true, players that are hidden (via the /dynmap hide command) will be reported to the UI as online, but with their position, health, and messages still hidden.  They will appear in the player list.
 
