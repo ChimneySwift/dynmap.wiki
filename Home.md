@@ -20,6 +20,7 @@ The original project was developed for hMod by k-zed.
     + [[HD Map Configuration]]
 * [[Commands]]
     + [[Configuring Maps and Worlds using dmap]]
+* [[Permissions]]
 * [[Web UI Parameters]]
 * [[Using Markers]]
 * [[Advanced Block Definitions]]
