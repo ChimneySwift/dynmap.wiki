@@ -19,6 +19,7 @@ The original project was developed for hMod by k-zed.
     + [[World and Template Settings]]
     + [[HD Map Configuration]]
     + [[Support for Non Bukkit Mods]]
+        * [[Support for Tekkit]]
 * [[Commands]]
     + [[Configuring Maps and Worlds using dmap]]
 * [[Permissions]]
