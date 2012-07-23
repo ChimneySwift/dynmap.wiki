@@ -18,7 +18,7 @@ The original project was developed for hMod by k-zed.
     + [[Component Configuration]]
     + [[World and Template Settings]]
     + [[HD Map Configuration]]
-    + [[Configuration Support for Non Bukkit Mods]]
+    + [[Support for Non Bukkit Mods]]
 * [[Commands]]
     + [[Configuring Maps and Worlds using dmap]]
 * [[Permissions]]
