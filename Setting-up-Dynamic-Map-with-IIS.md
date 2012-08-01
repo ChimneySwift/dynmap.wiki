@@ -22,23 +22,19 @@ You should now have the following file: `C:\Inetpub\wwwroot\dynmap\up.aspx`.
 
 If everything went alright, you should now find some new `.png` files in `C:\Inetpub\wwwroot\dynmap\tiles\`. You can also go to *http://yourwebserver/dynmap/* in your browser. It should display the map, but also display an error not being able to update (player locations and map changes).
 
-Open up `C:\Inetpub\wwwroot\dynmap\config.js` in Notepad and uncomment the following section below the line 'For proxying webserver through aspx.':
+Create or open the file `C:\Inetpub\wwwroot\dynmap\standalone\config.js` in Notepad and replace the contents with the following:
 
-        // For proxying webserver through aspx.
-        url: {
-        configuration: 'up.aspx?path=configuration',
-        update: 'up.aspx?path=world/{world}/?{timestamp}',
-        sendmessage: 'up.aspx?path=sendmessage'
-        },
-
-Also make sure to comment the section in the top of `config.js`:
-
-        // For internal server or proxying webserver.
-        //url : {
-        //      configuration : 'up/configuration',
-        //      update : 'up/world/{world}/{timestamp}',
-        //      sendmessage : 'up/sendmessage'
-        //},
+        var config = {
+          url: {
+            configuration: 'up.aspx?path=configuration',
+            update: 'up.aspx?path=world/{world}/?{timestamp}',
+            sendmessage: 'up.aspx?path=sendmessage',
+            login: 'up.aspx?path=login',
+            register: 'up.aspx?path=register',
+            tiles : 'tiles/',
+            markers : 'tiles/'
+          }
+        };
 
 Now refresh your browser. It should now display online players on *http://mywebserver/dynmap/*, keeping them up-to-date.
 
