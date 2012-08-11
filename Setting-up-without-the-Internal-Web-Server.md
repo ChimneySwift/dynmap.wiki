@@ -47,25 +47,6 @@ Or for Windows
     # The path where the web-files are located.
     webpath: c:\\path\\to\\web\\server\\dynmap\\web
 
-Now go to your web-directory and comment the internal server section in `config.js`, so that you have this:
-
-        // For internal server or proxying webserver.
-        //url : {
-        //        configuration : 'up/configuration',
-        //        update : 'up/world/{world}/{timestamp}',
-        //        sendmessage : 'up/sendmessage'
-        //},
-
-Also uncomment the standalone (jsonfile) section, so that you have this:
-
-        // For standalone (jsonfile) webserver.
-        url: {
-        configuration: 'standalone/dynmap_config.json',
-        update: 'standalone/dynmap_{world}.json',
-        sendmessage: 'standalone/sendmessage.php'
-        },
-
-
 Now *restart* your Minecraft server. Join your Minecraft server and place a few blocks (randomly) to trigger dynmap to generate tiles for your map.
 You can also type `dynmap fullrender worldname` in your server console to render the whole world with the name `worldname`.
 
