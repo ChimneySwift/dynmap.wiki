@@ -14,13 +14,13 @@ Do this for every one of those lines whose source tag starts with just "js", als
 
 Save the index.html file and upload it over-top of the existing one in your MC server.
 
-Next, open up map.js, go to line 330 (in v0.19.2 - may change with newer versions):
+Next, open up map.js, go to line 403 (in v0.70.1 - may change with newer versions):
 
-`loadjs('js/' + configuration.type + '.js', function() {`
+`loadjs('js/' + type + '.js', function() {`
 
 Replace it with:
 
-`loadjs('(YOUR URL HERE)/js/' + configuration.type + '.js', function() {`
+`loadjs('(YOUR URL HERE)/js/' + type + '.js', function() {`
 
 Reupload the 'map.js' file to your webhosting service (not the MC server).
 
