@@ -41,3 +41,6 @@ Customized block IDs can be set for the IDs defined in the top of those files by
 
 * _tubecraft-support_ : this setting, a boolean, controls the activation of texture and model support for the TubeCraft custom blocks (as defined in renderdata/tubecraft-texture.txt).  Default is false (disabled).  Customized block IDs can be set for the IDs defined in the top of those files by adding the corresponding setting to configuration.txt (e.g. 'tubestuff-id: 224'  if the TubeCraft block has been mapped to ID 224).
 
+Support for specific modded distributions:
+* [[Support for Tekkit]]
+
