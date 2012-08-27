@@ -34,4 +34,4 @@ The Tekkit mod pack, which consists of a large collection of Minecraft mods merg
 
 If your server has modified any block IDs from the default values shipped with Tekkit, you will need to make the corresponding changes to Dynmap.  To do this, check in the appropriate renderdata/*-texture.txt file (for the mod providing the block), and locate the 'var:' value that represents the block ID.  If the value doesn't match, add the corresponding line to configuration.txt with the correct value (do NOT edit the renderdata files directly - they are overwritten each time Dynmap is upgraded).
 
-Tekkit support is simply a specific configuration of the support for various non-Bukkit mods.  Folks using a customized or modified Tekkit, including ones with additional mods, should check [Support For Non-Bukkit Mods].
+Tekkit support is simply a specific configuration of the support for various non-Bukkit mods.  Folks using a customized or modified Tekkit, including ones with additional mods, should check [[Support For Non-Bukkit Mods]].
