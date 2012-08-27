@@ -1,4 +1,4 @@
-The Tekkit mod pack, which consists of a large collection of Minecraft mods merged with a Bukkit based server, is supported by Dynmap.  The stock configuration of mods, and their associated block IDs, can be enabled and configured by adding the appropriate block of settings to configuration.txt.  For Tekkit v3.0.4 and v3.1.2, the following set of settings will allow Dynmap to work:
+The Tekkit mod pack, which consists of a large collection of Minecraft mods merged with a Bukkit based server, is supported by Dynmap.  The stock configuration of mods, and their associated block IDs, can be enabled and configured by adding the appropriate block of settings to configuration.txt.  For Tekkit v3.0.4, v3.1.1 and v3.1.2, the following set of settings will allow Dynmap to work:
 
     buildcraft-support: true
     ic2-support: true
