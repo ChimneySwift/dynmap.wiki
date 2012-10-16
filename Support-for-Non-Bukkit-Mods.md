@@ -39,7 +39,7 @@ Customized block IDs can be set for the IDs defined in the top of those files by
 
 * _superslopes-support_ : this setting, a boolean, controls the activation of texture and model support for the Kaevator's Superslopes custom blocks (as defined in renderdata/superslopes-texture.txt and renderdata/superslopes-models.txt).  Default is false (disabled).  Customized block IDs can be set for the IDs defined in the top of those files by adding the corresponding setting to configuration.txt (e.g. 'BlockKaevSteelSlopes: 214'  if the steel slopes block has been mapped to ID 214).
 
-* _tubecraft-support_ : this setting, a boolean, controls the activation of texture and model support for the TubeCraft custom blocks (as defined in renderdata/tubecraft-texture.txt).  Default is false (disabled).  Customized block IDs can be set for the IDs defined in the top of those files by adding the corresponding setting to configuration.txt (e.g. 'tubestuff-id: 224'  if the TubeCraft block has been mapped to ID 224).
+* _tubestuff-support_ : this setting, a boolean, controls the activation of texture and model support for the TubeStuff custom blocks (as defined in renderdata/tubestuff-texture.txt).  Default is false (disabled).  Customized block IDs can be set for the IDs defined in the top of those files by adding the corresponding setting to configuration.txt (e.g. 'tubestuff-id: 224'  if the TubeStuff block has been mapped to ID 224).
 
 Support for specific modded distributions:
 * [[Support for Tekkit]]
