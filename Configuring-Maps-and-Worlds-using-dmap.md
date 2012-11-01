@@ -42,6 +42,8 @@ Once rendering is paused, the /dmap commands can be used to add, remove, reorder
 
 * To change the image format used for a map to JPG: `/dmap mapset _worldname_:_mapname_ img-format:jpg`
 
+* To change the default cave map to use the new 'textured cave view': `/dmap mapset _worldname_:_mapname_ shader:stdtexture-cave`
+
 * To list the available perspectives: `/dmap perspectivelist`
 
 * To list the availale shaders: `/dmap shaderlist`
