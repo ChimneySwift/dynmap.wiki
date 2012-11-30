@@ -27,7 +27,7 @@ Create or open the file `C:\Inetpub\wwwroot\dynmap\standalone\config.js` in Note
         var config = {
           url: {
             configuration: 'up.aspx?path=configuration',
-            update: 'up.aspx?path=world/{world}/?{timestamp}',
+            update: 'up.aspx?path=world/{world}/{timestamp}',
             sendmessage: 'up.aspx?path=sendmessage',
             login: 'up.aspx?path=login',
             register: 'up.aspx?path=register',
