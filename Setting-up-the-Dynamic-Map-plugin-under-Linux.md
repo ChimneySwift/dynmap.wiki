@@ -27,4 +27,4 @@ If you are hosting a Apache or lighttpd server, you might want to be able to get
 * apache2 under Debian/Ubuntu: [[Setting up Dynamic Map with Apache2 under Debian]]
 * apache/httpd under Arch Linux: [[Setting up Dynamic Map with apache/httpd under Arch Linux]]
 * lighttpd under Arch Linux: [[Setting up Dynamic Map with lighttpd under Arch Linux]]
-* nginx [[Setting-up-with-Nginx-server-on-Centos]]
+* nginx [[Setting-up-with-Nginx-server-on-Centos]] (courtesy of LukeHandle)
