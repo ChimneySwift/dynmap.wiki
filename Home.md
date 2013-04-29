@@ -19,7 +19,7 @@ The original project was developed for hMod by k-zed.
     + [[World and Template Settings]]
     + [[HD Map Configuration]]
     + [[Support for MinecraftForge based mods]]
-    + [[Support for Tekkit]]
+    + [[Support for Minecraft Servers other than CraftBukkit]]
 * [[Commands]]
     + [[Configuring Maps and Worlds using dmap]]
 * [[Permissions]]
