@@ -1,4 +1,7 @@
-Dynmap includes versions supporting servers other than CraftBukkit / Spigot.  Details on the latest available versions can always be found [here](http://www.minecraftforum.net/topic/1543523-dynmap-dynamic-web-based-maps-for-minecraft/).
+Dynmap includes versions supporting servers other than CraftBukkit.  Details on the latest available versions can always be found [here](http://www.minecraftforum.net/topic/1543523-dynmap-dynamic-web-based-maps-for-minecraft/).
+
+**Spigot**
+Spigot is fully supported via the Bukkit Dynmap.
 
 **MinecraftForge**
 Various version of MinecraftForge are supported, via the DynmapForge project.  As with all Forge mods, each supported version requires its own binary, and upgrading Forge to a new version will require upgrading to the appropriate version of the DynmapForge mod.  In both the case of upgrades and initial installation, the following procedure used for installation:
