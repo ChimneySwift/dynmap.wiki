@@ -11,6 +11,7 @@ SuperPerms-based access control, including specific support for PermissionsEx, B
 * `dynmap.radiusrender` - allows /dynmap radiusrender
 * `dynmap.updaterender` - allows /dynmap updaterender
 * `dynmap.cancelrender` - allows /dynmap cancelrender <world>
+* `dynmap.pause` - allows /dynmap pause
 * `dynmap.reload` - allows /dynmap reload
 * `dynmap.stats` - allows /dynmap stats or /dynmap stats <world> or /dynmap triggerstats
 * `dynmap.resetstats` - allows /dynmap resetstats or /dynmap resetstats <world>
