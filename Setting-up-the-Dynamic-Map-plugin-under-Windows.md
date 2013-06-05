@@ -24,6 +24,7 @@ If you want the map to be accessible for others, you have two options:
 # Big Webservers #
 If you are hosting a IIS or any other webserver, you might want to be able to get to the Dynmap-map from the same url as your website. Like *http://www.yourwebsite.com/dynmap/* instead of *http://www.yourwebsite.com:8123/*. If this is the case, you can pick your webserver from the list below.
 
+* IIS: [[Setting up Dynamic Map with IIS using URL rewrite and ApplicationRequestRouting - thanks to Kekec852]]
 * IIS: [[Setting up Dynamic Map with IIS]]
 
 (This is not really a list eh? If you have another server and know how to configure it, please add it to the wiki)
