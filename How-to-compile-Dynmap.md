@@ -9,7 +9,7 @@ The core systems of Dynmap have very little dependencies. The core is used in ot
 Clone and compile the following projects in the following order to compile Dynmap for Bukkit:
 
 * [Bukkit](https://github.com/bukkit/Bukkit) - git://github.com/bukkit/Bukkit.git
-* [PermissionsEx](https://github.com/t3hk0d3/PermissionsEx) - git://github.com/t3hk0d3/PermissionsEx.git
+* [PermissionsEx](https://github.com/PEXPlugins/PermissionsEx) - git://github.com/PEXPlugins/PermissionsEx.git
 * [dynmap-api](https://github.com/webbukkit/dynmap-api) - git://github.com/webbukkit/dynmap-api.git
 * [dynmap](https://github.com/webbukkit/dynmap) - git://github.com/webbukkit/dynmap.git
 
@@ -18,7 +18,7 @@ Or copy the following into your terminal:
 	git clone git://github.com/webbukkit/DynmapCoreAPI.git && (cd DynmapCoreAPI && mvn install)
 	git clone git://github.com/webbukkit/DynmapCore.git && (cd DynmapCore && mvn install)
 	git clone git://github.com/Bukkit/Bukkit.git && (cd Bukkit && mvn install)
-	git clone git://github.com/t3hk0d3/PermissionsEx.git && (cd PermissionsEx && mvn install)
+	git clone git://github.com/PEXPlugins/PermissionsEx.git && (cd PermissionsEx && mvn install)
 	git clone git://github.com/webbukkit/dynmap-api.git && (cd dynmap-api && mvn install)
 	git clone git://github.com/webbukkit/dynmap.git && (cd dynmap && mvn install)
 
