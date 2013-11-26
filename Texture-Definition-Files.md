@@ -3,78 +3,105 @@ Texture definition files (the *-texture.txt files) provide three key sets of dat
 * Which textures are applied to each surface of each custom block, along with any modifiers to how those textures are used (e.g. tinting due to biome-specific shading, rotations, layering, etc).
 * In the event that the mod provides custom biomes, additional attributes needed to determine how biome-sensitive textures are rendered can be provided
 
-When texture packs are being used to color the blocks found in the map, it is necessary to describe the mapping of graphical data from the resources within the texture pack to the corresponding surfaces or faces of the blocks.  This mapping is done by the _texture mappings_ found in the _texture.txt_ internal resource file (this file can be found in the source code at https://github.com/webbukkit/DynmapCore/blob/master/src/main/resources/texture.txt).  Additional or custom texture mappings can be defined in the _custom-texture.txt_ file, which can be found in the _renderdata_ directory.  By default the _renderdata_ directory does not exist, and must be created under the _plugins/dynmap_ directory.  The format of both files is the same.
+## Defining Texture Files
+Over its history, Minecraft has used a number of conventions for defining textures, and has changed these conventions on several occasions (particularly as of 1.5, and again as of 1.6).  In order to deal with these differences, a number of definition tokens have been needed.
 
-As with the _models.txt_ file, the texture files can include comments, marked by a '#' character.  Each mapping is defined by a single line, formatted as follows:
+### Defining Textures For 1.6.x and later
+As of Minecraft v1.6.0, most built-in textures consist of a single file found under the assets/minecraft/textures/blocks directory (within the Minecraft client JAR file, or within resource pack ZIP files).  For v1.6.x or later Minecraft Forge mods, texture resources are generally found within the given mod file (ZIP or JAR) under assets/<modname>/textures/blocks (where the <modname> is the lower-case representation of the mod name).
+To specify the relative path to use for loading textures, the 'texturepath:' line should be included in the texture file.  Once set, the given path will be used for loading any textures specified (or, at least, until the next texturepath: line is processed - at which point, its path will be used for additional textures).  For example, the texture path for the mod BiomesOPlenty for Minecraft v1.6.x or later would be:
 
-    block:id=V,data=D,_faceid_=_textureval_,_faceid_=_textureval_,....
+     texturepath:assets/biomesoplenty/textures/blocks/
 
-Where:
+Once the path is specified, texture files needed to render the blocks need to be individually specified, using the 'texture:' line.  Each such line is formatted as follows:
 
-* _id_ is the block ID associated with the texture mapping.  There must be at least one _id=V_ value provided.
+     texture:id=<texture-id>
 
-* _data_ is the block data value associated with the texture mapping.  If no _data=D_ value is provided, _data=*_ is assumed (all data values).  More than one _data_ value can be provided.
+Where the <texture-id> is both the identifier that will be used to refer to the texture within the definition file, and is the base part of the file name to be used to load the texture file (by appending the <texture-id> to the texturepath, and then appending the '.png' extension - for example, an ID of 'test123' would load the texture resource assets/biomesoplenty/textures/blocks/tes123.png, given the previous texturepath example).  If the ID needs to be different from the filename, the full filename can be specified:
 
-* _faceid_ defines the mapping of one or more faces of the block to a specific resource in the texture map, sometimes with a modifier.  The valid values for the _faceid_ include:
+     texture:id=<texture-id>,filename=<full-filename>
 
-    + _top_ - the top face of the block
-    
-    + _bottom_ - the bottom face of the block
- 
-    + _north_ - the north face of the block
+For example,
 
-    + _south_ - the south face of the block
-  
-    + _east_ - the east face of the block
+     texture:id=test123.id,filename=assets/biomesoplenty/textures/blocks/tes123.png
 
-    + _west_ - the west face of the block
+For cases where a texture file contains more than one texture, the number of textures horizontally (the xcount) and vertically (the ycount) can be specified:
 
-    + _allsides_ - all sides of the block (north, south, east, west)
+     texture:id=<texture-id>,xcount=<xcount>,ycount=<ycount>
 
-    + _allfaces_ - all faces of the block (all sides, plus top and bottom)
+In this case, the file will be loaded and divided into the grid specified.  The individual textures are indexed by a row-ordered index: <column-base-zero> + <xcount>*<row-base-zero> : so, the first texture in the top-left corner of the grid is index 0, the next to the right is 1, etc. until the first one on the next row (which is index *xcount*)).  For single texture files (the default), only the index 0 is used.
 
-* _textureval_ defines the resource used for the face.  Defined values include:
+Some texture files are specially formatted: with textures defined at locations within the file other than a simple grid (for example, the texture files for chests or for players or mobs).  In these cases, see [[Special Texture File Types]] for details on the supported types.  In these cases, the 'format' attribute is used to define the layout of the file:
 
-    + 0 to 255 : The index of the patch within terrain.png, with 0 being the first texture on the first row, 16 being the first on the second row, etc.
+     texture:id=<texture-id>,format=<file-format>
 
-    + -1 : clear or transparent (no texture)
+### Defining Textures For 1.5.x
+The textures for Minecraft v1.5.x were handled in a similar way as those of v1.6.x, but with some key differences:
+* The vanilla textures were found in the textures/blocks directory within the client JAR (or a texture pack)
+* The textures for Minecraft Forge mods were typically found within the mod's ZIP or JAR file in the mods/<modname>/textures/blocks directory
 
-    + 257 : the texture for stationary water (either from custom_water_still.png, or misc/water.png)
+In the case of v1.5.x mods, the 'texturemod:' line can be used to specify the specific name to be used for the texture path (the value of <modname> in 'mods/<modname>/textures/blocks').  If not specified, the <modname> defaults to the name provided in the file's 'modname:' line.  So, for v1.5.x style mods, using the line:
 
-    + 258 : the texture for flowing water (either from custom_water_flowing.png, or misc/water.png)
+     texturemod:<modname>
 
-    + 259 : the texture for stationary lava (either from custom_lava_still.png, or from terrain.png)
+is the equivalent of using the line
 
-    + 260 : the texture for flowing lava (either from custom_lava_flowing.png, or from terrain.png)
+     texturepath:mods/<modname>/textures/blocks/
 
-    + 261 : the texture for the side of a piston extension (built from the piston block side texture)
+Otherwise, texture indexing and formats are the same as for v1.6.x and later.  Note: use of the 'texturepath:' line results in any further use of the 'texturemod:' line within the definition file being ignored.
 
-    + 262 : the texture for the side of a piston that is extended (build from piston block side)
+### Defining Textures for v1.4.x or earlier
+Textures in Minecraft v1.4.7 and earlier were almost always in files containing grids of 16 x 16 textures (the equivalent of xcount=16, ycount=16).  For these files, the 'texturefile:' line is often used.  The 'texturefile:' line is in all ways equivalent to the 'texture:' line, with the exception of defaulting to xcount=16 and ycount=16 (versus the single texture default in 'texture:', equivalent to xcount=1, ycount=1).
 
-* _textureval_ can also have a modifier function applied by adding one of the following values to the value encoded:
+Before v1.5.x, there were no consistent conventions used by Minecraft Forge mods for locating of texture resources, so the 'texturepath:' directive, or the filename attribute on the 'texturefile:' or 'texture:' lines, are typically required. 
 
-    + 1000 : the texture should be tinted using the biome-based coloring from misc/grasscolor.png
+## Referencing a Texture
+Once needed textures have been loaded, a number of different directives can be used to specify the mapping of textures on to the various surfaces of the blocks defined for the mod.  In all cases, the references to a specific texture is done through a combination of the index of the texture within the texture file (always 0 for single texture texture-files) and the value of the 'id' attribute specified in the 'texture:' or 'texturefile:' directive.  In general, the format is as follows:
 
-    + 2000 : the texture should be tinted using the biome-based coloring from misc/foliagecolor.png
+     <index>:<texture-id>
 
-    + 4000 : the texture should be rotate 90 degrees clockwise
+On all block definition directives, there is an option to specify a default texture ID to be used for any references that lack the ":<texture-id>" suffix: the 'txtid=' attribute.  By specifying the 'txtid=<texture-id>' attribute, a reference to '<index>' becomes equivalent to '<index>:<texture-id>'.  Texture index values are limited to values between 0 and 999, inclusively.
 
-    + 5000 : the texture should be rotated 180 degrees clockwise
+Besides selecting the texture to be used, a texture reference can also specify one of a set of modification functions, which will affect how the texture is processed when being rendered.  These modification functions are specified by adding one of a set of special values (all multiples of 1000) to the <index> for the texture.  The defined values for these modifiers are:
 
-    + 6000 : the texture should be rotated 270 degrees clockwise (90 degrees counter-clockwise)
+* 1000 : the texture should be tinted using the biome-based coloring for grass (assets/minecraft/textures/colormap/grass.png in v1.6.x and later)
 
-    + 7000 : the texture should be flipped horizontally (mirror image around vertical axis)
+* 2000 : the texture should be tinted using the biome-based coloring for leaves/foliage (assets/minecraft/textures/colormap/foliage.png in v1.6.x and later)
 
-    + 8000 : the texture should be shifted downward by 50% of its height
+* 3000 : the texture should be tinted using the biome-based coloring for water (via MCPatcher/Optifine - assets/minecraft/mcpatcher/colormap/water.png in v1.6.x and later).
 
-    + 9000 : the texture should be shifted downward by 50% of its height, and flipped horizontally
+* 4000 : the texture should be rotate 90 degrees clockwise
 
-    + 10000 : the texture should be transformed to be used on an inclined torch (special case)
+* 5000 : the texture should be rotate 180 degrees clockwise
 
-    + 11000 : the texture is a grass block side (special case for biome tinting and coloring due to snow)
+* 6000 : the texture should be rotate 270 degrees clockwise
 
-    + 12000 : the texture is transparent when it represents an interior surface next to another block of the same type (interior of glass or water, for example)
+* 7000 : the texture should be flipped horizontally (left to right)
 
-For the special case blocks that have _render data_ generated, an additional attribute can be defined:
+* 8000 : the texture should be shifted downward by 50% of its height
 
-* _userenderdata_ : if defined and set to _true_, the generated _render data_ value for the block is used for selecting the matching textures, instead of the block data value.  At present, this is only applicable to the redstone wire, chest, and fence blocks (and is only used by the first two).
+* 9000 : the texture should be shifted downward by 50% of its height, and flipped horizontally
+
+* 10000 : the texture should be transformed to be used on an inclined torch (special case)
+
+* 11000 : the texture is a grass block side (special case for biome tinting and coloring due to snow)
+
+* 12000 : the texture is transparent when it represents an interior surface next to another block of the same type (interior of glass or water, for example)
+
+* 13000 : the texture is tinted using the color for pine/spruce leaves
+
+* 14000 : the texture is tinted using the color for birch leaves
+
+* 15000 : the texture is tinted using the color for lily pads
+
+* 17000 : the texture is tinted using either the value of the colorMult attribute or by the class specified by the custColorMult attribute (specified separately)
+
+* 18000 : equivalent to 270 degree rotation (6000) and grass toned (1000)
+
+* 19000 : equivalent to 270 degree rotation (6000) and foliage toned (2000)
+
+* 20000 : equivalent to 270 degree rotation (6000) and water toned (3000)
+
+* 21000 : equivalent to multiplier-toned (17000) and clear-inside (12000)
+
+* 22000 : equivalent to foliage toned (2000) and multiplier-toned (17000)
+
