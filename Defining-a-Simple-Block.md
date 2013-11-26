@@ -1,4 +1,4 @@
-A simple block is a solid cubic block filling the whole cube where a block is placed.  This is the most common kind of block, and is best used whenever possible (for both simplicity of implementation, and for performance).  The block texture definition is defined via the 'block:' directive.  
+A simple block is a solid cubic block filling the whole cube where a block is placed.  This is the most common kind of block, and is best used whenever possible (for both simplicity of implementation, and for performance).  As the solid cubic block is the default *model* for a block, these blocks do not need corresponding definitions in the [[Model Definition Files]].  The block texture definition is defined via the 'block:' directive.  
 
 A simple block has 6 faces, known by a number of equivalent attributes:
 
