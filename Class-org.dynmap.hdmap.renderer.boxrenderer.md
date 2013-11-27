@@ -8,7 +8,7 @@ The BoxRenderer class is a simple renderer for creating a model representing a n
 * *zmin* - this defines the minimum clipping value for the Z axis of the block: when defined, the block's Z dimension will start at an offset of the provided value on the Z axis (versus the default value of 0.0).
 * *zmax* - this defines the maximum clipping value for the Z axis of the block: when defined, the block's Z dimension will end at an offset of the provided value on the Z axis (versus the default value of 1.0).
 
-###Patches Returned
+###Patches Requiring Textures
 * *patch0* - The negative X direction side (west)
 * *patch1* - The negative Y direction side (bottom)
 * *patch2* - The negative Z direction side (north)
