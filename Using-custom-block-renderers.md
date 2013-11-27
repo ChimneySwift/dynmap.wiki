@@ -13,22 +13,22 @@ Custom block renderer always generate a defined sequence of patches (surfaces to
 ## Existing Custom Block Renderers
 The following Custom Block Renderers are provided by Dynmap, and can be used for new custom blocks when appropriate.  
 * [[Class org.dynmap.hdmap.renderer.BoxRenderer]] - the renderer used to implement [cubiod models](Defining-cuboid-models)
-* org.dynmap.hdmap.renderer.CTMVertTextureRenderer
-* org.dynmap.hdmap.renderer.FenceWallBlockRenderer
-* org.dynmap.hdmap.renderer.FrameRenderer
-* org.dynmap.hdmap.renderer.ImmibisMicroRenderer
+* Class org.dynmap.hdmap.renderer.CTMVertTextureRenderer
+* Class org.dynmap.hdmap.renderer.FenceWallBlockRenderer
+* Class org.dynmap.hdmap.renderer.FrameRenderer
+* Class org.dynmap.hdmap.renderer.ImmibisMicroRenderer
 * [[Class org.dynmap.hdmap.renderer.PaneRenderer]] - the renderer used for glass panes and iron fences
-* org.dynmap.hdmap.renderer.RailCraftSlabBlockRenderer
-* org.dynmap.hdmap.renderer.RailCraftTrackRenderer
-* [[org.dynmap.hdmap.renderer.RedstoneWireRenderer]] - the renderer used for redstone wire
-* org.dynmap.hdmap.renderer.RotatedBoxRenderer
-* org.dynmap.hdmap.renderer.RotatedPatchRenderer
-* org.dynmap.hdmap.renderer.RPMicroRenderer
-* org.dynmap.hdmap.renderer.RPRotatedBoxRenderer
-* org.dynmap.hdmap.renderer.RPSupportFrameRenderer
+* Class org.dynmap.hdmap.renderer.RailCraftSlabBlockRenderer
+* Class org.dynmap.hdmap.renderer.RailCraftTrackRenderer
+* [[Class org.dynmap.hdmap.renderer.RedstoneWireRenderer]] - the renderer used for redstone wire
+* Class org.dynmap.hdmap.renderer.RotatedBoxRenderer
+* Class org.dynmap.hdmap.renderer.RotatedPatchRenderer
+* Class org.dynmap.hdmap.renderer.RPMicroRenderer
+* Class org.dynmap.hdmap.renderer.RPRotatedBoxRenderer
+* Class org.dynmap.hdmap.renderer.RPSupportFrameRenderer
 * [[Class org.dynmap.hdmap.renderer.SkullRenderer]] - the renderer used for vanilla skulls/heads 
 * [[Class org.dynmap.hdmap.renderer.StairBlockRenderer]] - the renderer used for standard stairs blocks
-* org.dynmap.hdmap.renderer.TFCLooseRockRenderer
-* org.dynmap.hdmap.renderer.TFCSupportRenderer
-* org.dynmap.hdmap.renderer.TFCWoodRenderer
-* org.dynmap.hdmap.renderer.ThaumFurnaceRenderer
+* Class org.dynmap.hdmap.renderer.TFCLooseRockRenderer
+* Class org.dynmap.hdmap.renderer.TFCSupportRenderer
+* Class org.dynmap.hdmap.renderer.TFCWoodRenderer
+* Class org.dynmap.hdmap.renderer.ThaumFurnaceRenderer
