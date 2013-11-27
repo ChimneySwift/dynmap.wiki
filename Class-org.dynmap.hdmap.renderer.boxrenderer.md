@@ -1,4 +1,4 @@
-This is a simple renderer for creating a model representing a normal cube (texture-wise), but with reductions in the X, Y and/or Z ranges.  Unlike most custom renderers, the textures applied to this model correspond to the same attributes as are used for simple, solid blocks.  Note: this is the custom renderer used to implement [cuboid models](Defining-cuboid-models).
+The BoxRenderer class is a simple renderer for creating a model representing a normal cube (texture-wise), but with reductions in the X, Y and/or Z ranges.  Unlike most custom renderers, the textures applied to this model correspond to the same attributes as are used for simple, solid blocks.  Note: this is the custom renderer used to implement [cuboid models](Defining-cuboid-models).
 
 ###Attributes
 * *xmin* - this defines the minimum clipping value for the X axis of the block: when defined, the block's X dimension will start at an offset of the provided value on the X axis (versus the default value of 0.0).
