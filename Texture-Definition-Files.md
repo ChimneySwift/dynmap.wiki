@@ -110,5 +110,6 @@ The definition of textures for a specific block requires identifying which block
 
 ## Defining Block Texture Mappings
 * To define a simple, solid cube block, see [[Defining a Simple Block]]
+* To define a cuboid block, see [[Defining a Cuboid Block]]
 * To define a block based on a custom block renderer, see [[Defining a Block using a Custom Block Renderer]]
 
