@@ -14,7 +14,7 @@ Custom block renderer always generate a defined sequence of patches (surfaces to
 The following Custom Block Renderers are provided by Dynmap, and can be used for new custom blocks when appropriate.  
 * [[Class org.dynmap.hdmap.renderer.BoxRenderer]] - the renderer used to implement [cubiod models](Defining-cuboid-models)
 * Class org.dynmap.hdmap.renderer.CTMVertTextureRenderer
-* Class org.dynmap.hdmap.renderer.FenceWallBlockRenderer
+* [[Class org.dynmap.hdmap.renderer.FenceWallBlockRenderer]] - the renderer used for fences and walls
 * Class org.dynmap.hdmap.renderer.FrameRenderer
 * Class org.dynmap.hdmap.renderer.ImmibisMicroRenderer
 * [[Class org.dynmap.hdmap.renderer.PaneRenderer]] - the renderer used for glass panes and iron fences
