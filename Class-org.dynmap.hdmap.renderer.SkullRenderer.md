@@ -9,9 +9,9 @@ None
 
 ###Patches Requiring Textures
 For each value of 'SkullType', consecutively from N=0 to N=highest-value:
-* *patch\<6\*N\>* - Bottom of head (texture index 5 in SKIN texture)
-* *patch\<6\*N+1\>* - Top of head (texture index 4 in SKIN texture)
-* *patch\<6\*N+2\>* - Back of head (texture index 1 in SKIN texture)
-* *patch\<6\*N+3\>* - Front of head (texture index 0 in SKIN texture)
-* *patch\<6\*N+4\>* - Side of head (texture index 2 in SKIN texture)
-* *patch\<6\*N+5\>* - Side of head (texture index 3 in SKIN texture)
+* *patch\<6 x N\>* - Bottom of head (texture index 5 in SKIN texture)
+* *patch\<6 x N + 1\>* - Top of head (texture index 4 in SKIN texture)
+* *patch\<6 x N + 2\>* - Back of head (texture index 1 in SKIN texture)
+* *patch\<6 x N + 3\>* - Front of head (texture index 0 in SKIN texture)
+* *patch\<6 x N + 4\>* - Side of head (texture index 2 in SKIN texture)
+* *patch\<6 x N + 5\>* - Side of head (texture index 3 in SKIN texture)
