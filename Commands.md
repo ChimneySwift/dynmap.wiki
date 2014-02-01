@@ -45,10 +45,10 @@ These commands are only available if the Markers Component has been enabled (v0.
 * `/dmarker list` : lists the attributes of all the defined markers in the default marker set
 * `/dmarker list set:<set-id>` : lists the attributes of all the defined markers in the given marker set
 * `/dmarker icons` : lists the attributes of all the icons defined for use by markers
-* `/dmarker addset <label> hide:<hide-by-def> prio:<priority>` : add new marker set with given label (ID = label)
-* `/dmarker addset id:<id> <label> hide:<hide-by-def> prio:<priority>` : add new marker set with given ID and label
-* `/dmarker updateset <label> newlabel:<new-label> hide:<hide-by-def> prio:<priority>` : update marker set with given label (ID = label)
-* `/dmarker updateset id:<id> newlabel:<new-label> hide:<hide-by-def> prio:<priority>` : update marker set with given ID
+* `/dmarker addset <label> hide:<hide-by-def> prio:<priority> minzoom:<minzoom>` : add new marker set with given label (ID = label)
+* `/dmarker addset id:<id> <label> hide:<hide-by-def> prio:<priority> minzoom:<minzoom>` : add new marker set with given ID and label
+* `/dmarker updateset <label> newlabel:<new-label> hide:<hide-by-def> prio:<priority> minzoom:<minzoom>` : update marker set with given label (ID = label)
+* `/dmarker updateset id:<id> newlabel:<new-label> hide:<hide-by-def> prio:<priority> minzoom:<minzoom>` : update marker set with given ID
 * `/dmarker deleteset <label>` : delete marker set with given label
 * `/dmarker deleteset id:<id>` : delete marker set with given ID
 * `/dmarker listsets` : list all markers
