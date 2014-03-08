@@ -27,6 +27,7 @@ The original project was developed for hMod by k-zed.
 * [[Web UI Parameters]]
 * [[Using Markers]]
 * [[Custom Block Definitions]]
+* [[Exporting World Data in Wavefront OBJ Format]]
 
 # For developers #
 The dynmap project consists of multiple components that have been divided to allow for support of multiple server platforms, as well as allowing our 'published API' to be more clearly expressed.  The components needed to build 'dynmap' (the Dynmap plugin for Bukkit) are the following (in the order they need to be built):
