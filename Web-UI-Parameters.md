@@ -39,3 +39,5 @@ The parameters available are as follows:
 * **hidechat** - if defined and set to 'true', the web UI will disable all chat input and output components (balloons, input fields, and chat box).
 
 * **nogui** - if defined and set to 'true', the web UI will disable ALL controls, panels and the like, just presenting the map layer itself.
+
+* **nocompass** - if defined and set to 'true', the compass rose on the UI will be hidden (v2.2-alpha-1)
