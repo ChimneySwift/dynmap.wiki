@@ -168,3 +168,21 @@ Here **world** and **nether** both use the **mycustomtemplate** template, but **
 As you can see above, for each FlatMap or KzedMap map, a certain colorscheme can be set. The colorschemes can be found in **plugins/dynmap/colorschemes/**, as seen here https://github.com/webbukkit/dynmap/tree/recommended/colorschemes. An overview of how these look like can be found here [[Color Schemes]].
 
 As of 0.20, a new type of map definition has been provided - the HDMap.  This map type, besides supporting higher resolution map rendering and use of texture packs, also supports all existing FlatMap and KzedMap features, but with more flexibility (allowing customized direction of view, angle of view, scale, etc).  For details on configuring HDMaps, see [[HD Map Configuration]].
+
+
+### Language Translations
+
+All the normal display labels are now tailoraable in configuration.txt. There are still some error messages and such that cannot be tailored.
+
+The options are not all grouped together, but all of these can be found near the bottom of the configuration file, such as below (not an exhaustive list).
+
+```yaml
+joinmessage: "%playername% joined"
+quitmessage: "%playername% quit"
+
+webmsgformat: "&color;2[WEB] %playername%: &color;f%message%"
+
+msg:
+    maptypes: "Map Types"
+    players: "Players"
+```
