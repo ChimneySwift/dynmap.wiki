@@ -12,6 +12,7 @@ The original project was developed for hMod by k-zed.
 # Contact #
 * [Minecraft Forums](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1286593-dynmap-dynamic-web-based-maps-for-minecraft)
 * IRC: irc://irc.esper.net/#dynmap ([via web](http://webchat.esper.net/?nick=Webuser&channels=dynmap&prompt=0))
+* [Discord](https://discord.gg/52pqBpw)
 
 # For users #
 
