@@ -1,6 +1,6 @@
 So as many people have noticed by now, running DynMap as-is on Xenon or several other full-time hosting services does not work, and attempting to access the page brings you to a black screen. This tutorial will hopefully help you get around that in just a few simple steps. It requires that you have your own webhosting service (in my case, 1and1.com)
 
-First of all, download the latest version of DynMap here: http://webbukkit.org/jenkins/public/dynmap/dynmap-recommended-bin.zip - and upload the contents to your MC server like you would any other Bukkit plugin.
+First of all, download the latest version of DynMap here: https://www.spigotmc.org/resources/dynmap.274/ - and upload the contents to your MC server like you would any other Bukkit plugin.
 
 Unzip the file above to somewhere in your hard drive, open your FTP application (FileZilla is very good) and log into your webhosting service. You'll have to put the JS files that Xenon won't allow, into a folder somewhere on your webhost. Don't forget to copy "config.js" which is not in the /js/ folder. Remember the URL to this folder. (for me it's www.mavbear.com/map/web/js/)
 
