@@ -32,6 +32,8 @@ Once created, markers can be edited using one of a couple of commands:
 
 Markers can be deleted using the `/dmarker delete <marker-label> set:<markerset-id>` or `/dmarker delete id:<marker-id> set:<markerset-id>` command.
 
+Existing marker sets, and their attributes, can be shown using the `/dmarker listsets` command.
+
 Existing markers, and their attributes, can be shown using the `/dmarker list set:<markerset-id>` command.
 
 ### Marker Icons
