@@ -37,11 +37,11 @@
          * [Apache httpd on Arch Linux](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-Apache-httpd-on-Arch-Linux)
          * [Apache2 on Debian](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-apache2-on-Debian)
          * [Lighttpd on Arch Linux](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-lighttpd-on-Arch-Linux)
-         * [Nginx] (https://github.com/webbukkit/dynmap/wiki/Dynmap-with-nginx---Courtesy-of-cryptk)
+         * [Nginx](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-nginx---Courtesy-of-cryptk)
          * [Nginx on CentOS 6.X](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-Nginx-server-on-Centos)
     * **[[External Webserver on Windows]]**
          * [IIS](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-IIS)
-         * [IIS Advanced] (https://github.com/webbukkit/dynmap/wiki/Dynmap-With-IIS-Using-URL-Rewrite-and-applicationrequestrouting---thanks-to-kekec852)
+         * [IIS Advanced](https://github.com/webbukkit/dynmap/wiki/Dynmap-With-IIS-Using-URL-Rewrite-and-applicationrequestrouting---thanks-to-kekec852)
 
 ### Mod Support
 * [[Support for Minecraft Servers other than CraftBukkit]]
