@@ -1,7 +1,7 @@
 ## **Contents**
 * **[[Home]]**
 * **[[Features]]**
-* **[[Resources]**]
+* **[[Resources]]**
 * **[[Credits]]**
 
 ### **Setup**
