@@ -43,30 +43,32 @@
          * [[Setting up Dynamic Map with IIS]]
          * [[Setting up dynamic map with iis using url rewrite and applicationrequestrouting (thanks to kekec852!)]]
 
+### Mod Support
+* [[Support for Minecraft Servers other than CraftBukkit]]
+* [[Support for MinecraftForge based mods]]
+* [[Support for Tekkit]]
+* [[Custom Block Definitions]]
+* [[Model Definition Files]]
+* [[Texture Definition Files]]
+* [[Defining a Block using a Custom Block Renderer]]
+* [[Defining a Block using a Volumetric Model]]
+* [[Defining a Cuboid Block]]
+* [[Defining a Simple Block]]
+* [[Defining Cuboid Models]]
+* [[Defining Volumetric Models]]
+* [[Special texture file types]]
+* [[Using custom block renderers]]
 
 ### Developers
 * [[How to compile dynmap]]
-* Classes
+* **Classes**
     * [[BoxRenderer Class]]
     * [[FenceWallBlockRenderer Class]]
     * [[PaneRenderer Class]]
     * [[SkullRenderer Class]]
     * [[RedstoneWireRenderer Class]]
     * [[StairBlockRenderer Class]]
-* [[Mod Support]]
-    * [[Support for Minecraft Servers other than CraftBukkit]]
-    * [[Support for MinecraftForge based mods]]
-    * [[Support for Tekkit]]
-    * [[Custom Block Definitions]]
-    * [[Model Definition Files]]
-    * [[Texture Definition Files]]
-    * [[Defining a Block using a Custom Block Renderer]]
-    * [[Defining a Block using a Volumetric Model]]
-    * [[Defining a Cuboid Block]]
-    * [[Defining a Simple Block]]
-    * [[Defining Cuboid Models]]
-    * [[Defining Volumetric Models]]
-    * [[Special texture file types]]
-    * [[Using custom block renderers]]
+* [[Dynmap API]]
+
 
 
