@@ -30,18 +30,18 @@
 * [[Component Configuration]]
 * [[Configuration of worlds]]
 * [[Exporting World Data in Wavefront OBJ Format]]
-* [[External Webserver Advanced]]
-    * [[External Webserver on hosting providers]]
-         * [[Dynmap On Xenon Hosting Service, courtesy of mavbear]]
-    * [[External Webserver on Linux]]
-         * [[Setting up Dynamic Map with Apache httpd under Arch Linux]]
-         * [[Setting up Dynamic Map with apache2 under Debian]]
-         * [[Setting up Dynamic Map with lighttpd under Arch Linux]]
-         * [[Setting up dynamic map with nginx (Courtesy of cryptk)]]
-         * [[Setting up with Nginx server on Centos]]
-    * [[External Webserver on Windows]]
-         * [[Setting up Dynamic Map with IIS]]
-         * [[Setting up dynamic map with iis using url rewrite and applicationrequestrouting (thanks to kekec852!)]]
+* **External Webserver Advanced**
+    * **[[External Webserver on hosting providers]]**
+         * [Xenon Hosting Service](https://github.com/webbukkit/dynmap/wiki/Dynmap-On-Xenon-Hosting-Service,--courtesy-of-mavbear)
+    * **[[External Webserver on Linux]]**
+         * [Apache httpd on Arch Linux](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-Apache-httpd-on-Arch-Linux)
+         * [Apache2 on Debian](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-apache2-on-Debian)
+         * [Lighttpd on Arch Linux](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-lighttpd-on-Arch-Linux)
+         * [Nginx] (https://github.com/webbukkit/dynmap/wiki/Dynmap-with-nginx---Courtesy-of-cryptk)
+         * [Nginx on CentOS 6.X](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-Nginx-server-on-Centos)
+    * **[[External Webserver on Windows]]**
+         * [IIS](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-IIS)
+         * [IIS Advanced] (https://github.com/webbukkit/dynmap/wiki/Dynmap-With-IIS-Using-URL-Rewrite-and-applicationrequestrouting---thanks-to-kekec852)
 
 ### Mod Support
 * [[Support for Minecraft Servers other than CraftBukkit]]
