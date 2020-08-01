@@ -1,35 +1,35 @@
-## Contents
-* [[Home]]
-* [[Features]]
-* [[Resources]]
-* [[Credits]]
+## **Contents**
+* **[[Home]]**
+* **[[Features]]**
+* **[[Resources]**]
+* **[[Credits]]**
 
-### Setup
-* [[Base Plugin Settings]]
+### **Setup**
+* **[[Base Plugin Settings]]**
     * [[Installation]]
     * [[Configuration.txt]]
     * [[Permissions]]
     * [[Commands]]
-* [[Web Setup]]
+* **[[Web Setup]]**
     * [[Internal Webserver]]
     * [[External Webserver Basics]]
     * [[Web ui login support and permissions]]
     * [[Web UI Parameters]]
-* [[Dmap]]
-* [[Dmarker]]
-* [[HD Map Configuration]]
-* [[World and template settings]]
+* **[[Dmap]]**
+* **[[Dmarker]]**
+* **[[HD Map Configuration]]**
+* **[[World and template settings]]**
 
 ### Advanced Configuration
-* [[Advanced Map Configuration]]
+* **[[Advanced Map Configuration]]**
     * [[Full list of predefined perspectives]]
     * [[Defining Custom Lightings]]
     * [[Defining Custom Perspectives]]
     * [[Defining Custom Shaders]]
     * [[Color Schemes]]
-* [[Component Configuration]]
-* [[Configuration of worlds]]
-* [[Exporting World Data in Wavefront OBJ Format]]
+* **[[Component Configuration]]**
+* **[[Configuration of worlds]]**
+* **[[Exporting World Data in Wavefront OBJ Format]]**
 * **External Webserver Advanced**
     * **[[External Webserver on hosting providers]]**
          * [Xenon Hosting Service](https://github.com/webbukkit/dynmap/wiki/Dynmap-On-Xenon-Hosting-Service,--courtesy-of-mavbear)
@@ -43,24 +43,24 @@
          * [IIS](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-IIS)
          * [IIS Advanced](https://github.com/webbukkit/dynmap/wiki/Dynmap-With-IIS-Using-URL-Rewrite-and-applicationrequestrouting---thanks-to-kekec852)
 
-### Mod Support
-* [[Support for Minecraft Servers other than CraftBukkit]]
-* [[Support for MinecraftForge based mods]]
-* [[Support for Tekkit]]
-* [[Custom Block Definitions]]
-* [[Model Definition Files]]
-* [[Texture Definition Files]]
-* [[Defining a Block using a Custom Block Renderer]]
-* [[Defining a Block using a Volumetric Model]]
-* [[Defining a Cuboid Block]]
-* [[Defining a Simple Block]]
-* [[Defining Cuboid Models]]
-* [[Defining Volumetric Models]]
-* [[Special texture file types]]
-* [[Using custom block renderers]]
+### **Mod Support**
+* **[[Support for Minecraft Servers other than CraftBukkit]]**
+* **[[Support for MinecraftForge based mods]]**
+* **[[Support for Tekkit]]**
+* **[[Custom Block Definitions]]**
+* **[[Model Definition Files]]**
+* **[[Texture Definition Files]]**
+* **[[Defining a Block using a Custom Block Renderer]]**
+* **[[Defining a Block using a Volumetric Model]]**
+* **[[Defining a Cuboid Block]]**
+* **[[Defining a Simple Block]]**
+* **[[Defining Cuboid Models]]**
+* **[[Defining Volumetric Models]]**
+* **[[Special texture file types]]**
+* **[[Using custom block renderers]]**
 
-### Developers
-* [[How to compile dynmap]]
+### **Developers**
+* **[[How to compile dynmap]]**
 * **Classes**
     * [[BoxRenderer Class]]
     * [[FenceWallBlockRenderer Class]]
@@ -68,7 +68,7 @@
     * [[SkullRenderer Class]]
     * [[RedstoneWireRenderer Class]]
     * [[StairBlockRenderer Class]]
-* [[Dynmap API]]
+* **[[Dynmap API]]**
 
 
 
