@@ -26,7 +26,7 @@
     * [[Defining Custom Lightings]]
     * [[Defining Custom Perspectives]]
     * [[Defining Custom Shaders]]
-    * 
+    * [[Color Schemes]]
 * [[Component Configuration]]
 * [[Configuration of worlds]]
 * [[Exporting World Data in Wavefront OBJ Format]]
@@ -68,8 +68,5 @@
     * [[Defining Volumetric Models]]
     * [[Special texture file types]]
     * [[Using custom block renderers]]
-
-### Other
-* [[Color Schemes]]
 
 
