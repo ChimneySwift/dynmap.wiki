@@ -172,7 +172,7 @@ As of 0.20, a new type of map definition has been provided - the HDMap.  This ma
 
 ### Language Translations
 
-All the normal display labels are now tailoraable in configuration.txt. There are still some error messages and such that cannot be tailored.
+All the normal display labels are now tailorable in configuration.txt. There are still some error messages and such that cannot be tailored.
 
 The options are not all grouped together, but all of these can be found near the bottom of the configuration file, such as below (not an exhaustive list).
 
