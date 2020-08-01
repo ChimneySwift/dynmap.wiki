@@ -7,12 +7,12 @@ The original project was developed for hMod by k-zed.
 
 **Quick Links**- [Bukkit Plugin](https://dev.bukkit.org/projects/dynmap) - [Forge Mod](https://minecraft.curseforge.com/projects/dynmapforge) + [BlockScan](http://dynmap.us/builds/DynmapBlockScan/) - [Latest Builds](http://dynmap.us/builds/)
 
-# Note: 1.13+ is in _alpha_, check for updates on the main download pages. It will arrive when it arrives. Please be respectful, search for issues before logging any problems, and help others.
 
 # Contact #
+* [Discord](https://discord.gg/52pqBpw)
+* [Dynmap Subreddit](https://www.reddit.com/r/Dynmap/)
 * [Minecraft Forums](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1286593-dynmap-dynamic-web-based-maps-for-minecraft)
 * IRC: irc://irc.esper.net/#dynmap ([via web](http://webchat.esper.net/?nick=Webuser&channels=dynmap&prompt=0))
-* [Discord](https://discord.gg/52pqBpw)
 
 # For users #
 
