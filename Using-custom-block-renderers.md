@@ -12,22 +12,22 @@ Custom block renderer always generate a defined sequence of patches (surfaces to
 
 ## Existing Custom Block Renderers
 The following Custom Block Renderers are provided by Dynmap, and can be used for new custom blocks when appropriate.  
-* [[Class org.dynmap.hdmap.renderer.BoxRenderer]] - the renderer used to implement [cubiod models](Defining-cuboid-models)
+* [Class org.dynmap.hdmap.renderer.BoxRenderer](https://github.com/webbukkit/dynmap/wiki/BoxRenderer-Class) - the renderer used to implement [cubiod models](Defining-cuboid-models)
 * Class org.dynmap.hdmap.renderer.CTMVertTextureRenderer
-* [[Class org.dynmap.hdmap.renderer.FenceWallBlockRenderer]] - the renderer used for fences and walls
+* [Class org.dynmap.hdmap.renderer.FenceWallBlockRenderer](https://github.com/webbukkit/dynmap/wiki/FenceWallBlockRenderer-Class) - the renderer used for fences and walls
 * Class org.dynmap.hdmap.renderer.FrameRenderer
 * Class org.dynmap.hdmap.renderer.ImmibisMicroRenderer
-* [[Class org.dynmap.hdmap.renderer.PaneRenderer]] - the renderer used for glass panes and iron fences
+* [Class org.dynmap.hdmap.renderer.PaneRenderer](https://github.com/webbukkit/dynmap/wiki/PaneRenderer-Class) - the renderer used for glass panes and iron fences
 * Class org.dynmap.hdmap.renderer.RailCraftSlabBlockRenderer
 * Class org.dynmap.hdmap.renderer.RailCraftTrackRenderer
-* [[Class org.dynmap.hdmap.renderer.RedstoneWireRenderer]] - the renderer used for redstone wire
+* [Class org.dynmap.hdmap.renderer.RedstoneWireRenderer](https://github.com/webbukkit/dynmap/wiki/RedstoneWireRenderer-Class) - the renderer used for redstone wire
 * Class org.dynmap.hdmap.renderer.RotatedBoxRenderer
 * Class org.dynmap.hdmap.renderer.RotatedPatchRenderer
 * Class org.dynmap.hdmap.renderer.RPMicroRenderer
 * Class org.dynmap.hdmap.renderer.RPRotatedBoxRenderer
 * Class org.dynmap.hdmap.renderer.RPSupportFrameRenderer
-* [[Class org.dynmap.hdmap.renderer.SkullRenderer]] - the renderer used for vanilla skulls/heads 
-* [[Class org.dynmap.hdmap.renderer.StairBlockRenderer]] - the renderer used for standard stairs blocks
+* [Class org.dynmap.hdmap.renderer.SkullRenderer](https://github.com/webbukkit/dynmap/wiki/SkullRenderer-Class) - the renderer used for vanilla skulls/heads 
+* [Class org.dynmap.hdmap.renderer.StairBlockRenderer](https://github.com/webbukkit/dynmap/wiki/StairBlockRenderer-Class) - the renderer used for standard stairs blocks
 * Class org.dynmap.hdmap.renderer.TFCLooseRockRenderer
 * Class org.dynmap.hdmap.renderer.TFCSupportRenderer
 * Class org.dynmap.hdmap.renderer.TFCWoodRenderer
