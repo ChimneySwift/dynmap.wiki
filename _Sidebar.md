@@ -3,6 +3,7 @@
 * **[[Features]]**
 * **[[Resources]]**
 * **[[Credits]]**
+* **[[FAQ]]**
 
 ### **Setup**
 * **[[Base Plugin Settings]]**
