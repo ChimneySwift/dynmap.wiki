@@ -1,7 +1,3 @@
-# This page is currently under construction as a part of the great wiki revamp of August 2020, please standby or contact @FedUpWithTech on the [Dynmap Discord](https://discord.gg/52pqBpw) to find out how to help out
-
-***
-
 # Installation
 ### This page is a user-friendly and simple explanation of how to install Dynmap and make it accessible to your players. User generated video tutorials are [located at the bottom of the page](#Video-Tutorials)
 
@@ -28,5 +24,22 @@ to
 `[dynmap] Web server started on address 0.0.0.0:8123`  
 If there is an error here your port is likely in use already or there is a firewall issue on your OS. These issues are a bit too specific to cover in a guide so please contact the Dynmap team for support. However, if Dynmap did start correctly and there are no other related errors in the log then there was likely an issue with port forwarding or a firewall somewhere. First go to [canyouseeme.org](https://www.canyouseeme.org/) and enter your ip address and your port. It will check if the port is open, if it isn't then the issue lies in a firewall or your router. More information about port forwarding, how to do it, what it means, and what are the risks visit [this site.](https://portforward.com/) For all other issues or if you are still unable to open a port then contact the Dynmap team for support.
 
-## Configuring Dynmap
 ## Video Tutorials
+All of these tutorials are not produced by the Dynmap team and should be used as a reference in addition to the documentation on the Official Dynmap Wiki. We will try to update this list as new videos are produced and notify users of videos that are outdated.
+### MCProHosting
+[![MCProHosting Dynmap Tutorial](https://img.youtube.com/vi/hBOUkcm9EWc/0.jpg)](https://youtu.be/hBOUkcm9EWc)
+
+### Apex Hosting
+[![Apex Hosting Dynmap Tutorial](https://img.youtube.com/vi/wutb1v3vwnI/0.jpg)](https://youtu.be/wutb1v3vwnI)
+
+### Shockbyte
+[![Shockbyte Dynmap Tutorial](https://img.youtube.com/vi/7zVzSsw3Tjs/0.jpg)](https://youtu.be/7zVzSsw3Tjs)
+
+### PebbleHost
+[![PebbleHost Dynmap Tutorial](https://img.youtube.com/vi/2baMb8O0BGs/0.jpg)](https://youtu.be/2baMb8O0BGs)
+
+### Server.pro
+[![Server.pro Dynmap Tutorial](https://img.youtube.com/vi/QbajD9ZfWOw/0.jpg)](https://youtu.be/QbajD9ZfWOw)
+
+### RAMshard
+[![RAMshard Dynmap Tutorial](https://img.youtube.com/vi/1kaaezzA7Uc/0.jpg)](https://youtu.be/1kaaezzA7Uc)
