@@ -24,7 +24,7 @@ If you want the map to be accessible for others, you have two options:
 # Big Webservers #
 If you are hosting a Apache or lighttpd server, you might want to be able to get to the Dynmap-map from the same url as your website. Like *http://www.yourwebsite.com/dynmap/* instead of *http://www.yourwebsite.com:8123/*. If this is the case, you can pick your webserver from the list below.
 
-* apache2 under Debian/Ubuntu: [[Setting up Dynamic Map with Apache2 under Debian]]
-* apache/httpd under Arch Linux: [[Setting up Dynamic Map with apache/httpd under Arch Linux]]
-* lighttpd under Arch Linux: [[Setting up Dynamic Map with lighttpd under Arch Linux]]
-* nginx [[Setting-up-with-Nginx-server-on-Centos]] (courtesy of LukeHandle)
+* apache2 under Debian/Ubuntu: [[Dynmap with Apache httpd on Arch Linux]]
+* apache/httpd under Arch Linux: [[Dynmap with apache2 on Debian]]
+* lighttpd under Arch Linux: [[Dynmap with lighttpd on Arch Linux]]
+* nginx [[Dynmap with Nginx]] (courtesy of cryptk)
