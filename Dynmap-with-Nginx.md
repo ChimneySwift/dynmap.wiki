@@ -1,3 +1,5 @@
+Page courtesy of: cryptk
+
 Here is an nginx configuration that gets dynmap properly serving through an nginx web server using an external web server (not proxying to dynmap).  This information assumes the following:
 
 - Your document root for dynmap is at /srv/dynmap
