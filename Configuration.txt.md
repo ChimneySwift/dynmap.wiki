@@ -60,31 +60,31 @@ This section allows you to configure any and all of Dynmap's functionality. Not 
 components:
 ```
 #### [Client Configuration Component](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#client-configuration-component) 
-This is a required component for Dynmap to run, there are no settings.  
+This is a required component for Dynmap to run, there are no settings.   
 **Default is Enabled.** 
 ```
   - class: org.dynmap.ClientConfigurationComponent
 ``` 
 #### [Internal Client Update Component](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#internal-client-update-component) 
-This component controls Dynmap updating web clients that are connected to the internal web server. It should be enabled if you are using the internal webserver and DISABLED if you are using an external webserver.  
+This component controls Dynmap updating web clients that are connected to the internal web server. It should be enabled if you are using the internal webserver and DISABLED if you are using an external webserver.   
 **Default is Enabled.** 
 ```
   - class: org.dynmap.InternalClientUpdateComponent
 ``` 
 #### [JsonFileClientUpdateComponent](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#json-file-client-update-component)
-This component controls Dynmap updating web clients that are connected to an external web server. It should NOT be enabled if you are using the internal web server and ENABLED if you are using an external webserver.  
+This component controls Dynmap updating web clients that are connected to an external web server. It should NOT be enabled if you are using the internal web server and ENABLED if you are using an external webserver.   
 **Default is Disabled.**     
 ```
   #- class: org.dynmap.JsonFileClientUpdateComponent
 ```
 #### [SimpleWebChatComponent](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#simple-chat-component)  
-This component controls the Server -> Web part of the chat bridge. Disabling this component will stop the server sending chat messages to the Web but it will NOT stop the web from sending chat to the server.  
+This component controls the Server -> Web part of the chat bridge. Disabling this component will stop the server sending chat messages to the Web but it will NOT stop the web from sending chat to the server.   
 **Default is Enabled.** 
 ```
   - class: org.dynmap.SimpleWebChatComponent
 ```    
 #### [Markers Component](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#markers-component)   
-This component controls the built in map-marker functionality. It controls markers set via `/dmarker`, marker signs, and the API. 
+This component controls the built in map-marker functionality. It controls markers set via `/dmarker`, marker signs, and the API.  
 **Default is Enabled.**  
 ```
   - class: org.dynmap.MarkersComponent
@@ -93,28 +93,28 @@ This component controls the built in map-marker functionality. It controls marke
 These components control the user-experience of Dynmap. They adjust things like what elements are visible to the web client or custom logos visible to web users. For simplicities sake, the options for each of these components has been removed and can be found on the [Component Configuration Page.](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#client-side-chat-components) 
  
 #### [Chat](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#chat-client-component) 
-This component controls the Web -> Server part of the chat bridge. Disabling this component will disable web users from sending chat messages but not disable them from receiving chat messages. If you disable this component we highly recommend disabling the chat box component to completely remove that interface from the web.  
+This component controls the Web -> Server part of the chat bridge. Disabling this component will disable web users from sending chat messages but not disable them from receiving chat messages. If you disable this component we highly recommend disabling the chat box component to completely remove that interface from the web.   
 **Default is Enabled.** 
 ```  
   - class: org.dynmap.ClientComponent
     type: chat 
 ``` 
 #### [Chat Balloon](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#chat-balloon-client-component) 
-This component allows pop-up chat balloons above player markers. Disabling it will stop chat messages from appearing above player's heads on the map. This component requires the player markers component to be enabled. 
+This component allows pop-up chat balloons above player markers. Disabling it will stop chat messages from appearing above player's heads on the map. This component requires the player markers component to be enabled.  
 **Default is Enabled.**  
 ```
   - class: org.dynmap.ClientComponent
     type: chatballoon 
 ``` 
 #### [Chatbox](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#chat-box-client-component) 
-This component controls the web-chat interface. It controls how many lines of chat are viewable, the delay for messages, and if player faces are visible in the chat window. Disabling this will not disable web users from chatting, just hides the window. If you disable this component make sure to also disable the Chat component and vice versa. 
+This component controls the web-chat interface. It controls how many lines of chat are viewable, the delay for messages, and if player faces are visible in the chat window. Disabling this will not disable web users from chatting, just hides the window. If you disable this component make sure to also disable the Chat component and vice versa.  
 **Default is Enabled.**  
 ```
   - class: org.dynmap.ClientComponent
     type: chatbox 
 ``` 
 #### [Player Markers](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#player-markers-component) 
-This component controls if player positions and names are shown on the map. This component must be enabled for the Chat Balloon component to function. Disabling this component will completely remove the player markers from the map. 
+This component controls if player positions and names are shown on the map. This component must be enabled for the Chat Balloon component to function. Disabling this component will completely remove the player markers from the map.  
 **Default is Enabled.**  
 ```
   - class: org.dynmap.ClientComponent
@@ -122,7 +122,7 @@ This component controls if player positions and names are shown on the map. This
 ``` 
 #### [Digital Clock](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#digital-clock-component) 
 Note: Only one clock can be enabled at a time. 
-This Component shows a simple digital clock corresponding to the in-game time of the world currently being viewed. This clock is fairly accurate on Vanilla Minecraft but can often be inaccurate on Modded Minecraft or if you have any plugins that allow per-user time of day. 
+This Component shows a simple digital clock corresponding to the in-game time of the world currently being viewed. This clock is fairly accurate on Vanilla Minecraft but can often be inaccurate on Modded Minecraft or if you have any plugins that allow per-user time of day.  
 **Default is Disabled.**  
 ```
   #- class: org.dynmap.ClientComponent
@@ -130,14 +130,14 @@ This Component shows a simple digital clock corresponding to the in-game time of
 ``` 
 #### [Time of Day Clock](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#time-of-day-clock-component) 
 Note: Only one clock can be enabled at a time. 
-This Component shows a complex time-of-day clock corresponding to the in-game time of the world currently being viewed. Sun and Moon icons appear to traverse the clock This clock is fairly accurate on Vanilla Minecraft but can often be inaccurate on Modded Minecraft or if you have any plugins that allow per-user time of day.  
+This Component shows a complex time-of-day clock corresponding to the in-game time of the world currently being viewed. Sun and Moon icons appear to traverse the clock This clock is fairly accurate on Vanilla Minecraft but can often be inaccurate on Modded Minecraft or if you have any plugins that allow per-user time of day.   
 **Default is Enabled.**  
 ```
   - class: org.dynmap.ClientComponent
     type: timeofdayclock 
 ``` 
 #### [Link Button](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#link-component) 
-This component adds a link button in the bottom right corner of the web interface that contains a link to the current map view. This button can be right-clicked and the link copied so that you can bookmark a location or share that view with someone else. Disabling this component will remove the link button from the web interface, manually copying the link from the URL will still allow you to save the current perspective. 
+This component adds a link button in the bottom right corner of the web interface that contains a link to the current map view. This button can be right-clicked and the link copied so that you can bookmark a location or share that view with someone else. Disabling this component will remove the link button from the web interface, manually copying the link from the URL will still allow you to save the current perspective.   
 **Default is Enabled.**   
 ```
   - class: org.dynmap.ClientComponent
@@ -145,14 +145,14 @@ This component adds a link button in the bottom right corner of the web interfac
 ``` 
 #### [Coordinate Panel](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#coord-component) 
 Note: This is only accurate on the 2D view. The 3D view cannot accurately show perfectly correct coordinates.
-This component controls the Coordinate Panel in the top left portion of the web interface. It displays the in-game coordinates of where the mouse pointer currently is. Disabling this will remove the Coordinate Panel from the web interface.
+This component controls the Coordinate Panel in the top left portion of the web interface. It displays the in-game coordinates of where the mouse pointer currently is. Disabling this will remove the Coordinate Panel from the web interface.  
 **Default is Enabled.** 
 ```
   - class: org.dynmap.ClientComponent
     type: coord 
 ``` 
 #### [Logo](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#logo-component) 
-This component allows you to place a custom image in one of the corners of the map. Traditionally, this is a server logo or other branding and should be a PNG for transparency. A semi-transparent white background will be the background of the image. This does not scale images at all, the size of images uploaded will be the size on the screen (a 512x512 logo will be 512x512 on the web map).
+This component allows you to place a custom image in one of the corners of the map. Traditionally, this is a server logo or other branding and should be a PNG for transparency. A semi-transparent white background will be the background of the image. This does not scale images at all, the size of images uploaded will be the size on the screen (a 512x512 logo will be 512x512 on the web map).   
 **Default is Disabled.**   
  
 ```
@@ -160,7 +160,7 @@ This component allows you to place a custom image in one of the corners of the m
   #  type: logo 
 ``` 
 #### [Inactive Timeout]() 
-This component controls the inactive timer of the internal webserver. If you are using the internal webserver and would like users to be timed out from viewing the map after a set period of time, enable this. A custom timeout length and timeout page can be set.
+This component controls the inactive timer of the internal webserver. If you are using the internal webserver and would like users to be timed out from viewing the map after a set period of time, enable this. A custom timeout length and timeout page can be set.  
 **Default is Disabled.**  
 ```
   #- class: org.dynmap.ClientComponent
@@ -170,7 +170,7 @@ This component controls the inactive timer of the internal webserver. If you are
 ***
 
 ### display-whitelist 
-This defines whether to count hiddenplayers.txt as a whitelist or not. Hiddenplayers.txt allows you to hide certain usernames from showing up on the web sidebar, if display-whitelist is set to true, only players in hiddenplayers.txt will show on the web sidebar. 
+This defines whether to count hiddenplayers.txt as a whitelist or not. Hiddenplayers.txt allows you to hide certain usernames from showing up on the web sidebar, if display-whitelist is set to true, only players in hiddenplayers.txt will show on the web sidebar.   
 The default is: 
 ```
 display-whitelist: false
@@ -179,7 +179,7 @@ display-whitelist: false
 ***
 
 ### renderinterval 
-This defines how often dynmap attempts to render tiles. Each tile is an image of your map, the size can range from just a few blocks^2 to thousands^2 depending on quality profile and zoom level of the tile being rendered. The average map will have tens of thousands of tiles, this setting should not be set above 1. It is measured in tiles per second. 
+This defines how often dynmap attempts to render tiles. Each tile is an image of your map, the size can range from just a few blocks^2 to thousands^2 depending on quality profile and zoom level of the tile being rendered. The average map will have tens of thousands of tiles, this setting should not be set above 1. It is measured in tiles per second.   
 The default is: 
 ```
 renderinterval: 1
@@ -188,7 +188,7 @@ renderinterval: 1
 ***
 
 ### renderacceleratethreshold 
-This defines a threshold for how many tiles can end up in the render queue before Dynmap attempts to accelerate rendering tiles. Setting this too low can cause performance issues. It is measured in tiles. 
+This defines a threshold for how many tiles can end up in the render queue before Dynmap attempts to accelerate rendering tiles. Setting this too low can cause performance issues. It is measured in tiles.   
 The default is: 
 ```
 renderacceleratethreshold: 60
@@ -197,7 +197,7 @@ renderacceleratethreshold: 60
 ***
 
 ### renderaccelerateinterval 
-This settings defines the speed Dynmap will attempt to render at once the renderacceleratethreshold has been reached. Settings this too low may cause performance issues. It is measured in tiles per second. 
+This settings defines the speed Dynmap will attempt to render at once the renderacceleratethreshold has been reached. Settings this too low may cause performance issues. It is measured in tiles per second.   
 The default is: 
 ```
 renderaccelerateinterval: 0.2
@@ -206,7 +206,7 @@ renderaccelerateinterval: 0.2
 ***
 
 ### tiles-rendered-at-once
-This setting controls how many tiles Dynmap attempts to update at once. This works in combination with renderinterval to greatly change the amount of tiles rendered per second. It is not recokmmended setting this value higher than the amount of CPU cores your server has. The default value is unset and Dynmap uses half the number of CPU cores on the server. Changing this setting will greatly affect server performance during full-renders and radius-renders but only have a marginal impact during regular update-renders. It is measured in tiles. 
+This setting controls how many tiles Dynmap attempts to update at once. This works in combination with renderinterval to greatly change the amount of tiles rendered per second. It is not recommended setting this value higher than the amount of CPU cores your server has. The default value is unset and Dynmap uses half the number of CPU cores on the server. Changing this setting will greatly affect server performance during full-renders and radius-renders but only have a marginal impact during regular update-renders. It is measured in tiles.    
 The default is: 
 ```
 #tiles-rendered-at-once: 2
@@ -215,7 +215,7 @@ The default is:
 ***
 
 ### usenormalthreadpriority
-This setting tells Windows Operating systems to run the Dynmap render process at a normal priority (versus low priority as is standard for background processes. This can help make update renders more consistent and prevent Windows from stopping long renders. Linux pretty much ignores this setting but can result in unexpected behavior. 
+This setting tells Windows Operating systems to run the Dynmap render process at a normal priority (versus low priority as is standard for background processes. This can help make update renders more consistent and prevent Windows from stopping long renders. Linux pretty much ignores this setting but can result in unexpected behavior.   
 The default is: 
 ```
 usenormalthreadpriority: true 
@@ -224,7 +224,7 @@ usenormalthreadpriority: true
 ***
 
 ### saverestorepending 
-This setting allows Dynmap to store render queues to resume a render after a server restart. We don't recommend you change this setting unless you have issues with Dynmap at startup or you have a very low power server. 
+This setting allows Dynmap to store render queues to resume a render after a server restart. We don't recommend you change this setting unless you have issues with Dynmap at startup or you have a very low power server.  
 The default is: 
 ```
 saverestorepending: true 
@@ -233,7 +233,7 @@ saverestorepending: true
 ***
 
 ### save-pending-period
-This setting controls how often Dynmap saves the render queue to disk for crash recovery of jobs. This is measured in seconds. 
+This setting controls how often Dynmap saves the render queue to disk for crash recovery of jobs. This is measured in seconds.  
 The default is: 
 ```
 save-pending-period: 900
@@ -242,7 +242,7 @@ save-pending-period: 900
 ***
 
 ### zoomoutperiod 
-This setting controls how often Dynmap checks to update zoom-out tiles. These are the tiles with "z" in the name, as they cover very large portions of the map Dynmap does not update the zoomout tiles with the same frequency as standard tiles. Setting this too low will result in performance decreases, setting this too high will result in slower updating of the zoomout tiles and cause the zoomed out tiles to be outdated. This is measured in seconds. 
+This setting controls how often Dynmap checks to update zoom-out tiles. These are the tiles with "z" in the name, as they cover very large portions of the map Dynmap does not update the zoomout tiles with the same frequency as standard tiles. Setting this too low will result in performance decreases, setting this too high will result in slower updating of the zoomout tiles and cause the zoomed out tiles to be outdated. This is measured in seconds.   
 The default is: 
 ```
 zoomoutperiod: 30
@@ -251,7 +251,7 @@ zoomoutperiod: 30
 ***
 
 ### initial-zoomout-validate 
-This setting controls if Dynmap checks to see if the zoomout tiles are up-to-date on server startup. This can be an easy way to force-update the zoomout tiles if some are out of date however can cause large performance penalties on server startup due to the large amount of rendering Dynmap will be doing. 
+This setting controls if Dynmap checks to see if the zoomout tiles are up-to-date on server startup. This can be an easy way to force-update the zoomout tiles if some are out of date however can cause large performance penalties on server startup due to the large amount of rendering Dynmap will be doing.   
 The default is: 
 ```
 initial-zoomout-validate: true
@@ -260,7 +260,7 @@ initial-zoomout-validate: true
 ***
 
 ### tileupdatedelay
-This setting controls how long to delay tile updates after Dynmap detects a change from render-triggers. This setting should not be set too low as it may cause Dynmap to re-render the same tiles repeatedly. This settings can also be overridden in worlds.txt on a per-world or per-map basis to allow fine tuned control of how quickly Dynmap updates maps after activity. This is measured in seconds. 
+This setting controls how long to delay tile updates after Dynmap detects a change from render-triggers. This setting should not be set too low as it may cause Dynmap to re-render the same tiles repeatedly. This settings can also be overridden in worlds.txt on a per-world or per-map basis to allow fine tuned control of how quickly Dynmap updates maps after activity. This is measured in seconds.  
 The default is: 
 ```
 tileupdatedelay: 30
@@ -269,7 +269,7 @@ tileupdatedelay: 30
 ***
 
 ### enabletilehash
-This setting controls whether or not Dynmap compares the hashes of the tiles when it triggers an update. If the tile after an update is the same exact image (no visible changes) it will skip updating that tile to save resources. We do not recommend disabling this setting.
+This setting controls whether or not Dynmap compares the hashes of the tiles when it triggers an update. If the tile after an update is the same exact image (no visible changes) it will skip updating that tile to save resources. We do not recommend disabling this setting.  
 The default is: 
 ```
 enabletilehash: true
@@ -278,7 +278,7 @@ enabletilehash: true
 ***
 
 ### hideores 
-This setting tells Dynmap to render ores as regular stone. This only works with the default texture pack and is just a simple texture swap. Enabling this after the map has been rendered will require a re-render. 
+This setting tells Dynmap to render ores as regular stone. This only works with the default texture pack and is just a simple texture swap. Enabling this after the map has been rendered will require a re-render.  
 The default is: 
 ```
 #hideores: true
@@ -287,7 +287,7 @@ The default is:
 ***
 
 ### better-grass 
-This setting tells Dynmap to render grass and snow blocks in the [BetterGrass (Optifine) style](https://boilercraft.com/images/dynmap/bettergrass.png). Changing this setting after the map has been rendered will require a re-render.
+This setting tells Dynmap to render grass and snow blocks in the [BetterGrass (Optifine) style](https://boilercraft.com/images/dynmap/bettergrass.png). Changing this setting after the map has been rendered will require a re-render.  
 The default is: 
 ```
 #better-grass: true
@@ -296,7 +296,7 @@ The default is:
 ***
 
 ### smooth-lighting
-This setting tells Dynmap to use smooth-lighting when rendering the map. For an example, adjust the smooth lighting option in your Minecraft client. This setting can be overridden in worlds.txt on a per-world or per-map basis. Adjusting this setting after the map has been rendered will require a re-render.  
+This setting tells Dynmap to use smooth-lighting when rendering the map. For an example, adjust the smooth lighting option in your Minecraft client. This setting can be overridden in worlds.txt on a per-world or per-map basis. Adjusting this setting after the map has been rendered will require a re-render.     
 The default is: 
 ```
 smooth-lighting: true
@@ -305,7 +305,7 @@ smooth-lighting: true
 ***
 
 ### use-brightness-table
-This setting tells Dynmap to use the light level of the blocks in the world to determine brightness. If set to false Dynmap will use the legacy lighting curve to render the map. This setting can be overridden in worlds.txt on a per-world or per-map basis. Adjusting this setting after the map has been rendered will require a re-render. 
+This setting tells Dynmap to use the light level of the blocks in the world to determine brightness. If set to false Dynmap will use the legacy lighting curve to render the map. This setting can be overridden in worlds.txt on a per-world or per-map basis. Adjusting this setting after the map has been rendered will require a re-render.  
 The default is: 
 ```
 use-brightness-table: true
@@ -314,7 +314,7 @@ use-brightness-table: true
 ***
 
 ### block-alias 
-This setting allows specific blocks to be hidden or appear as other blocks on the map. It is most useful for hiding this like chests or mob spawners however it can also be used to define simple placeholders for custom blocks from other mods. This setting has very specific syntax and must be set as `"minecraft:block": "minecraft:replacement"` If you are not using the modded version of Dynmap you don't have to include `minecraft:`.
+This setting allows specific blocks to be hidden or appear as other blocks on the map. It is most useful for hiding this like chests or mob spawners however it can also be used to define simple placeholders for custom blocks from other mods. This setting has very specific syntax and must be set as `"minecraft:block": "minecraft:replacement"` If you are not using the modded version of Dynmap you don't have to include `minecraft:`.  
 The default is: 
 ```
 block-alias:
@@ -325,7 +325,7 @@ block-alias:
 ***
 
 ### image-format 
-This setting controls what file type and compression Dynmap should use when saving the tiles. Dynmap supports PNG, JPG, and (WEBP)[] files as well as different quality levels of JPG files. The standard profiles are `png, jpg, jpg-q75, jpg-q80, jpg-q85, jpg-q90, jpg-q95, jpg-q100`. PNG files are uncompressed and allow for the highest quality image of the map however take up the most space. JPG allows you to compress the images and save on space as well as network bandwidth with significantly smaller files. This setting can be overridden in worlds.txt on a per-world or per-map basis. **NOTE:** To use WEBP you must use Dynmap build 426 or later and include the webp tools on their system. [For detailed instructions on WEBP see this Reddit post.](https://www.reddit.com/r/Dynmap/comments/ji7h87/support_for_webp_map_image_format_in_31snapshot/) 
+This setting controls what file type and compression Dynmap should use when saving the tiles. Dynmap supports PNG, JPG, and (WEBP)[] files as well as different quality levels of JPG files. The standard profiles are `png, jpg, jpg-q75, jpg-q80, jpg-q85, jpg-q90, jpg-q95, jpg-q100`. PNG files are uncompressed and allow for the highest quality image of the map however take up the most space. JPG allows you to compress the images and save on space as well as network bandwidth with significantly smaller files. This setting can be overridden in worlds.txt on a per-world or per-map basis. **NOTE:** To use WEBP you must use Dynmap build 426 or later and include the webp tools on their system. [For detailed instructions on WEBP see this Reddit post.](https://www.reddit.com/r/Dynmap/comments/ji7h87/support_for_webp_map_image_format_in_31snapshot/)  
 The default is: 
 ``` 
 image-format: jpg-q90
@@ -334,7 +334,7 @@ image-format: jpg-q90
 ***
 
 ### use-generated-textures 
-This setting controls how Dynmap renders water and lava textures. If set true, Dynmap renders fluids as they appear in game. If set false, Dynmap renders static textures. 
+This setting controls how Dynmap renders water and lava textures. If set true, Dynmap renders fluids as they appear in game. If set false, Dynmap renders static textures.  
 The default is: 
 ```
 use-generated-textures: true
@@ -343,7 +343,7 @@ use-generated-textures: true
 ***
 
 ### correct-water-lighting 
-This setting controls how Dynmap renders light levels of water and blocks under water. If set true, Dynmap renders fluids and blocks as they appear in game. If set false, Dynmap uses the legacy (darker) lighting engine. 
+This setting controls how Dynmap renders light levels of water and blocks under water. If set true, Dynmap renders fluids and blocks as they appear in game. If set false, Dynmap uses the legacy (darker) lighting engine.  
 The default is: 
 ```
 correct-water-lighting: true
@@ -352,7 +352,7 @@ correct-water-lighting: true
 ***
 
 ### transparent-leaves 
-This setting controls whether or not Dynmap renders leaves as transparent. This setting needs to be set false for some mods and modded server versions for compatibility. There is no performance difference on vanilla. 
+This setting controls whether or not Dynmap renders leaves as transparent. This setting needs to be set false for some mods and modded server versions for compatibility. There is no performance difference on vanilla.  
 The default is: 
 ```
 transparent-leaves: true
@@ -361,7 +361,7 @@ transparent-leaves: true
 ***
 
 ### ctm-support 
-This setting controls whether or not Dynmap uses the Connected Texture Mod (CTM) to render connected or multiblock textures. This is usually required by most texture packs/mods and should not be normally changed.
+This setting controls whether or not Dynmap uses the Connected Texture Mod (CTM) to render connected or multiblock textures. This is usually required by most texture packs/mods and should not be normally changed.  
 The default is: 
 ``` 
 ctm-support: true
@@ -370,7 +370,7 @@ ctm-support: true
 ***
 
 ### custom-colors-support 
-This setting controls if Dynmap uses Custom Colors in texture packs to render the map. This is most useful for custom grass/water/leaf colors in texture packs, it does not affect custom biome shading. This is usually required by most texture packs/mods and should not be normally changed. 
+This setting controls if Dynmap uses Custom Colors in texture packs to render the map. This is most useful for custom grass/water/leaf colors in texture packs, it does not affect custom biome shading. This is usually required by most texture packs/mods and should not be normally changed.  
 The default is: 
 ``` 
 custom-colors-support: true
@@ -379,7 +379,7 @@ custom-colors-support: true
 ***
 
 ### fetchskins 
-This setting controls if Dynmap should fetch custom player skins for player markers. By default it is enabled. If this is disabled Dynmap will show all players with the Steve skin. 
+This setting controls if Dynmap should fetch custom player skins for player markers. By default it is enabled. If this is disabled Dynmap will show all players with the Steve skin.  
 The default is: 
 ```
 #fetchskins: false
@@ -388,7 +388,7 @@ The default is:
 ***
 
 ### refreshskins 
-This setting controls if Dynmap should update player skins once it has saved them. By default it is enabled. If this is disabled player skins will not update automatically. 
+This setting controls if Dynmap should update player skins once it has saved them. By default it is enabled. If this is disabled player skins will not update automatically.  
 The default is: 
 ```
 #refreshskins: false
@@ -397,7 +397,7 @@ The default is:
 ***
 
 ### skin-url
-This setting tells Dynmap where to get player skins from. This should not normally be changed unless you know what you are doing. `%player%` is a macro for the player name. 
+This setting tells Dynmap where to get player skins from. This should not normally be changed unless you know what you are doing. `%player%` is a macro for the player name.  
 The default is: 
 ```
 skin-url: "http://skins.minecraft.net/MinecraftSkins/%player%.png"
@@ -406,7 +406,7 @@ skin-url: "http://skins.minecraft.net/MinecraftSkins/%player%.png"
 ***
 
 ### skinsrestorer-integration 
-This setting tells Dynmap to integrate with the SkinsRestorer plugin to fetch player skins. This is usually required for offline servers or server that don't authenticate against Mojang. This is disabled by default. 
+This setting tells Dynmap to integrate with the SkinsRestorer plugin to fetch player skins. This is usually required for offline servers or server that don't authenticate against Mojang. This is disabled by default.  
 The default is: 
 ```
 #skinsrestorer-integration: true
@@ -458,82 +458,238 @@ render-triggers:
 
 ***
 
+### webpage-title 
+This setting controls the Title of the map web page. By default this will take the server name set in server.properties but can be manually specified here.  
+The default is: 
 ```
-# Title for the web page - if not specified, defaults to the server's name (unless it is the default of 'Unknown Server')
 #webpage-title: "My Awesome Server Map"
+``` 
 
-# The path where the tile-files are placed.
+***
+
+### tilespath
+This setting controls where Dynmap stores map tiles. By default this is a relative path to the Dynmap folder, it also supports absolute paths for cases where that is needed (external webserver). We highly recommend storing the tiles inside the web folder. If MySQL is being used this path is ignored, if SQLite is being used this will be the path to the SQLite Database.   
+The default is:  
+```
 tilespath: web/tiles
+``` 
 
-# The path where the web-files are located.
+***
+
+### webpath 
+This setting controls where Dynmap stores the web files. By default this is a relative path to the Dynmap folder, it also supports absolute paths for cases where that is needed (external webserver). If this is changed to a folder outside the minecraft server folder file permission will need to be changed to both allow Dynmap to save files to that directory as well as web users to view the files when accessing the web map.  
+The default is: 
+```
 webpath: web
+``` 
 
-# The path were the /dynmapexp command exports OBJ ZIP files
+***
+
+### exportpath
+This setting controls where Dynmap stores the exported OBJ zip file from the `/dynmapexp` command. By default this is a relative path to the Dynmap folder, it also supports absolute paths. If this is changed to a folder outside the minecraft server folder you will need to make sure Dynmap has write permissions to save the file.  
+The default is: 
+```
 exportpath: export
+``` 
 
-# The network-interface the webserver will bind to (0.0.0.0 for all interfaces, 127.0.0.1 for only local access).
-# If not set, uses same setting as server in server.properties (or 0.0.0.0 if not specified)
+***
+
+### webserver-bindaddress 
+The IP Address that Dynmap will bind to. This usually does not need to be changed. The default is the IP address in server.properties. If the IP address is not set in server.properties it will use 0.0.0.0 - all IP addresses available. We recommend setting this to 0.0.0.0 manually if there are issues connecting to the map.  
+The default is: 
+```
 #webserver-bindaddress: 0.0.0.0
+```
 
-# The TCP-port the webserver will listen on.
+***
+
+### webserver-port 
+The TCP port Dynmap will bind the website to. Most shared server hosts (PebbleHost, MCProHosting, etc) will limit which ports are available, please check your server provider for what ports Dynmap can use. If you are self-hosting Dynmap you will have to port-forward the port that is set here to allow external connections. For more information on configuring the web map please see the [Installation Page.](https://github.com/webbukkit/dynmap/wiki/Installation#getting-started) This setting is the most common cause for a web map not to work, do no hesitate to reach out on [Discord](https://discord.gg/52pqBpw) for help setting up the web map.  
+The default is: 
+```
 webserver-port: 8123
+``` 
 
-# Maximum concurrent session on internal web server - limits resources used in Bukkit server
+***
+
+### max-sessions 
+This setting controls how many users can have the map open at once. This only affects the internal webserver and can affect server performance for big servers. Once the limit has been met, the oldest connection will be removed.  
+The default is: 
+```
 max-sessions: 30
+``` 
 
-# Disables Webserver portion of Dynmap (Advanced users only)
+***
+
+### disable-webserver 
+This setting controls whether or not Dynmap will run the internal webserver. This should only be disabled when using an external web server and only by advanced users familiar with both the OS they are using and an external webserver. If you disable this you should also disable the [Internal Client Update Component](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#internal-client-update-component) and enable the [JSON File Client Update Component](https://github.com/webbukkit/dynmap/wiki/Component-Configuration#json-file-client-update-component).  
+The default is: 
+```
 disable-webserver: false
+``` 
 
-# Enable/disable having the web server allow symbolic links (true=compatible with existing code, false=more secure (default))
+***
+
+### allow-symlinks 
+This setting allows Dynmap's internal webserver to follow symbolic links (shortcuts on Windows). This is not something Dynmap normally uses but can be used if you store Dynmap's tiles on an external hard drive or outside the Dynmap folder. Setting this false will increase security.  
+The default is: 
+```
 allow-symlinks: true
+``` 
 
-# Enable login support
+***
+
+### login-enabled 
+This setting controls if users are allowed to log in to the web map. This setting is required if you also require logins.  
+The default is: 
+```
 login-enabled: false
-# Require login to access website (requires login-enabled: true)
+``` 
+
+***
+
+### login-required 
+This setting controls if users are REQUIRED to log in to view the web map. If you enable this setting you must also enabled `login-enabled`. Users can register for a login by running `/dynmap webregister` in game.  
+The default is: 
+```
 login-required: false
+``` 
 
-# Period between tile renders for fullrender, in seconds (non-zero to pace fullrenders, lessen CPU load)
+***
+
+### timesliceinterval 
+This setting tells Dynmap to pause after a tile render during full-renders only. This setting will slow down full-renders but greatly lessen the CPU load. It is measured in seconds.  
+The default is: 
+```
 timesliceinterval: 0.0
+``` 
 
-# Maximum chunk loads per server tick (1/20th of a second) - reducing this below 90 will impact render performance, but also will reduce server thread load
+***
+
+### maxchunkspertick 
+This setting controls how many chunks Dynmap will attempt to load at once. Dynmap occasionally has to load chunks during renders (especially full-renders) and this setting can help limit that for low performance servers. Optimized servers forks like Paper load chunks asynchronously and this setting will have almost no impact on performance. For Spigot/Bukkit this can increase performance during full-renders. This is measured in chunks per tick.  
+The default is: 
+```
 maxchunkspertick: 200
+``` 
 
-# Progress report interval for fullrender/radiusrender, in tiles.  Must be 100 or greater
+***
+
+### progressloginterval 
+This setting controls how often Dynmap sends a message reporting render progress. This setting can be increased to greatly reduce the log spam during large renders. It must be set to 100 or greater. Measured in tiles.  
+The default is: 
+```
 progressloginterval: 100
+``` 
 
-# Parallel fullrender: if defined, number of concurrent threads used for fullrender or radiusrender
-#   Note: setting this will result in much more intensive CPU use, some additional memory use.  Caution should be used when
-#  setting this to equal or exceed the number of physical cores on the system.
+***
+
+### parallelrendercnt
+This setting controls how many threads Dynmap will use during renders. This setting should be set the same as `tiles-rendered-at-once`. It is not recommended setting this value higher than the amount of CPU cores your server has. The default value is unset and Dynmap uses half the number of CPU cores on the server. Changing this setting will greatly affect server performance during full-renders and radius-renders but only have a marginal impact during regular update-renders. It is measured in threads.   
+The default is: 
+```
 #parallelrendercnt: 4
+``` 
 
-# Interval the browser should poll for updates.
+***
+
+### updaterate 
+This setting controls how often web clients check for updates. This included players and markers. Setting this too low will result in bad web performance as well as decreased server performance. Setting this too high will result in a slow updating web map but no real performance gains. It is measured in milliseconds.  
+The default is: 
+```
 updaterate: 2000
+``` 
 
-# If nonzero, server will pause fullrender/radiusrender processing when 'fullrenderplayerlimit' or more users are logged in
+***
+
+### fullrenderplayerlimit 
+This setting controls how many players can be on before Dynmap pauses full-renders. If set to `0` there will be no player limit. This setting is recommended for large servers that struggle with many players on or servers with very large maps and want to run full-renders only when the server is not busy. This is measured in players.  
+The default is: 
+```  
 fullrenderplayerlimit: 0
-# If nonzero, server will pause update render processing when 'updateplayerlimit' or more users are logged in
+``` 
+
+***
+
+### updateplayerlimit 
+This setting controls how many players can be on before Dynmap pauses update-renders. If set to `0` there will be no player limit. This setting is only recommended for low power servers as it will completely disable updates once the limit is hit. This is measured in players.  
+The default is: 
+```
 updateplayerlimit: 0
-# Target limit on server thread use - msec per tick
+``` 
+
+***
+
+### per-tick-time-limit 
+This setting controls "smart" resource utilization. Dynmap will attempt to render as fast (or as slow) as possible till each server tick takes as long as the value set here. This is measured in milliseconds per tick (mspt). For reference, 50mspt is 20 ticks per second (normal server performance).  
+The default is: 
+```
 per-tick-time-limit: 50
-# If TPS of server is below this setting, update renders processing is paused
+``` 
+
+***
+
+### update-min-tps 
+This setting controls the ticks per second (TPS) value at which Dynmap will pause update renders. This, and the following two settings are incredibly useful as they can limit the amount of lag Dynmap will cause and prevent Dynmap from causing additional lag if the server is already lagging. Setting these above 20 will stop Dynmap from rendering at all. Setting these too low will increase the potential performance cost of running Dynmap. **NOTE:** These settings do not have any direct impact on the speed of renders or Dynmap's performance on the server, these just set limits for acceptable performance.  
+The default is: 
+```
 update-min-tps: 18.0
-# If TPS of server is below this setting, full/radius renders processing is paused
+``` 
+
+### fullrender-min-tps 
+This setting controls the TPS value at which Dynmap will pause full renders.  
+The default is: 
+```
 fullrender-min-tps: 18.0
-# If TPS of server is below this setting, zoom out processing is paused
+``` 
+
+### zoomout-min-tps 
+This setting controls the TPS value at which Dynmap will pause radius renders.  
+The default is: 
+```
 zoomout-min-tps: 18.0
+``` 
 
+***
+
+### showplayerfacesinmenu 
+This setting controls if player faces are shown in the web map's sidebar.  
+The default is: 
+```
 showplayerfacesinmenu: true
+``` 
 
-# Control whether players that are hidden or not on current map are grayed out (true=yes)
+***
+
+### grayplayerswhenhidden 
+This setting controls if player names in the sidebar are greyed out if they are hidden or otherwise not currently visible on the map currently being viewed.  
+The default is: 
+```
 grayplayerswhenhidden: true
+``` 
 
-# Use player permissions to order player list: first to last, players are ordered by first permission listed that they have
-# That is, anyone with first listed permission goes before anyone with second, etc, with users with none of the nodes going last
+***
+
+### player-sort-permission-nodes 
+This setting controls if Dynmap should use permissions nodes to sort players on the sidebar. This uses permission nodes set in this config, not in any existing permissions manager you may already be using. The list is sorted in the same way users will be sorted in the sidebar: The first listing here will be the first users on the sidebar and so on. Users with no permissions in this list will be last in the sidebar.  
+The default is: 
+```
 player-sort-permission-nodes:
   - bukkit.command.op
-  
-# Set sidebaropened: 'true' to pin menu sidebar opened permanently, 'pinned' to default the sidebar to pinned, but allow it to unpin
+``` 
+
+***
+
+### sidebaropened 
+This setting controls if the sidebar is permanently opened or if users are allowed to close the sidebar. The valid settings are `false, true, and pinned`. False will keep the sidebar closed when users first open the page, true will keep it open always, and pinned will start with the sidebar open but allow users to close it.  
+The default is: 
+``` 
 #sidebaropened: true
+``` 
+
+***
+
+```
 
 # Customized HTTP response headers - add 'id: value' pairs to all HTTP response headers (internal web server only)
 #http-response-headers:
