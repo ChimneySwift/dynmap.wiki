@@ -1,3 +1,5 @@
+# This page is out of date and is replaced by [[Configuration.txt]] and [[Installation]]
+
 These settings are the top-level settings defined within the _configuration.txt_ file.  These settings, in general, cover the common behaviors of the plugin, independent of specific components, worlds, or maps.  For component settings, see [[Component Configuration]].
 
 The core settings defined include the following:
