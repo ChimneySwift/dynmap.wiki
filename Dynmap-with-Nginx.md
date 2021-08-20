@@ -6,7 +6,7 @@ Here is an nginx configuration that gets dynmap properly serving through an ngin
 - You have nginx properly installed and you know how to make it serve PHP content (for web chat)
 - You have already verified that dynmap is working properly over port 8123 with the built in web server
 
-Here is the nginx configuration that I am using to serve dynmap.  My particular nginx setup uses php-fpm with an upstream defined named "php5-fpm.sock" to connect to php-fpm for the php processing.
+Here is the nginx configuration that I am using to serve dynmap.  My particular nginx setup uses php-fpm with an upstream defined named "php-fpm.sock" to connect to php-fpm for the php processing.
 
 ```
 server {
@@ -26,7 +26,7 @@ server {
     location ~ \.php$ {
         try_files $uri =404;
         fastcgi_index index.php;
-        fastcgi_pass php5-fpm-sock;
+        fastcgi_pass php-fpm-sock;
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
         include /etc/nginx/fastcgi_params;
     }
@@ -57,7 +57,7 @@ server {
 
     location ~ ^/admin/(.*\.php)$ {
         alias /srv/multicraft/$1;
-        fastcgi_pass php5-fpm-sock;
+        fastcgi_pass php-fpm-sock;
         fastcgi_param SCRIPT_FILENAME $request_filename;
         include /etc/nginx/fastcgi_params;
     }
@@ -65,7 +65,7 @@ server {
     location ~ \.php$ {
         try_files $uri =404;
         fastcgi_index index.php;
-        fastcgi_pass php5-fpm-sock;
+        fastcgi_pass php-fpm-sock;
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
         include /etc/nginx/fastcgi_params;
     }
@@ -74,4 +74,4 @@ server {
 
 You need to make sure all of the standard external web server configs are done, that the user minecraft is running as has write permissions to the dynmap document root and that the web server has write permissions to the standalone/dynmap_webchat.json file (for webchat to work).
 
-If you need details on how to get nginx up and running with php5-fpm I have a blog article I wrote on running wordpress with nginx, php5-fpm, apc and varnish.  Just skip the wordpress and varnish portions and you will have nginx and php5-fpm (assuming you are on an ubuntu server).  That article is located here http://www.cryptkcoding.com/2011/08/running-wordpress-with-nginx-php-fpm-apc-and-varnish/
+If you need details on how to get nginx up and running with php-fpm I have a blog article I wrote on running wordpress with nginx, php-fpm, apc and varnish.  Just skip the wordpress and varnish portions and you will have nginx and php-fpm (assuming you are on an ubuntu server).  That article is located here http://www.cryptkcoding.com/2011/08/running-wordpress-with-nginx-php-fpm-apc-and-varnish/
