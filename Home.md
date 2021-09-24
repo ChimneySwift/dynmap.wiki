@@ -17,7 +17,7 @@ The original project was developed for hMod by k-zed.
 # For users #
 
 * [Setting up without the Internal Web Server](https://github.com/webbukkit/dynmap/wiki/External-Webserver-Basics)
-* [[Setting up the Dynamic Map plugin under Linux]]
+* [Setting up the Dynamic Map plugin under Linux](https://github.com/webbukkit/dynmap/wiki/Installation-Setup-of-Dynmap-on-Linux)
 * [[Setting up the Dynamic Map plugin under Windows]]
 * [[Setting up Dynmap through hosting services]]
 * [[Configuration]]
