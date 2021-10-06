@@ -4,11 +4,11 @@ Dynmap supports mechanisms for adding content to maps, above what is rendered by
 
 Markers are collected and organized as collections, referred to as **Marker Sets**.  Each Marker Set is a labelled layer, selectable using the web UIs layer selector.  Every marker is contained within a specific marker set.  By default, there is always at least one marker set, labelled _Markers_, that will be used to contain any markers that are not specifically assigned to another marker set.  Deleting a marker set will delete all markers within the set.
 
-New marker sets can be created using the `/dmarker addset <markerset-label>` or `/dmarker addset id:<markerset-id>` commands.  Additional parameters can be used to refine the set's behavior: `prio:<N>` is used to control the order of the layer in the layer control, relative to other sets; `hide:<true|false>` is used to control whether the set is visible (checked) or hidden (unchecked) by default; 'minzoom:<N>` is used to make the markers in the set hidden until a specific zoom level is selected.
+New marker sets can be created using the `/dmarker addset <markerset-label>` or `/dmarker addset id:<markerset-id>` commands.  Additional parameters can be used to refine the set's behavior: `prio:<N>` is used to control the order of the layer in the layer control, relative to other sets; `hide:<true|false>` is used to control whether the set is visible (checked) or hidden (unchecked) by default; `minzoom:<N>` is used to make the markers in the set hidden until a specific zoom level is selected.
 
 Settings on existing marker sets can be altered using the `/dmarker updateset <markerset-label>` or `/dmarker updateset id:<markerset-id>` commands, with `prio:<N>`, `hide:<true|false>` or `newlabel:<new-label>` as parameters.  
 
-As of 0.32, the setting 'showlabels:<true|false|null>` is supported.  This setting, when _true_ or _false_, enables or disables the visibility of marker labels (disabled visibility causes labels to only show when the mouse cursor is hovering over the marker).  The value _null_ uses the global default behavior (defined by the _showlabels_ setting in the _markers_ component in _configuration.txt_.
+As of 0.32, the setting `showlabels:<true|false|null>` is supported.  This setting, when _true_ or _false_, enables or disables the visibility of marker labels (disabled visibility causes labels to only show when the mouse cursor is hovering over the marker).  The value _null_ uses the global default behavior (defined by the _showlabels_ setting in the _markers_ component in _configuration.txt_.
 
 Marker sets (except for the default marker set, _Markers_) can be deleted using the `/dmarker deleteset <markerset-label>` or `/dmarker deleteset id:<markerset-id>` commands.
 
@@ -104,9 +104,9 @@ A circle marker can be created using the `/dmarker addcircle <circle-label> set:
 
 * `radius` - radius of circle (default is 1)
 
-* 'radiusx' - radius of ellipse on X axis (default is 1)
+* `radiusx` - radius of ellipse on X axis (default is 1)
 
-* 'radiusz' - radius of ellipse on Z axis (default is 1)
+* `radiusz` - radius of ellipse on Z axis (default is 1)
 
 * `world` - world of center (default is current location of player issuing command)
 
@@ -114,9 +114,9 @@ A circle marker can be created using the `/dmarker addcircle <circle-label> set:
 
 * `fillcolor` - fill color (within the outlines) (#RRGGBB format)
 
-* 'opacity` - Opacity of the outline strokes (0.0 = transparent, 1.0 = solid)
+* `opacity` - Opacity of the outline strokes (0.0 = transparent, 1.0 = solid)
 
-* 'fillopacity` - Opacity of the filled color areas (0.0 = transparent, 1.0 = solid)
+* `fillopacity` - Opacity of the filled color areas (0.0 = transparent, 1.0 = solid)
 
 * `weight` - Stroke weight of outline (0=minimum, higher=thicker)
 
@@ -142,7 +142,7 @@ Once all the corners are entered, a poly-line marker can be created using the `/
 
 * `color` - outline color (#RRGGBB format)
 
-* 'opacity` - Opacity of the outline strokes (0.0 = transparent, 1.0 = solid)
+* `opacity` - Opacity of the outline strokes (0.0 = transparent, 1.0 = solid)
 
 * `weight` - Stroke weight of outline (0=minimum, higher=thicker)
 
