@@ -20,7 +20,7 @@ The original project was developed for hMod by k-zed.
 * [Setting up the Dynamic Map plugin under Linux](https://github.com/webbukkit/dynmap/wiki/Installation-Setup-of-Dynmap-on-Linux)
 * [[Setting up the Dynamic Map plugin under Windows]]
 * [[Setting up Dynmap through hosting services]]
-* [[Configuration]]
+* [[Configuration.txt]]
     + [[Base Plugin Settings]]
     + [[Component Configuration]]
     + [[World and Template Settings]]
