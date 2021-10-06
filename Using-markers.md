@@ -72,9 +72,9 @@ Once all the corners are entered, an area marker can be created using the `/dmar
 
 * `fillcolor` - fill color (within the outlines) (#RRGGBB format)
 
-* 'opacity` - Opacity of the outline strokes (0.0 = transparent, 1.0 = solid)
+* `opacity` - Opacity of the outline strokes (0.0 = transparent, 1.0 = solid)
 
-* 'fillopacity` - Opacity of the filled color areas (0.0 = transparent, 1.0 = solid)
+* `fillopacity` - Opacity of the filled color areas (0.0 = transparent, 1.0 = solid)
 
 * `weight` - Stroke weight of outline (0=minimum, higher=thicker)
 
