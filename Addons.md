@@ -18,7 +18,7 @@ This page is divided in to two parts: Active and Depreciated Addons. Active addo
 * Where to get Support: https://github.com/JLyne/LiveAtlas/issues
 * Where to support the Author: https://ko-fi.com/jlyne
 
-### [Material Dynmap](https://github.com/SNDST00M/material-dynmap) 
+### [Material-Dynmap](https://github.com/SNDST00M/material-dynmap) 
 ![Visual of Material Dynmap UI Changes](https://camo.githubusercontent.com/1c5f5a70f38845f5564233a4c560205d580dfad4eba9290046b595e31ce31f68/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f534e44535430304d2f6d6174657269616c2d64796e6d61704076302e392e322f6173736574732f7765737465726f7363726166742d6d61702e706e67)
 > A modern, material and focused Webbukkit Dynmap theme. Designed for fluent and clear navigation with the Material Design language.
 * Developer: https://github.com/SNDST00M/
@@ -28,6 +28,13 @@ This page is divided in to two parts: Active and Depreciated Addons. Active addo
 * Where to support the Author: N/A
 
 ## Plugin Bridges
+### [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny)
+> 
+* Developer: https://github.com/TownyAdvanced/
+* Source: https://github.com/TownyAdvanced/Dynmap-Towny
+* Wiki: https://github.com/hankjordan/Dynmap-Towny/wiki
+* Where to get Support: https://discord.gg/gnpVs5m
+* Where to support the Author: https://github.com/sponsors/LlmDl
 
 ## Other
 
