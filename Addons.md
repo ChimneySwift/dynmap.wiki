@@ -10,6 +10,7 @@ This page is divided in to two parts: Active and Depreciated Addons. Active addo
 
 ## Web UI Modifications 
 ### [LiveAtlas](https://www.spigotmc.org/resources/86939/) 
+![Visual of LiveAtlas UI Changes](https://camo.githubusercontent.com/a5ecae5bc415f008e427e3b80f7ebf743a511d8ce0fa15845390f891ac5ed2ef/68747470733a2f2f6d696e6563726166742e727467616d652e636f2e756b2f6c69766561746c61732f6c69766561746c6173342e706e67)
 > LiveAtlas is an alternative frontend for Dynmap and Pl3xmap, which aims to provide a more modern interface and improved performance for busy maps. LiveAtlas is a drop-in drop-in replacement for Dynmap, and Pl3xmap maps are supported with some additional configuration.
 * Developer: https://github.com/JLyne
 * Source: https://github.com/JLyne/LiveAtlas
@@ -17,6 +18,14 @@ This page is divided in to two parts: Active and Depreciated Addons. Active addo
 * Where to get Support: https://github.com/JLyne/LiveAtlas/issues
 * Where to support the Author: https://ko-fi.com/jlyne
 
+### [Material Dynmap](https://github.com/SNDST00M/material-dynmap) 
+![Visual of Material Dynmap UI Changes](https://camo.githubusercontent.com/1c5f5a70f38845f5564233a4c560205d580dfad4eba9290046b595e31ce31f68/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f534e44535430304d2f6d6174657269616c2d64796e6d61704076302e392e322f6173736574732f7765737465726f7363726166742d6d61702e706e67)
+> A modern, material and focused Webbukkit Dynmap theme. Designed for fluent and clear navigation with the Material Design language.
+* Developer: https://github.com/SNDST00M/
+* Source: https://github.com/SNDST00M/material-dynmap
+* Wiki: https://github.com/SNDST00M/material-dynmap/wiki
+* Where to get Support: https://github.com/SNDST00M/material-dynmap/issues
+* Where to support the Author: N/A
 
 ## Plugin Bridges
 
