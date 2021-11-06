@@ -22,8 +22,8 @@ These instructions are for the internal web server Dynmap starts up on a Linux b
 # External Web Server
 
 If you'd like to use an external web server then these tutorials are available to you:
- - Apache2 for Debian/Ubuntu: [[Dynmap with Apache httpd on Arch Linux]]
- - Apache/httpd for Arch Linux: [[Dynmap with apache2 on Debian]]
+ - Apache2 for Debian/Ubuntu: [[Dynmap with apache2 on Debian]]
+ - Apache/httpd for Arch Linux: [[Dynmap with Apache httpd on Arch Linux]]
  - Lighttpd for Arch Linux: [[Dynmap with lighttpd on Arch Linux]]
  - Nginx: [[Dynmap with Nginx]] (courtesy of cryptk)
 
