@@ -17,7 +17,7 @@
     * [[External Webserver Basics]]
     * [[Web ui login support and permissions]]
     * [[Web UI Parameters]]
-* **[[Configuring-Maps-and-Worlds-using-dmap]]**
+* **[[Using dmap]]**(https://github.com/webbukkit/dynmap/wiki/Configuring-Maps-and-Worlds-using-dmap)
 * **[[Using-markers]]**
 * **[[HD Map Configuration]]**
 * **[[World and template settings]]**
