@@ -18,7 +18,7 @@
     * [[Web ui login support and permissions]]
     * [[Web UI Parameters]]
 * **[[Dmap]]**
-* **[[Dmarker]]**
+* **[[Using-markers]]**
 * **[[HD Map Configuration]]**
 * **[[World and template settings]]**
 
