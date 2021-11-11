@@ -17,7 +17,7 @@
     * [[External Webserver Basics]]
     * [[Web ui login support and permissions]]
     * [[Web UI Parameters]]
-* **[[Dmap]]**
+* **[[Configuring-Maps-and-Worlds-using-dmap]]**
 * **[[Using-markers]]**
 * **[[HD Map Configuration]]**
 * **[[World and template settings]]**
