@@ -25,7 +25,7 @@ This page is divided in to two parts: Active and Depreciated Addons. Active addo
 * Source: https://github.com/SNDST00M/material-dynmap
 * Wiki: https://github.com/SNDST00M/material-dynmap/wiki
 * Where to get Support: https://github.com/SNDST00M/material-dynmap/issues
-* Where to support the Author: N/A
+* Where to support the Author: https://www.patreon.com/dynmap/
 
 ## Plugin Bridges
 ### [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny)
