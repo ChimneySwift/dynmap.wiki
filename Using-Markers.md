@@ -30,6 +30,8 @@ Once created, markers can be edited using one of a couple of commands:
 
 * `/dmarker update <marker-label> set:<markerset-id> icon:<icon-id> newlabel:<new-label>` or `/dmarker update id:<marker-id> set:<markerset-id> icon:<icon-id> newlabel:<new-label>`.  Note: the _markerset-id_ is required to select a marker not in the default marker set (markers) - the marker set ID is not editable.
 
+To add a description to a marker, first clear any existing description using `/dmarker resetdesc id:<marker-id> set:<set-id>` and then append the new description using `/dmarker appenddesc id:<id> set:<set-id> desc:"<marker-description>"`. make sure that the `desc` field is a string using `" "` around your given text.
+
 Markers can be deleted using the `/dmarker delete <marker-label> set:<markerset-id>` or `/dmarker delete id:<marker-id> set:<markerset-id>` command.
 
 Existing marker sets, and their attributes, can be shown using the `/dmarker listsets` command.
