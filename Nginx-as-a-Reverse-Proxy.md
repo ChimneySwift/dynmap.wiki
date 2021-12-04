@@ -9,7 +9,7 @@ sudo systemctl enable nginx
 4. Replace it's contents with:
 ```
 server {
-  server <domain.com>
+  server_name <domain.com>
   listen 80;
   location / {
     proxy_pass http://localhost:8123/;
