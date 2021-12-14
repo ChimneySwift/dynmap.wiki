@@ -62,7 +62,7 @@ These commands are only available if the Markers Component has been enabled (v0.
 * `/dmarker updateicon id:<id> newlabel:<label> file:"filename"` : Update icon, replacing existing settings with provided new values.
 * `/dmarker deleteicon id:<id>` : delete icon with given ID
 * `/dmarker addcorner` : add corner to corner list using current location
-* `/dmarker addcorner <x> <z> <world>` : add corner with given x and z coordinate on given world to corner list
+* `/dmarker addcorner <x> <y> <z> <world>` : add corner with given x, y and z coordinate on given world to corner list
 * `/dmarker clearcorners` : clear corner list
 * `/dmarker addarea <label>` : add new area with given label using corner list
 * `/dmarker addarea id:<id> <label>` : add new area with given ID using corner list
