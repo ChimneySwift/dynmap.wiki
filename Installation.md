@@ -24,7 +24,11 @@ to
 `[dynmap] Web server started on address 0.0.0.0:8123`  
 If there is an error here your port is likely in use already or there is a firewall issue on your OS. These issues are a bit too specific to cover in a guide so please contact the Dynmap team for support. However, if Dynmap did start correctly and there are no other related errors in the log then there was likely an issue with port forwarding or a firewall somewhere. First go to [canyouseeme.org](https://www.canyouseeme.org/) and enter your ip address and your port. It will check if the port is open, if it isn't then the issue lies in a firewall or your router. More information about port forwarding, how to do it, what it means, and what are the risks visit [this site.](https://portforward.com/) For all other issues or if you are still unable to open a port then contact the Dynmap team for support.
 
-## Video Tutorials
+## Hosting Tips and Video Tutorials
+Some hosts are more agressive towards Minecraft and Dynmap than others.
+
+Some hosts are known to either not allow additional ports at all, or its a 'pro' feature only. Shockbyte is particularly agressive at how many files you have.
+
 All of these tutorials are not produced by the Dynmap team and should be used as a reference in addition to the documentation on the Official Dynmap Wiki. We will try to update this list as new videos are produced and notify users of videos that are outdated.
 ### Apex Hosting
 [![Apex Hosting Dynmap Tutorial](https://img.youtube.com/vi/wutb1v3vwnI/0.jpg)](https://youtu.be/wutb1v3vwnI)
@@ -33,6 +37,9 @@ All of these tutorials are not produced by the Dynmap team and should be used as
 [![MCProHosting Dynmap Tutorial](https://img.youtube.com/vi/hBOUkcm9EWc/0.jpg)](https://youtu.be/hBOUkcm9EWc)
 
 ### PebbleHost
+
+No known issues. 2021 currently considered a good options of hosting.
+
 [![PebbleHost Dynmap Tutorial](https://img.youtube.com/vi/2baMb8O0BGs/0.jpg)](https://youtu.be/2baMb8O0BGs)
 
 ### RAMshard
@@ -42,5 +49,8 @@ All of these tutorials are not produced by the Dynmap team and should be used as
 [![Server.pro Dynmap Tutorial](https://img.youtube.com/vi/QbajD9ZfWOw/0.jpg)](https://youtu.be/QbajD9ZfWOw)
 
 ### Shockbyte
+
+Shockbyte is known to edit your configs to only allow vlowres or lowres. They also will kill heavy threads, and are known to start randomly deleting files if there are too many files.
+
 [![Shockbyte Dynmap Tutorial](https://img.youtube.com/vi/7zVzSsw3Tjs/0.jpg)](https://youtu.be/7zVzSsw3Tjs)
 
