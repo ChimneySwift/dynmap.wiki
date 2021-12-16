@@ -1,1 +1,0 @@
-# This page is currently a placeholder for future content as a part of the great wiki revamp of August 2020, please stand by or contact @FedUpWithTech on the [Dynmap Discord](https://discord.gg/52pqBpw) to find out how to help out
