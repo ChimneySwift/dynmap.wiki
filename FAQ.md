@@ -31,5 +31,5 @@ I recommend setting this to 1,000 for mid-size server maps and 10,000 or greater
 
 A: Joined with 'Could not load x plugin' and 'ZipException' - this usually means that the file was downloaded badly or corrupted in some way.
 
-Re-download a fresh version and confirm it looks complete. This is a good time to check what the latest version is too.
+Re-download a fresh version and confirm it looks complete. This is a good time to check what the latest version is too
 
