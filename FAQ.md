@@ -26,3 +26,10 @@
 progressloginterval: 100
 ```
 I recommend setting this to 1,000 for mid-size server maps and 10,000 or greater for large server maps. You will need to restart your server for this to take affect. 
+
+###  Q: What does 'Invalid plugin.yml' mean
+
+A: Joined with 'Could not load x plugin' and 'ZipException' - this usually means that the file was downloaded badly or corrupted in some way.
+
+Re-download a fresh version and confirm it looks complete. This is a good time to check what the latest version is too.
+
