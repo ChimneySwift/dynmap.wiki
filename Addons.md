@@ -87,7 +87,7 @@ As at Dec-2021, this message is displayed in Discord when EarthMC is mentioned;
 
 ### Hybrid Platform
 
-Cardboard and other mods work to provide a platform for Forge and Fabric mods at the same time.
+Cardboard, Magma, and other mods work to provide a platform for Forge and Fabric mods at the same time.
 
 At this time, hybrid platforms are not supported. See this [issue marked 'Will Not Fix'](https://github.com/webbukkit/dynmap/issues/3482#issuecomment-986661674) for details (Dec-2021).
 
