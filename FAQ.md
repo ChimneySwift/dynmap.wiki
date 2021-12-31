@@ -36,59 +36,62 @@ Re-download a fresh version and confirm it looks complete. This is a good time t
 ###  8) What are these weird `{jdni}` / `IaM5uchA1337Haxr-Ban Me!` messages I am getting from Dynmap?
 
 **A)** Some hacker online realized Dynmap webchat can be used to send messages to a Minecraft server log. These messages exploit a vulnerability called Log4J or Log4Shell. For sake a brevity these are exploits which allow hackers to run code on your server without your permission. If you haven't heard of these attacks recently here is [more reading](https://time.com/6128795/log4j-security-flaw/). If you are running the most up to date version of your server you are safe. I want to be very clear that Dynmap will not make you more vulnerable or protect you from this vulnerability. **The only way to protect yourself it to patch your minecraft server.** 
-If you want to make these messages go away you can disable the webchat by editing configuration.txt and commenting out all of the chat plugins
+If you want to make these messages go away you can disable the webchat by editing configuration.txt and commenting out all of the chat plugins. 
+Here is an example of what that would look like, the lines numbers may be different for you and we only included the parts of the config relating to chat.
 <details><summary>Original (Click to expand)</summary> 
 
 ```yaml
-  - class: org.dynmap.InternalClientUpdateComponent
-    allowwebchat: true
-  - class: org.dynmap.SimpleWebChatComponent
-    allowchat: true
-    # If true, web UI users can supply name for chat using 'playername' URL parameter.  'trustclientname' must also be set true.
-    allowurlname: false
-  - class: org.dynmap.ClientComponent
-    type: chat
-    allowurlname: false
-  - class: org.dynmap.ClientComponent
-    type: chatballoon
-    focuschatballoons: false
-  - class: org.dynmap.ClientComponent
-    type: chatbox
-    showplayerfaces: true
-    messagettl: 5
-    # Optional: set number of lines in scrollable message history: if set, messagettl is not used to age out messages
-    #scrollback: 100
-    # Optional: set maximum number of lines visible for chatbox
-    #visiblelines: 10
-    # Optional: send push button
-    # sendbutton: false 
+043|  - class: org.dynmap.InternalClientUpdateComponent
+046|    allowwebchat: true
+
+101|  - class: org.dynmap.SimpleWebChatComponent
+102|    allowchat: true
+103|    # If true, web UI users can supply name for chat using 'playername' URL parameter.  'trustclientname' must also be set true.
+104|    allowurlname: false
+135|  - class: org.dynmap.ClientComponent
+136|    type: chat
+137|    allowurlname: false
+138|  - class: org.dynmap.ClientComponent
+139|    type: chatballoon
+140|    focuschatballoons: false
+141|  - class: org.dynmap.ClientComponent
+142|    type: chatbox
+143|    showplayerfaces: true
+144|    messagettl: 5
+145|    # Optional: set number of lines in scrollable message history: if set, messagettl is not used to age out messages
+146|    #scrollback: 100
+147|    # Optional: set maximum number of lines visible for chatbox
+148|    #visiblelines: 10
+149|    # Optional: send push button
+150|    # sendbutton: false 
 ```
 
 </details>
 <details><summary>With all Chat Disabled (Click to Expand)</summary> 
 
 ```yaml
-  - class: org.dynmap.InternalClientUpdateComponent
-#    allowwebchat: true
-#  - class: org.dynmap.SimpleWebChatComponent
-#    allowchat: true
-#    # If true, web UI users can supply name for chat using 'playername' URL parameter.  'trustclientname' must also be set true.
-#    allowurlname: false
-#  - class: org.dynmap.ClientComponent
-#    type: chat
-#    allowurlname: false
-#  - class: org.dynmap.ClientComponent
-#    type: chatballoon
-#    focuschatballoons: false
-#  - class: org.dynmap.ClientComponent
-#    type: chatbox
-#    showplayerfaces: true
-#    messagettl: 5
-#    # Optional: set number of lines in scrollable message history: if set, messagettl is not used to age out messages
-#    #scrollback: 100
-#    # Optional: set maximum number of lines visible for chatbox
-#    #visiblelines: 10
-#    # Optional: send push button
-#    # sendbutton: false
+043|  - class: org.dynmap.InternalClientUpdateComponent
+046|   #  allowwebchat: true
+
+101| #  - class: org.dynmap.SimpleWebChatComponent
+102|   #  allowchat: true
+103|   #  # If true, web UI users can supply name for chat using 'playername' URL parameter.  'trustclientname' must also be set true.
+104|   #  allowurlname: false
+135| #  - class: org.dynmap.ClientComponent
+136|   #  type: chat
+137|   #  allowurlname: false
+138| #  - class: org.dynmap.ClientComponent
+139|   #  type: chatballoon
+140|   #  focuschatballoons: false
+141| #  - class: org.dynmap.ClientComponent
+142|   #  type: chatbox
+143|   #  showplayerfaces: true
+144|   #  messagettl: 5
+145|   #  # Optional: set number of lines in scrollable message history: if set, messagettl is not used to age out messages
+146|   #  #scrollback: 100
+147|   #  # Optional: set maximum number of lines visible for chatbox
+148|   #  #visiblelines: 10
+149|   #  # Optional: send push button
+150|   #  # sendbutton: false
 ```
 </details>
