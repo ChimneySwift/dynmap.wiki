@@ -1,0 +1,1 @@
+https://github.com/webbukkit/dynmap/wiki/External-Webserver-Basics
