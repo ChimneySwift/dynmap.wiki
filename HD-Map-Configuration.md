@@ -76,36 +76,506 @@ Where:
 The predefined shader settings (which are found in **shaders.txt**) include the following:
 
 - **default** : the default shader, which uses the standard Minecraft Texture Pack for coloring maps
+<details><summary>Default Config</summary> 
+<p>
+
+```yaml
+-   class: org.dynmap.hdmap.TexturePackHDShader
+    name: default
+    texturepack: standard 
+``` 
+
+</p>
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_res&mapname=surfacesvh2&zoom=4&x=200&y=64&z=-135#)
 
 - **defaultscheme** : this uses the 'default' colorscheme (as defined in **colorschemes/default.txt**) for coloring maps
 
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.DefaultHDShader
+    name: defaultscheme
+    colorscheme: default
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_res&mapname=surfacesvh2&zoom=4&x=200&y=64&z=-135#)
+
 - **ovocean** : this uses the 'ovocean' colorscheme (as defined in **colorschemes/ovocean.txt**) for coloring maps
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.DefaultHDShader
+    name: ovocean
+    colorscheme: ovocean
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatov&zoom=0&x=247&y=64&z=-105)
 
 - **flames** : this uses the 'flames' colorscheme (as defined in **colorschemes/flames.txt**) for coloring maps
 
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.DefaultHDShader
+    name: flames
+    colorscheme: flames
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatfl&zoom=0&x=247&y=64&z=-105)
+
 - **sk89q** : this uses the 'sk89q' colorscheme (as defined in **colorschemes/sk89q.txt**) for coloring maps
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.DefaultHDShader
+    name: sk89q
+    colorscheme: sk89q
+```
+
+</details>
+
+- **amidst** : 
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.DefaultHDShader
+    name: amidst
+    biomecolored: biome
+    colorscheme: amidst
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatam&zoom=0&x=247&y=64&z=-105)
 
 - **biome** : this uses the biome types for coloring the maps
 
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.DefaultHDShader
+    name: biome
+    biomecolored: biome
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatbio&zoom=0&x=247&y=64&z=-105)
+
 - **temperature** : this uses the biome temperature data for coloring the maps
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.DefaultHDShader
+    name: biome
+    biomecolored: biome
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flattemp&zoom=0&x=247&y=64&z=-105)
 
 - **rainfall** : this uses the biome rainfall/humidity data for coloring the maps
 
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.DefaultHDShader
+    name: temperature
+    biomecolored: temperature
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_res&mapname=surfacesvh2&zoom=4&x=200&y=64&z=-135#)
+
 - **no_transparency** : this uses the 'default' colorscheme (as defined in **colorschemes/default.txt**) for coloring maps, and disables all transparency processing (water, glass, leaves are solid)
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.DefaultHDShader
+    name: no_transparency
+    colorscheme: default
+    transparency: false
+```
+
+</details>
 
 - **cave** : this renders the 'cave view' - showing the boundaries between non-air and air below the ground, color coded from green to blue, based on depth
 
+<details><summary>Default Config</summary>
+
+```yaml
+
+-   class: org.dynmap.hdmap.CaveHDShader
+    name: cave
+```
+
+</details>
+
+- **lit-cave** : this is similar to the cave shader but only renders those caves which have a light level > 0
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.CaveHDShader
+    name: lit-cave
+    onlyiflit: true
+```
+
+</details>
+
+- **cave-noplants** : similar to cave but without plants (likely broken)
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.CaveHDShader
+    name: cave-noplants
+    hiddenids:
+    - 6
+    - 17
+    - 18
+    - 31
+    - 32
+    - 37
+    - 38
+    - 39
+    - 40
+    - 50
+    - 55
+    - 78
+    - 81
+    - 83
+    - 86
+    - 99
+    - 100
+    - 103
+    - 104
+    - 105
+    - 111
+    - 115
+```
+
+</details>
+
 - **stdtexture** : this uses the standard Minecraft Texture pack (in **texturepack/standard/**) to color the maps
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TexturePackHDShader
+    name: stdtexture
+    texturepack: standard
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatov&zoom=0&x=247&y=64&z=-105#)
 
 - **stdtexture-nobiome** : this uses the standard Minecraft Texture pack (in **texturepack/standard/**) to color the maps, but disables biome-based shading of grass and leaves
 
+<details><summary>Default Config</summary>
+
+```yaml
+
+```
+
+</details>
+
+[Demo]()
+
+- **stdtexture-cave** : this is exactly the cave map but forces Dynmap to use minecraft's texture pack
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TexturePackHDCaveShader
+    name: stdtexture-cave
+    texturepack: standard
+    max-sky-light: 0
+    min-emitted-light: 1
+```
+
+</details>
+
+- **stdtexture-underwater** : maybe only renders things underwater (currently broken)
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TexturePackHDUnderwaterShader
+    name: stdtexture-underwater
+    texturepack: standard
+```
+
+</details>
+
+- **stdtexture-underwater-keep-land** : see above
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TexturePackHDUnderwaterShader
+    name: stdtexture-underwater-keep-land
+    texturepack: standard
+    hide-land: false
+```
+
+</details>
+
+- **stdtexture-nobiome** : this creates a map with standard textures without biome coloring
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TexturePackHDShader
+    name: stdtexture-nobiome
+    texturepack: standard
+    biomeshaded: false
+```
+
+</details>
+
+- **stdtexture-mcr-grid** : this creates a map with a grid on region file boundaries
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TexturePackHDShader
+    name: stdtexture-mcr-grid
+    texturepack: standard
+    grid-scale: 512
+```
+
+</details>
+
 - **topo** : this creates a color-coded topographical map, based on altitude : oriented around 128 high generated worlds
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TopoHDShader
+    name: topo
+    color127: '#FFFFFF'
+    color111: '#8B4513'
+    color95: '#D2B48C'
+    color79: '#FFFF00'
+    color63: '#008000'
+    color47: '#228B22'
+    color31: '#104010'
+    color15: '#6B8E23'
+    color0: '#696969'
+    linecolor: '#000000'
+    watercolor: '#0000FF'
+    wateralpha: 1.0
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatto&zoom=0&x=247&y=64&z=-105)
 
 - **topo256** : this creates a color-coded topographical map, based on altitude : scaled to 256 high worlds
 
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TopoHDShader
+    name: topo256
+    color255: '#FFFFFF'
+    color222: '#8B4513'
+    color190: '#D2B48C'
+    color158: '#FFFF00'
+    color126: '#008000'
+    color94: '#228B22'
+    color62: '#104010'
+    color30: '#6B8E23'
+    color0: '#696969'
+    linecolor: '#000000'
+    watercolor: '#0000FF'
+    wateralpha: 1.0
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatto256&zoom=0&x=247&y=64&z=-105)
+
 - **topo-noplants** : this creates a color-coded topographical map, based on altitude : oriented around 128 high generated worlds, with all normal plants and trees hidden
 
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TopoHDShader
+    name: topo-noplants
+    color127: '#FFFFFF'
+    color111: '#8B4513'
+    color95: '#D2B48C'
+    color79: '#FFFF00'
+    color63: '#008000'
+    color47: '#228B22'
+    color31: '#104010'
+    color15: '#6B8E23'
+    color0: '#696969'
+    linecolor: '#000000'
+    watercolor: '#0000FF'
+    wateralpha: 1.0
+    hiddenids:
+    - 6
+    - 17
+    - 18
+    - 31
+    - 32
+    - 37
+    - 38
+    - 39
+    - 40
+    - 50
+    - 55
+    - 78
+    - 81
+    - 83
+    - 86
+    - 99
+    - 100
+    - 103
+    - 104
+    - 105
+    - 111
+    - 115
+```
+
+</details>
+
 - **topo256-noplants** : this creates a color-coded topographical map, based on altitude : oriented around 256 high generated worlds, with all normal plants and trees hidden
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TopoHDShader
+    name: topo256-noplants
+    color255: '#FFFFFF'
+    color222: '#8B4513'
+    color190: '#D2B48C'
+    color158: '#FFFF00'
+    color126: '#008000'
+    color94: '#228B22'
+    color62: '#104010'
+    color30: '#6B8E23'
+    color0: '#696969'
+    linecolor: '#000000'
+    watercolor: '#0000FF'
+    wateralpha: 1.0
+    hiddenids:
+    - 6
+    - 17
+    - 18
+    - 31
+    - 32
+    - 37
+    - 38
+    - 39
+    - 40
+    - 50
+    - 55
+    - 78
+    - 81
+    - 83
+    - 86
+    - 99
+    - 100
+    - 103
+    - 104
+    - 105
+    - 111
+    - 115
+```
+
+</details>
+
+- **TerraNetworkOrgTopo** : 
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.TopoHDShader
+    name: TerraNetworkOrgTopo
+    color127: '#4F2101'
+    color120: '#8B4513'
+    color108: '#D2B48C'
+    color96: '#C99653'
+    color84: '#CB9C0B'
+    color72: '#B1B62E'
+    color60: '#0F8D0F'
+    color48: '#14703B'
+    color36: '#106343'
+    color24: '#0E5347'
+    color12: '#939393'
+    color0: '#696969'
+    linecolor: '#000000'
+    watercolor: '#1F1FEA'
+    wateralpha: 1.0
+```
+
+</details>
+
+- **inhabited** : this creates a color coded map based on player activity. Color coded blue (light activity) to red (high activity)
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.InhabitedHDShader
+    name: inhabited
+    color10: '#0000FF'
+    color30: '#00FFFF'
+    color100: '#008000'
+    color300: '#FFFF00'
+    color1000: '#FF8000'
+    color3000: '#FF0000'
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatin&zoom=0&x=247&y=64&z=-105)
+
+- **chunkversion** : debug shader which shows chunks color coded by the MC version they are generated in
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.ChunkVersionHDShader
+    name: chunkversion
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatcv&zoom=0&x=257&y=64&z=-125)
+
+- **chunkstatus** : debug shader which shows chunks color coded by their generation status
+
+<details><summary>Default Config</summary>
+
+```yaml
+-   class: org.dynmap.hdmap.ChunkStatusHDShader
+    name: chunkstatus
+```
+
+</details>
+
+[Demo](https://dynmap-setup.jurgenmk.nl/?worldname=world_flat_shaders&mapname=flatcs&zoom=0&x=257&y=64&z=-125)
+
 
 ### Predefined lightings
 
