@@ -21,6 +21,7 @@
 * **[[Using Markers]]**
 * **[[HD Map Configuration]]**
 * **[[World and template settings]]**
+* **[[Boosting areas on Dynmap]]**
 
 ### Advanced Configuration
 * **[[Advanced Map Configuration]]**
