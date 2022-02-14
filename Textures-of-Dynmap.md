@@ -2,7 +2,19 @@ We are aware that there are currently some textures that are not like in game, b
 
 | Item        |     Status    |
 |-------------|:-------------:|
-| End-Rods    |  left-aligned |
-| Slabs       |    centered   |
-| Path blocks | right-aligned |
-| Path blocks | right-aligned |
+| End-Rods    |On roadmap ✅ |
+| Slabs       | Not feasible to fix ❌ |
+| Path blocks | Not feasible to fix ❌ |
+| Candled cakes|On roadmap ✅  |
+| Spore blossom|On roadmap ✅ |
+| Banners  |On roadmap ✅ |
+| Sunflowers  |On roadmap ✅ |
+| Command blocks|On roadmap ✅ |
+| Redstone wire|On roadmap ✅ |
+| Brewing stands|On roadmap ✅ |
+| Structure blocks|On roadmap ✅ |
+| Droppers|On roadmap ✅ |
+| Beds|On roadmap ✅ |
+| Shulker boxes|On roadmap ✅ |
+| Chest tops|On roadmap ✅ |
+| Dragon heads|On roadmap ✅ |
