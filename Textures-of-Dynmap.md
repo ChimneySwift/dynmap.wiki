@@ -19,3 +19,12 @@ We are aware that there are currently some textures that are not like in game, b
 | Chest tops|On roadmap ✅ |
 | Dragon heads|On roadmap ✅ |
 | CTM Connected Textures | v1✅ Optifine - Not feasible to fix ❌ |
+
+Some mods are very difficult or impossible to get workings
+
+| Mod         |     Status    |
+|-------------|:-------------:|
+|FlatColoredBlocks | Custom models ❌ |
+|Chisel&Bits | Custom models ❌ |
+|Optifine textures | Will not impliment ❌ |
+
