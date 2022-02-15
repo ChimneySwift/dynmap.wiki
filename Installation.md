@@ -31,26 +31,29 @@ Some hosts are known to either not allow additional ports at all, or its a 'pro'
 
 All of these tutorials are not produced by the Dynmap team and should be used as a reference in addition to the documentation on the Official Dynmap Wiki. We will try to update this list as new videos are produced and notify users of videos that are outdated.
 ### Apex Hosting
-[![Apex Hosting Dynmap Tutorial](https://img.youtube.com/vi/wutb1v3vwnI/0.jpg)](https://youtu.be/wutb1v3vwnI)
+[<img src=https://img.youtube.com/vi/wutb1v3vwnI/0.jpg width=200> ](https://youtu.be/wutb1v3vwnI)
+
+### Aternos
+❌ Known to block ports, unable to get dynmap running with this host.
 
 ### MCProHosting
-[![MCProHosting Dynmap Tutorial](https://img.youtube.com/vi/hBOUkcm9EWc/0.jpg)](https://youtu.be/hBOUkcm9EWc)
+[<img src=https://img.youtube.com/vi/hBOUkcm9EWc/0.jpg width=200> ](https://youtu.be/hBOUkcm9EWc)
 
 ### PebbleHost
 
 No known issues. 2021 currently considered a good options of hosting.
 
-[![PebbleHost Dynmap Tutorial](https://img.youtube.com/vi/2baMb8O0BGs/0.jpg)](https://youtu.be/2baMb8O0BGs)
+[<img src=https://img.youtube.com/vi/2baMb8O0BGs/0.jpg width=200> ](https://youtu.be/2baMb8O0BGs)
 
 ### RAMshard
-[![RAMshard Dynmap Tutorial](https://img.youtube.com/vi/1kaaezzA7Uc/0.jpg)](https://youtu.be/1kaaezzA7Uc)
+[<img src=https://img.youtube.com/vi/1kaaezzA7Uc/0.jpg width=200> ](https://youtu.be/1kaaezzA7Uc)
 
 ### Server.pro
-[![Server.pro Dynmap Tutorial](https://img.youtube.com/vi/QbajD9ZfWOw/0.jpg)](https://youtu.be/QbajD9ZfWOw)
+[<img src=https://img.youtube.com/vi/QbajD9ZfWOw/0.jpg width=200> ](https://youtu.be/QbajD9ZfWOw)
 
 ### Shockbyte
 
 Shockbyte is known to edit your configs to only allow vlowres or lowres. They also will kill heavy threads, and are known to start randomly deleting files if there are too many files.
 
-[![Shockbyte Dynmap Tutorial](https://img.youtube.com/vi/7zVzSsw3Tjs/0.jpg)](https://youtu.be/7zVzSsw3Tjs)
+[<img src=https://img.youtube.com/vi/7zVzSsw3Tjs/0.jpg width=200> ](https://youtu.be/7zVzSsw3Tjs)
 
