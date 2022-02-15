@@ -26,5 +26,6 @@ Some mods are very difficult or impossible to get workings
 |-------------|:-------------:|
 |FlatColoredBlocks | Custom models ❌ |
 |Chisel&Bits | Custom models ❌ |
+|Dynamic Trees | Custom models? ❌ |
 |Optifine textures | Will not impliment ❌ |
 
