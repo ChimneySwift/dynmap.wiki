@@ -24,7 +24,7 @@ We are aware that there are currently some textures that are not like in game, b
 | Darkened glass | Not yet on roadmap ⭐ |
 | CTM Connected Textures | v1✅ Optifine - Not feasible to fix ❌ |
 
-Some mods are very difficult or impossible to get workings
+Some mods are very difficult or impossible to get working:
 
 | Mod         |     Status    |
 |-------------|:-------------:|
