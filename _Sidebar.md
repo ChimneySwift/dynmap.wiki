@@ -40,6 +40,7 @@
          * [Apache httpd on Arch Linux](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-Apache-httpd-on-Arch-Linux)
          * [Apache2 on Debian](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-apache2-on-Debian)
          * [Lighttpd on Arch Linux](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-lighttpd-on-Arch-Linux)
+         * [Lighttpd and SQLite on DietPi](https://github.com/webbukkit/dynmap/wiki/Lighttpd-and-SQLite-on-a-Raspberry-Pi-4-with-DietPi)
          * [Nginx](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-Nginx)
          * [Nginx on CentOS 6.X](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-Nginx-server-on-Centos)
     * **[[External Webserver on Windows]]**
