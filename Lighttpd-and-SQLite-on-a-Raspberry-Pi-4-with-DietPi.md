@@ -67,4 +67,4 @@ add the user papermc to the group www-data
 
  `sudo usermod -a -G www-data papermc`
 
-Now browse to YOURWEBSERVER/dynmap like [https://jappe.serveminecraft.net/dynmap/](https://jappe.serveminecraft.net/dynmap/) and everythink should work.
+Now browse to YOURWEBSERVER/dynmap like https://YOURSERVERADRESS/dynmap/ and everythink should work.
