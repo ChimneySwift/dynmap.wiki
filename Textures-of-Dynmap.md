@@ -18,6 +18,7 @@ We are aware that there are currently some textures that are not like in game, b
 | Shulker boxes|On roadmap ✅ |
 | Chest tops|On roadmap ✅ |
 | Dragon heads|On roadmap ✅ |
+| Player heads|On roadmap ✅ |
 | Snowed Grass Block| Not yet on roadmap ⭐ |
 | Piston head backs| Not yet on roadmap ⭐ |
 | Candles with different lightlevels| Not yet on roadmap ⭐ |
