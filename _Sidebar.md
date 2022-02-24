@@ -17,6 +17,12 @@
     * [[External Webserver Basics]]
     * [[Web ui login support and permissions]]
     * [[Web UI Parameters]]
+* **[[Storage Setup]]**
+    * [[File System Storage]]
+    * [[MySQL/MariaDB Storage]]
+    * [[PostgreSQL Storage]]
+    * [[SQLite Storage]]
+    * [[AWS S3 Storage]]
 * **[Using /dmap](https://github.com/webbukkit/dynmap/wiki/Configuring-Maps-and-Worlds-using-dmap)**
 * **[[Using Markers]]**
 * **[[HD Map Configuration]]**
