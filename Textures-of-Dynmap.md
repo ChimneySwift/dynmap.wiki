@@ -5,8 +5,8 @@ Below the roadmap is stated, which ones are getting fixed and which ones are not
 | Item        |     Status    |
 |-------------|:-------------:|
 | End-Rods    | Fixed after #724 ✅ |
+| Path blocks | AOMap shading and lighting. Not feasible to fix ❌ |
 | Slabs       | Strange lighting. Not feasible to fix ❌ |
-| Path blocks | Strange lighting. Not feasible to fix ❌ |
 | Candled cakes| On roadmap ✅  |
 | Spore blossom| Fixed after #728 ✅ |
 | Banners  | On roadmap ✅ |
