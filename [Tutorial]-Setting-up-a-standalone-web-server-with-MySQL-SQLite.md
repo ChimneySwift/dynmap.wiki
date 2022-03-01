@@ -202,7 +202,6 @@ to
 
 <details>
 <summary>MySQL Example (Click to expand)</summary>
-<pre>
 ```yaml
 storage:
   # Filetree storage (standard tree of image files for maps)
@@ -220,12 +219,10 @@ storage:
   prefix: "" # Can add prefix for tables if you want
   flags: "?allowReconnect=true"
 ```
-</pre>
 </details>
 
 <details>
-<summary>MySQL Example (Click to expand)</summary>
-<pre>
+<summary>SQlite Example (Click to expand)</summary>
 ```yaml
 storage:
   # Filetree storage (standard tree of image files for maps)
@@ -243,7 +240,6 @@ storage:
   #prefix: ""
   #flags: "?allowReconnect=true"
 ```
-</pre>
 </details>
 
 ### Changing Some Component Settings
