@@ -52,15 +52,15 @@ We will be covering these following things:
 
 To get started, you need to install a web server on the server you want to host the standalone dynmap website on. This part of the tutorial also covers installing MySQL on the server as well.
 
-If you want to use SQLite for some reason, you can just install NGINX without MySQL/MariaDB. BUT NGINX **must** be on the same server where the minecraft server is hosted.
+If you want to use SQLite, you can just install NGINX without MySQL/MariaDB. BUT NGINX **must** be on the same server where the minecraft server is hosted.
 
 If you are using a website host or using a minecraft host. See notes below the tutorial links.
-Where should I install MySQL/MariaDB?
+### Where should I install MySQL/MariaDB?
 
-You should generally install MySQL on the same server as the minecraft server. You can use the same MySQL server with plugins that uses MySQL. MySQL will be used by the Dynmap plugin to save/load data which the web server will read/write to as well.
+You should generally install MySQL on the same server as the minecraft server. You can use the same MySQL server with plugins that uses MySQL. MySQL will be used by the Dynmap plugin to save/load data which the web server will read/write to aswell.
 
 Generally, there are more benefits if the MySQL/MariaDB server is on the same server/network as the minecraft server since the latency would be lower
-Tutorials
+### Tutorials
 
 There are countless tutorials on how to setup nginx/MySQL/MariaDB on the internet. Here are some links of tutorials on setting them up with some linux OS's.
 
@@ -77,10 +77,10 @@ Links to tutorials
 * [Ubuntu 16](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04)
 * [Ubuntu 18](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-ubuntu-18-04)
 
-### note, other distributions are probably supported. Use the above guides as a reference for your distribution
+### **note, other distributions are probably supported. Use the above guides as a reference for your distribution. To use Nginx with Dynmap you also need to install php7.4-fpm for the webchat and php-mysqli for the mysql interface.**
 
-Test to see if your web server is serving a webpage by putting in your web server's ip into your web browser. If nothing pops up, then your firewall might be blocking the port or you didn't start the nginx server.
-notes
+Test to see if your web server is serving a webpage by putting in your web server's ip into your web browser. If nothing pops up, then your firewall might be blocking the port or you didn't start the nginx server. 
+### notes
 
 * If you already have a web server, you can skip this step. BUT you still need a MySQL server if you don't have one already.
 * If you are using a website host, like stated above. You can skip this step BUT you still need a MySQL server.
@@ -462,9 +462,9 @@ url:
 ```yaml
 url:
     # configuration URL
-    configuration: "standalone/configuration.php"
+    configuration: "standalone/dynmap_config.json?={timestamp}"
     # update URL
-    update: "standalone/update.php?world={world}&ts={timestamp}"
+    update: "standalone/dynmap{world}.json?_={timestamp}"
     # sendmessage URL
     sendmessage: "standalone/sendmessage.php"
     # login URL
@@ -472,9 +472,9 @@ url:
     # register URL
     register: "standalone/register.php"
     # tiles base URL
-    tiles: "standalone/tiles.php?tile="
+    tiles: "standalone/SQLite_tiles.php?tile="
     # markers base URL
-    markers: "standalone/markers.php?marker="
+    markers: "standalone/SQLite_markers.php?marker="
 ```
 </pre></details>
 
@@ -976,8 +976,58 @@ Go to your dynmap website and it should now be secure!
 
 ## FAQ's
 <details>
-<summary>Before (click to expand)</summary>
+<summary>How do I Linux?</summary>
+Very carefully.
+
+But here is the serious answer.
+You can connect to your linux server with something popular like PuTTY or any other SSH client of your choice. You can login to the terminal if you have the user/password.
+
+You can easily find guides/tutorials on how to use linux on the internet. But you should always double check what a command does before you execute it!
+</details>
+
+<details>
+<summary>My website isn't showing up (NGINX)</summary>
+Make sure that your website is port forwarded.
+
+The default port would be 80 but if you followed the tutorial on installing an SSL certification, the port would be 443.
+
+But if that doesn't work, check if NGINX is running by running the command
+
+<code>sudo service nginx status</code>
+
+and it should tell you what might be wrong. You can also test the config file by running the command
+
+<code>nginx -t </code>
+
+</details>
+
+<details>
+<summary>I don't see any images on the dynmap website!</summary>
+Since we started with a fresh new database without any data in it. It might take some time to see any images on dynmap.
+
+You can run the command in-game to fully render a world if you'd like `/dynmap fullrender <worldname>`
+</details>
+
+<details>
+<summary>How come there's no tutorial with windows or apache?</summary>
+I decided not to cover setting up a standalone web server with windows or apache since most people are going to be using Linux and NGINX nowadays. But if there are enough people asking, I might cover windows and/or apache
 </details>
 <details>
-<summary>Before (click to expand)</summary>
+<summary>I changed my mind, can I convert back from sql?</summary>
+Yes, you should be able to convert back to the previous method if you created a backup file `configuration.txt.backup` from the previous steps.
+
+Just delete `configuration.txt` and rename `configuration.txt.backup` to `configuration.txt` and you're all good to go!
+</details>
+
+<details>
+<summary>Why MySQL/SQlite?</summary>
+Because why not?
+
+There are more possibilities when dynmap uses sql. It would be faster to backup, people can still use the dynmap website even if the server is down, and more!
+</details>
+
+<details>
+<summary>Does the webpage still show player icons and/or chat?</summary>
+Yes, the player icons should still be updated on the webpage, but only when the minecraft server is running.
+The chatbox should also work fine as well as long as the minecraft server is running.
 </details>
