@@ -1,6 +1,5 @@
-# [Tutorial] Setting up a standalone web server with MySQL/SQLite
 
-Page courtesy of: haloflooder
+### Page courtesy of: haloflooder
 
 ## 🚨 WARNING 🚨
 
