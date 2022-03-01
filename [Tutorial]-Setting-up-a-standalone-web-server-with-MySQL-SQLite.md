@@ -202,6 +202,7 @@ to
 
 <details>
 <summary>MySQL Example (Click to expand)</summary>
+
 ```yaml
 storage:
   # Filetree storage (standard tree of image files for maps)
@@ -223,6 +224,7 @@ storage:
 
 <details>
 <summary>SQlite Example (Click to expand)</summary>
+
 ```yaml
 storage:
   # Filetree storage (standard tree of image files for maps)
@@ -251,7 +253,7 @@ So it would look like this:
 
 <details>
 <summary>Before (click to expand)</summary>
-<pre>
+
 ```yaml
   - class: org.dynmap.InternalClientUpdateComponent
     sendhealth: true
@@ -288,12 +290,11 @@ So it would look like this:
     # If true, player names are not shown on map, chat, list
     hidenames: false
 ```
-</pre>
 </details>
 
 <details>
 <summary>After (click to expand)</summary>
-<pre>
+
 ```yaml
  # - class: org.dynmap.InternalClientUpdateComponent
     #sendhealth: true
@@ -330,7 +331,6 @@ So it would look like this:
     # If true, player names are not shown on map, chat, list
     #hidenames: false
 ```
-</pre>
 </details>
 
 **After you do that**, you will uncomment the section right below that.
@@ -338,7 +338,7 @@ So it will look like this.
 
 <details>
 <summary>Before (click to expand)</summary>
-<pre>
+
 ```yaml
   #- class: org.dynmap.JsonFileClientUpdateComponent
   #  writeinterval: 1
@@ -364,12 +364,11 @@ So it will look like this.
   #  hide-if-invisiblity-potion: true
   #  hidenames: false
 ```
-</pre>
 </details>
 
 <details>
 <summary>After (click to expand)</summary>
-<pre>
+
 ```yaml
   - class: org.dynmap.JsonFileClientUpdateComponent
     writeinterval: 1
@@ -395,7 +394,7 @@ So it will look like this.
     hide-if-invisiblity-potion: true
     hidenames: false
 ```
-</pre>
+
 </details>
 
 ### Disabling the internal web server
@@ -411,7 +410,7 @@ We are going to change some urls that is required for the dynmap standalone web 
 Find the `url:` section in the configuration file. It should look like this.
 <details>
 <summary>Before (click to expand)</summary>
-<pre>
+
 ```yaml
 url:
     # configuration URL
@@ -429,11 +428,11 @@ url:
     # markers base URL
     #markers: "tiles/"
 ```
-</pre></details>
+</details>
 
 <details>
 <summary>After [MySQL Example] (click to expand)</summary>
-<pre>
+
 ```yaml
 url:
     # configuration URL
@@ -450,11 +449,11 @@ url:
     tiles: "standalone/MySQL_tiles.php?tile="
     # markers base URL
     markers: "standalone/MySQL_markers.php?marker="
-</pre></details>
+</details>
 
 <details>
 <summary>After [SQLite Example] (click to expand)</summary>
-<pre>
+
 ```yaml
 url:
     # configuration URL
@@ -472,7 +471,7 @@ url:
     # markers base URL
     markers: "standalone/SQLite_markers.php?marker="
 ```
-</pre></details>
+</details>
 
 ### Turn it on and off again
 
