@@ -614,7 +614,7 @@ Cons:
 
 Copy over the dynmap web files to a different location:
 
-<code>sudo cp -r /home/<USERNAME>/<MINECRAFTSERVER>/plugins/dynmap/web/ /var/www/dynmap/</code>
+<code>sudo cp -r /home/&lt;USERNAME>/&lt;MINECRAFTSERVER>/plugins/dynmap/web/ /var/www/dynmap/</code>
 
 * Don't forget to change to the linux username that has the minecraft server folder in it.
 * Don't forget to change to the folder that you have the minecraft server in
@@ -708,7 +708,7 @@ Copying the files to a new location
 
 Execute this command on the server that is hosting the minecraft server. This command will copy the folder from the minecraft server over to the web server. It will ask you for the password to the webserver.
 
-<code>sudo scp -r /home/<USERNAME>/<MINECRAFTSERVER>/plugins/dynmap/web <WEBSERVER_USERNAME>@<WEBSERVER_IP>:/var/www/dynmap</code>
+<code>sudo scp -r /home/&lt;USERNAME>/&lt;MINECRAFTSERVER>/plugins/dynmap/web &lt;WEBSERVER_USERNAME>@&lt;WEBSERVER_IP>:/var/www/dynmap</code>
 
 * Don't forget to change to the linux username of the server that has the minecraft server folder in it.
 * Don't forget to change to the folder that you have the minecraft server in
@@ -874,6 +874,7 @@ Then you just need to restart the NGINX web server.
 <code>sudo service nginx restart</code>
 
 Go to your dynmap website and it should now be secure!
+
 ![image](https://camo.githubusercontent.com/6b06f3dd52289066c79aab5df75dc258f87322c8c18929f9218b25bbc712986f/68747470733a2f2f692e696d6775722e636f6d2f747a5748384d532e706e67)
 
 ### Setting up NGINX with Cloudflare's proxy (last updated Sept. 19 2019)
@@ -881,6 +882,7 @@ Go to your dynmap website and it should now be secure!
 A good thing about Cloudflare's proxy is that they have a special certification that is only for communicating between your web server and their services. You can also let the certification last up to 15 years. However, it's just an alternative to having a "real" ssl certification.
 
 First, login to cloudflare and go to the domain you want to set up the proxy with. Then go to the "SSL/TLS" section:
+
 ![cloudflare dashboard](https://user-images.githubusercontent.com/45831568/156169848-156a2b08-d499-424f-aeb7-9f0f73c52918.png)
 
 
@@ -967,6 +969,7 @@ Then you just need to restart the NGINX web server.
 <code>sudo service nginx restart</code>
 
 Go to your dynmap website and it should now be secure!
+
 ![Very secure](https://camo.githubusercontent.com/6b06f3dd52289066c79aab5df75dc258f87322c8c18929f9218b25bbc712986f/68747470733a2f2f692e696d6775722e636f6d2f747a5748384d532e706e67)
 
 
