@@ -412,87 +412,157 @@ Find `disable-webserver` in the configuration file and change the value from `fa
 
 We are going to change some urls that is required for the dynmap standalone web server to work. This is the huge part most people had trouble with as far as I know.
 
-Find the url: section in the configuration file. It should look like this.
-Before (click to expand)
-After [MySQL Example] (click to expand)
-After [SQLite Example] (click to expand)
-Turn it on and off again
+Find the `url:` section in the configuration file. It should look like this.
+<details>
+<summary>Before (click to expand)</summary>
+<pre>
+```yaml
+url:
+    # configuration URL
+    #configuration: "up/configuration"
+    # update URL
+    #update: "up/world/{world}/{timestamp}"
+    # sendmessage URL
+    #sendmessage: "up/sendmessage"
+    # login URL
+    #login: "up/login"
+    # register URL
+    #register: "up/register"
+    # tiles base URL
+    #tiles: "tiles/"
+    # markers base URL
+    #markers: "tiles/"
+```
+</pre></details>
+
+<details>
+<summary>After [MySQL Example] (click to expand)</summary>
+<pre>
+```yaml
+url:
+    # configuration URL
+    configuration: "standalone/MySQL_configuration.php"
+    # update URL
+    update: "standalone/MySQL_update.php?world={world}&ts={timestamp}"
+    # sendmessage URL
+    sendmessage: "standalone/MySQL_sendmessage.php"
+    # login URL
+    login: "standalone/MySQL_login.php"
+    # register URL
+    register: "standalone/MySQL_register.php"
+    # tiles base URL
+    tiles: "standalone/MySQL_tiles.php?tile="
+    # markers base URL
+    markers: "standalone/MySQL_markers.php?marker="
+</pre></details>
+
+<details>
+<summary>After [SQLite Example] (click to expand)</summary>
+<pre>
+```yaml
+url:
+    # configuration URL
+    configuration: "standalone/configuration.php"
+    # update URL
+    update: "standalone/update.php?world={world}&ts={timestamp}"
+    # sendmessage URL
+    sendmessage: "standalone/sendmessage.php"
+    # login URL
+    login: "standalone/login.php"
+    # register URL
+    register: "standalone/register.php"
+    # tiles base URL
+    tiles: "standalone/tiles.php?tile="
+    # markers base URL
+    markers: "standalone/markers.php?marker="
+```
+</pre></details>
+
+### Turn it on and off again
 
 Start the minecraft server BUT DON'T TURN IT OFF JUST YET!
 Check and see if there are any issues with dynmap by checking the latest log. If there are no issues, then turn off the server.
-NOTICE
 
-The main reason why you need to start and stop the server at the very end is because Dynmap creates configuration files for the web server to use. If you changed any settings in configuration.txt, then there is a chance that the config files in plugins/dynmap/web are changed.
-EVEN BIGGER NOTICE
+### NOTICE
+
+The main reason why you need to start and stop the server at the very end is because Dynmap creates configuration files for the web server to use. If you changed any settings in `configuration.txt`, then there is a chance that the config files in `plugins/dynmap/web (dynmap/web for forge)` are changed.
+
+### EVEN BIGGER NOTICE
 
 If you are going to enable users to log into dynmap. You should DEFINITELY install a SSL cert or use cloudflare's proxy to make login credentials secure from the bad guys!
-Options on how the web server should be setup
+
+## Options on how the web server should be set-up:
 
 Now we get down to the serious business!
 
 Here are some options:
-Hosting on the same server with the minecraft server (MySQL/SQLite)
+### Hosting on the same server with the minecraft server (MySQL/SQLite)
 
 Option 1: You can link the web server to the dynmap web folder in the plugin folder (easier)
 Option 2: Copy the web folder to a different location on the server (more secure)
-Hosting on a different server that's not the same server as the minecraft server (MySQL)
+
+### Hosting on a different server that's not the same server as the minecraft server (MySQL)
 
 Only Option: Your only option is to copy the web folder to the server that has the web server.
-Hosting with a web host (MySQL)
 
-If you're using a web host such as hostgator, namecheap, 000webhost, etc. Your only option is to copy the web folder to the web host.
+### Hosting with a web host (MySQL)
+
+If you're using a web host such as hostgator, namecheap, 000webhost etc. Your only option is to copy the web folder to the web host.
 I won't be adding details on how to get this done since there are too many web hosts to cover.
-General setup with the NGINX web server
+
+## General setup with the NGINX web server
 
 Before you go to the next sections with the setup options. We will cover the general setup for the NGINX web servers.
-Removing the default website config
+
+### Removing the default website config
 
 If you installed a fresh NGINX web server. We want to remove the default website config and add our own config. If you already have a NGINX before this tutorial and know what you're doing. Go to the next section with options on how the dynmap website should be setup.
 
-The default config is usually located at /etc/nginx/sites-available/ and /etc/nginx/sites-enabled.
+The default config is usually located at `/etc/nginx/sites-available/` and `/etc/nginx/sites-enabled`.
 
 You want to make a copy of the default since we will be using it.
 
-sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/dynmap
+<code>sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/dynmap</code>
 
-Now remove the default config from sites-enabled to disable the default site config and restart the nginx web server
+Now remove the default config from `sites-enabled` to disable the default site config and restart the nginx web server
 
-sudo rm /etc/nginx/sites-enabled/default
-sudo service nginx restart
+<code>sudo rm /etc/nginx/sites-enabled/default
+sudo service nginx restart</code>
 
-Setting up the web server that's on the same server as the minecraft server
+## Setting up the web server that's on the same server as the minecraft server
 
 If you are hosting your own NGINX web server on the same server as the minecraft server. This is the right section for you!
 
-Note
-Make sure that you followed the general setup with NGINX before you continue with this tutorial
-Option 1: Linking the web server to the dynmap folder (click to expand)
+Note:
+Make sure that you followed the general setup with NGINX before you continue with this tutorial.
+
+### Option 1: Linking the web server to the dynmap folder (click to expand)
 
 If you want to setup the web server the easy (but not too secure) way. This is the right option for you! But I still highly recommend you to follow option 2 since it's a more secure option than option 1.
 
 Pros:
 
-    One command less to execute (if you're into that kind of thing)
-    Don't need to copy over config files if you change the dynmap configuration
+* One command less to execute (if you're into that kind of thing)
+* Don't need to copy over config files if you change the dynmap configuration
 
 Cons:
 
-    Less secure compared to Option 2 (debatable)
+* Less secure compared to Option 2 (debatable)
 
-Editing the website config file
+## Editing the website config file
 
-Start editing the dynmap config file in /etc/nginx/sites-available/dynmap
+Start editing the dynmap config file in `/etc/nginx/sites-available/dynmap`.
 
-sudo nano /etc/nginx/sites-available/dynmap
+<code>sudo nano /etc/nginx/sites-available/dynmap</code>
 OR
-sudo vi /etc/nginx/sites-available/dynmap
+<code>sudo vi /etc/nginx/sites-available/dynmap</code>
 
 The config file should look something like this. Change the values in the config to your liking
-
+```nginx
 server {
         listen 80 default_server;
         listen [::]:80 default_server;
-        server_name map.example.com;
+        server_name _;
 
         root /home/<USERNAME>/<MINECRAFTSERVER>/plugins/dynmap/web;
 
@@ -522,49 +592,51 @@ server {
                 deny all;
         }
 }
+```
 
-    Don't forget to change to the linux username that has the minecraft server folder in it.
-    Don't forget to change to the folder that you have the minecraft server in
+* Don't forget to change to the linux username that has the minecraft server folder in it.
+* Don't forget to change to the folder that you have the minecraft server in.
+* use `server_name map.domain.com;` instead of `server_name _;` to route it to a specific domain instead of the main domain.
 
-Example:
+#### Example:
 
-        root /home/someuser/minecraft/servers/creative/plugins/dynmap/web;
+```root /home/someuser/minecraft/servers/creative/plugins/dynmap/web;```
 
-Option 2: Copying the web folder to a different location
+### Option 2: Copying the web folder to a different location
 
 If you want to setup the web server the more secure way. This is the right option for you!
 
 Pros:
 
-    More secure than Option 1 (Debatable)
+* More secure than Option 1 (Debatable)
 
 Cons:
 
-    Need to copy over some config files to new location if you changed the dynmap configuration
+* Need to copy over some configuration files to new location if you changed the Dynmap configuration
 
-Copying the files to a new location
+### Copying the files to a new location
 
-Copy over the dynmap web files to a different location
+Copy over the dynmap web files to a different location:
 
-sudo cp -r /home/<USERNAME>/<MINECRAFTSERVER>/plugins/dynmap/web/ /var/www/dynmap/
+<code>sudo cp -r /home/<USERNAME>/<MINECRAFTSERVER>/plugins/dynmap/web/ /var/www/dynmap/</code>
 
-    Don't forget to change to the linux username that has the minecraft server folder in it.
-    Don't forget to change to the folder that you have the minecraft server in
+* Don't forget to change to the linux username that has the minecraft server folder in it.
+* Don't forget to change to the folder that you have the minecraft server in
 
 Example:
 
-sudo cp -r /home/MyUsername/minecraft/servers/creative/plugins/dynmap/web/ /var/www/dynmap/
+<code>sudo cp -r /home/MyUsername/minecraft/servers/creative/plugins/dynmap/web/ /var/www/dynmap/</code>
 
-Editing the website config file
+### Editing the website config file
 
-Start editing the dynmap config file in /etc/nginx/sites-available/dynmap
+Start editing the dynmap config file in `/etc/nginx/sites-available/dynmap`
 
-sudo nano /etc/nginx/sites-available/dynmap
+<code>sudo nano /etc/nginx/sites-available/dynmap</code>
 OR
-sudo vi /etc/nginx/sites-available/dynmap
+<code>sudo vi /etc/nginx/sites-available/dynmap</code>
 
-The config file should look something like this. Change the values in the config to your liking
-
+The config file should look something like this. Change the values in the config to your liking:
+```nginx
 server {
         listen 80 default_server;
         listen [::]:80 default_server;
@@ -598,67 +670,67 @@ server {
                 deny all;
         }
 }
-
-Now lets make the dynmap server public! (for both options 1 and 2)
+```
+## Now lets make the dynmap server public! (for both options 1 and 2)
 
 After you followed the steps in Option 1/2. We are going to make a shortcut of the dynmap web server config and put it in a folder.
 
-ln -s /etc/nginx/sites-available/dynmap /etc/nginx/sites-enabled/dynmap
+<code>ln -s /etc/nginx/sites-available/dynmap /etc/nginx/sites-enabled/dynmap</code>
 
 Make sure the config files are error-free!
 
-nginx -t -c /etc/nginx/sites-available/dynmap
+<code>sudo nginx -t </code>
 
 and restart the server if there are no problems.
 
-sudo service nginx restart
+<code>sudo service nginx restart</code>
 
 And that should be it!
 
-Put the web server ip into your web browser, you should see dynmap. Since it's going to be empty, you can start rendering tiles by joining the server and running the command /dynmap fullrender <worldname>
-Setting up the web server that's hosted on a different server
+Put the web server ip into your web browser, you should see dynmap. Since it's going to be empty, you can start rendering tiles by joining the server and running the command `/dynmap fullrender <worldname>`
+
+## Setting up the web server that's hosted on a different server
 
 If you are hosting your own NGINX web server on a different server than the server that's hosting the minecraft server. This is the right section for you!
 
 Note
 
-    Make sure that you followed the general setup with NGINX before you continue with this tutorial
-    The website configs should be on the server hosting the NGINX web server, not the server hosting the minecraft server!
+* Make sure that you followed the general setup with NGINX before you continue with this tutorial.
+* The website configs should be on the server hosting the NGINX web server, not the server hosting the minecraft server!
 
 Pros:
 
-    Even more secure than the other methods
+* Even more secure than the other methods
 
 Cons:
 
-    Need to copy over some config files to new location if you changed the dynmap configuration
+* Need to copy over some config files to new location if you changed the dynmap configuration
 
 Copying the files to a new location
 
-Copy over the dynmap web files to a different location
+## Copy over the dynmap web files to a different location
 
 Execute this command on the server that is hosting the minecraft server. This command will copy the folder from the minecraft server over to the web server. It will ask you for the password to the webserver.
 
-sudo scp -r /home/<USERNAME>/<MINECRAFTSERVER>/plugins/dynmap/web <WEBSERVER_USERNAME>@<WEBSERVER_IP>:/var/www/dynmap
+<code>sudo scp -r /home/<USERNAME>/<MINECRAFTSERVER>/plugins/dynmap/web <WEBSERVER_USERNAME>@<WEBSERVER_IP>:/var/www/dynmap</code>
 
-    Don't forget to change to the linux username of the server that has the minecraft server folder in it.
-    Don't forget to change to the folder that you have the minecraft server in
-    Don't for
+* Don't forget to change to the linux username of the server that has the minecraft server folder in it.
+* Don't forget to change to the folder that you have the minecraft server in
 
-Example:
+**Example:**
 
-sudo scp -r /home/SomeUserName1/minecraft/servers/creative/plugins/dynmap/web SomeUserName2@123.123.123.123:/var/www/dynmap
+<code>sudo scp -r /home/SomeUserName1/minecraft/servers/creative/plugins/dynmap/web SomeUserName2@123.123.123.123:/var/www/dynmap</code>
 
-Editing the website config file
+### Editing the website config file
 
-Start editing the dynmap config file in /etc/nginx/sites-available/dynmap
+Start editing the dynmap config file in `/etc/nginx/sites-available/dynmap`
 
-sudo nano /etc/nginx/sites-available/dynmap
+<code>sudo nano /etc/nginx/sites-available/dynmap</code>
 OR
-sudo vi /etc/nginx/sites-available/dynmap
+<code>sudo vi /etc/nginx/sites-available/dynmap</code>
 
 The config file should look something like this. Change the values in the config to your liking
-
+```nginx
 server {
         listen 80 default_server;
         listen [::]:80 default_server;
@@ -692,62 +764,68 @@ server {
                 deny all;
         }
 }
-
+```
 Now lets make the dynmap server public!
 
 After you followed the steps. We are going to make a shortcut of the dynmap web server config and put it in a folder.
 
-ln -s /etc/nginx/sites-available/dynmap /etc/nginx/sites-enabled/dynmap
+<code>ln -s /etc/nginx/sites-available/dynmap /etc/nginx/sites-enabled/dynmap</code>
 
 Make sure the config files are error-free!
 
-nginx -t -c /etc/nginx/sites-available/dynmap
+<code>sudo nginx -t </code>
 
 and restart the server if there are no problems.
 
-sudo service nginx restart
+<code>sudo service nginx restart</code>
 
 And that should be it!
 
-Put the web server ip into your web browser, you should see dynmap. Since it's going to be empty, you can start rendering tiles by joining the server and running the command /dynmap fullrender <worldname>
-Setting up the web server that's hosted by a web host
+Put the web server ip into your web browser, you should see dynmap. Since it's going to be empty, you can start rendering tiles by joining the server and running the command `/dynmap fullrender <worldname>`
+
+## Setting up the web server that's hosted by a web host
 
 If you are using a web host since you don't want to set one up yourself. This is the right section for you!
-Copying the web folder to the web host
 
-Copy the files from the minecraft server into a folder on your computer. The files you're going to be copying should be in plugins/dynmap/web on the minecraft server.
+### Copying the web folder to the web host
+
+Copy the files from the minecraft server into a folder on your computer. The files you're going to be copying should be in `plugins/dynmap/web` on the minecraft server.
 
 Copy the files to your web host preferably in a new directory unless it's going to be a dedicated dynmap webhost.
-Finish!
+
+## Finish!
 
 Yeah really! You're done.
-Bonus tutorials
+
+
+## Bonus tutorials
 
 If you installed your own NGINX web server, you can follow this part of the bonus tutorial to make your web server secure with dynmap logins. YOU SHOULD ALWAYS handle the user's credentials with care if you enable logins with Dynmap.
 
 You can follow one of the three options to make your web server secure
-Installing a FREE SSL certificate with CertBot
+### Installing a FREE SSL certificate with CertBot
 
-You can just follow these instructions from the certbot website. It is the easiest way to get an SSL certificate for a website.
+You can just [follow these instructions](https://certbot.eff.org/instructions) from the certbot website. It is the easiest way to get an SSL certificate for a website.
 
 As a note, certbot's certifications expires quicker than other providers, but they do have an automated way to renew your certifications if you follow their instructions on how to do that.
-Installing an SSL certificate from a different provider
+
+### Installing an SSL certificate from a different provider
 
 As an alternative, you can get an SSL certificate from a different provider such as NameCheap. Download the public certification and private key from the provider. YOU SHOULD NEVER SHARE THE PRIVATE KEY WITH ANOTHER PERSON OR MAKE IT PUBLIC. It is strictly for your web server and shouldn't just be up for grabs.
 
-Place the certification file in /etc/ssl/certs/<certification_file>.pem
-and place the private key in /etc/ssl/private/<private_key_file>.pem
+Place the certification file in `/etc/ssl/certs/<certification_file>.pem`.
+And place the private key in `/etc/ssl/private/<private_key_file>.pem`
 
 Make a backup of the website config before we make any changes
 
-sudo cp /etc/nginx/sites-available/dynmap /etc/nginx/sites-available/dynmap_BACKUP
+<code>sudo cp /etc/nginx/sites-available/dynmap /etc/nginx/sites-available/dynmap_BACKUP</code>
 
-If you make an oopsie and need to revert back, execute this command
+If you make an error and need to revert back, execute this command
 
-sudo cp /etc/nginx/sites-available/dynmap_BACKUP /etc/nginx/sites-available/dynmap
+<code>sudo cp /etc/nginx/sites-available/dynmap_BACKUP /etc/nginx/sites-available/dynmap</code>
 
 In the NGINX website config, look at the differences between your current config and add the changes you see from this example config.
-
+```nginx
 server {
         listen 80 default_server;
         listen [::]:80 default_server;
@@ -794,51 +872,53 @@ server {
                 deny all;
         }
 }
-
+```
 Then you just need to restart the NGINX web server.
 
-sudo service nginx restart
+<code>sudo service nginx restart</code>
 
 Go to your dynmap website and it should now be secure!
-Very secure
-Setting up NGINX with Cloudflare's proxy (last updated Sept. 19 2019)
+![image](https://camo.githubusercontent.com/6b06f3dd52289066c79aab5df75dc258f87322c8c18929f9218b25bbc712986f/68747470733a2f2f692e696d6775722e636f6d2f747a5748384d532e706e67)
+
+### Setting up NGINX with Cloudflare's proxy (last updated Sept. 19 2019)
 
 A good thing about Cloudflare's proxy is that they have a special certification that is only for communicating between your web server and their services. You can also let the certification last up to 15 years. However, it's just an alternative to having a "real" ssl certification.
 
-First, login to cloudflare and go to the domain you want to set up the proxy with. Then go to the "SSL/TLS" section
-cloudflare dashboard
+First, login to cloudflare and go to the domain you want to set up the proxy with. Then go to the "SSL/TLS" section:
+![cloudflare dashboard](https://user-images.githubusercontent.com/45831568/156169848-156a2b08-d499-424f-aeb7-9f0f73c52918.png)
 
-In the Origin Certificates section, click on "Create Certificate".
-Select Let Cloudflare generate a private key and a CSR and set the Private key type to ECDSA
 
-Add the hostname map.YOURDOMAIN.com if you want to put the dynmap website on map.YOURDOMAIN.com.
+In the `Origin Certificates` section, click on "Create Certificate".
+Select `Let Cloudflare generate a private key and a CSR` and set the `Private key type` to `ECDSA`.
 
-Set the certificate validity to whatever you like (15 years sounds good amirite?).
+Add the hostname `map.YOURDOMAIN.com` if you want to put the dynmap website on `map.YOURDOMAIN.com`.
+
+Set the certificate validity to whatever you like (15 years sounds good).
 
 Click next and you should see a fresh ssl cert and private key on your screen. Now we're going to copy the text and paste it into a file via terminal.
 
-First lets create a certificate file and paste in the text. The text should start with -----BEGIN CERTIFICATE----- and end with -----END CERTIFICATE-----
+First lets create a certificate file and paste in the text. The text should start with `-----BEGIN CERTIFICATE-----` and end with `-----END CERTIFICATE-----`.
 
-sudo nano /etc/ssl/certs/dynmap_cert.pem
+<code>sudo nano /etc/ssl/certs/dynmap_cert.pem</code>
 OR
-sudo vi /etc/ssl/certs/dynmap_cert.pem
+<code>sudo vi /etc/ssl/certs/dynmap_cert.pem</code>
 
-Next lets create a private key file and paste in the text. The text should start with -----BEGIN PRIVATE KEY----- and end with -----END PRIVATE KEY-----
+Next lets create a private key file and paste in the text. The text should start with `-----BEGIN PRIVATE KEY-----` and end with `-----END PRIVATE KEY-----`
 
-sudo nano /etc/ssl/private/dynmap_private_key.pem
+<code>sudo nano /etc/ssl/private/dynmap_private_key.pem</code>
 OR
-sudo vi /etc/ssl/private/dynmap_private_key.pem
+<code>sudo vi /etc/ssl/private/dynmap_private_key.pem</code>
 
 Now we are going to edit the NGINX website config. Make a backup of the website config before we make any changes
 
-sudo cp /etc/nginx/sites-available/dynmap /etc/nginx/sites-available/dynmap_BACKUP
+<code>sudo cp /etc/nginx/sites-available/dynmap /etc/nginx/sites-available/dynmap_BACKUP</code>
 
-If you make an oopsie and need to revert back, execute this command
+If you make an error and need to revert back, execute this command
 
-sudo cp /etc/nginx/sites-available/dynmap_BACKUP /etc/nginx/sites-available/dynmap
+<code>sudo cp /etc/nginx/sites-available/dynmap_BACKUP /etc/nginx/sites-available/dynmap</code>
 
 In the NGINX website config, look at the differences between your current config and add the changes you see from this example config.
-
+```nginx
 server {
         listen 80 default_server;
         listen [::]:80 default_server;
@@ -885,11 +965,19 @@ server {
                 deny all;
         }
 }
-
+```
 Then you just need to restart the NGINX web server.
 
-sudo service nginx restart
+<code>sudo service nginx restart</code>
 
 Go to your dynmap website and it should now be secure!
-Very secure
-FAQ's
+![Very secure](https://camo.githubusercontent.com/6b06f3dd52289066c79aab5df75dc258f87322c8c18929f9218b25bbc712986f/68747470733a2f2f692e696d6775722e636f6d2f747a5748384d532e706e67)
+
+
+## FAQ's
+<details>
+<summary>Before (click to expand)</summary>
+</details>
+<details>
+<summary>Before (click to expand)</summary>
+</details>
