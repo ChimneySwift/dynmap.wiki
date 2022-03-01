@@ -449,6 +449,7 @@ url:
     tiles: "standalone/MySQL_tiles.php?tile="
     # markers base URL
     markers: "standalone/MySQL_markers.php?marker="
+```
 </details>
 
 <details>
