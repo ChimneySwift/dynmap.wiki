@@ -15,7 +15,7 @@
 * **[[Web Setup]]**
     * [[Internal Webserver]]
     * [[External Webserver Basics]]
-    * [External Webserver With MySQL/SQlite](https://github.com/webbukkit/dynmap/wiki/%5BTutorial%5D-Setting-up-a-standalone-web-server-with-MySQL-SQLite/)
+    * [External Webserver With MySQL/SQLite](https://github.com/webbukkit/dynmap/wiki/%5BTutorial%5D-Setting-up-a-standalone-web-server-with-MySQL-SQLite/)
     * [[Web ui login support and permissions]]
     * [[Web UI Parameters]]
 * **[[Storage Setup]]**
