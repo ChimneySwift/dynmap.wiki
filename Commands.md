@@ -27,6 +27,7 @@
 * `/dynmap purgemap world map`: purge all the map files for map 'map' on world 'world'
 * `/dynmap pause all`: pause all map rendering (updates and full/radius renders)
 * `/dynmap pause none`: resume all map rendering
+* `/dynmap quiet`: toggle render messages
 
 ## Statistics ##
 
