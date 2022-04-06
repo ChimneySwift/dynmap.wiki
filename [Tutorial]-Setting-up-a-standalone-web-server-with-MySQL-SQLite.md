@@ -77,7 +77,9 @@ Links to tutorials
 * [Ubuntu 16](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04)
 * [Ubuntu 18](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-ubuntu-18-04)
 
-### **note, other distributions are probably supported. Use the above guides as a reference for your distribution. To use Nginx with Dynmap you also need to install php7.4-fpm for the webchat and php-mysqli for the mysql interface.**
+**note, other distributions are probably supported. Use the above guides as a reference for your distribution.** 
+
+### To use Nginx with Dynmap you also need to install php7.4-fpm for the webchat and php-mysqli for the mysql interface.
 
 Test to see if your web server is serving a webpage by putting in your web server's ip into your web browser. If nothing pops up, then your firewall might be blocking the port or you didn't start the nginx server. 
 ### notes
