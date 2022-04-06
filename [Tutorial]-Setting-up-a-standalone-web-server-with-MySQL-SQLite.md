@@ -218,7 +218,7 @@ storage:
   userid: <dynmap_mysql_user>
   password: <dynmap_mysql_password>
   prefix: "" # Can add prefix for tables if you want
-  flags: "?allowReconnect=true"
+  flags: "?allowReconnect=true&autoReconnect=true"
 ```
 </details>
 
@@ -240,7 +240,7 @@ storage:
   #userid: dynmap
   #password: dynmap
   #prefix: ""
-  #flags: "?allowReconnect=true"
+  #flags: "?allowReconnect=true&autoReconnect=true"
 ```
 </details>
 
