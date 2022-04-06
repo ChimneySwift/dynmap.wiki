@@ -212,11 +212,11 @@ storage:
   #dbfile: dynmap.db
   # MySQL DB for map storage (at 'hostname':'port' with flags "flags" in database 'database' using user 'userid' password 'password' and table prefix 'prefix')
   type: mysql
-  hostname: &lt;mysql_ip>
-  port: &lt;mysql_port>
-  database: &lt;mysql_database>
-  userid: &lt;dynmap_mysql_user>
-  password: &lt;dynmap_mysql_password>
+  hostname: <mysql_ip>
+  port: <mysql_port>
+  database: <mysql_database>
+  userid: <dynmap_mysql_user>
+  password: <dynmap_mysql_password>
   prefix: "" # Can add prefix for tables if you want
   flags: "?allowReconnect=true"
 ```
