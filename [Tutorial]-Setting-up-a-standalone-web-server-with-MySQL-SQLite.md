@@ -195,7 +195,7 @@ storage:
   #userid: dynmap
   #password: dynmap
   #prefix: ""
-  #flags: "?allowReconnect=true"
+  #flags: "?allowReconnect=true&autoReconnect=true"
 ```
 
 to
