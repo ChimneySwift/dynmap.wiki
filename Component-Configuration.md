@@ -1,4 +1,4 @@
-The interface for Dynmap is defined via a set of components.  Not all components can be enabled at once, and some are required.  Details on the defined compnents, and their attributes, are in the following sections.
+The interface for Dynmap is defined via a set of components.  Not all components can be enabled at once, and some are required.  Details on the defined components, and their attributes, are in the following sections.
 
 # Core Client Components
 
