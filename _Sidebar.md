@@ -1,4 +1,4 @@
-## **Contents**
+# **Contents**
 * **[[Home]]**
 * **[[Features]]**
 * **[[Addons]]**
@@ -6,7 +6,7 @@
 * **[[Credits]]**
 * **[[FAQ]]**
 
-### **Setup**
+## **Setup**
 * **[[Base Plugin Settings]]**
     * [[Installation]]
     * [[Configuration.txt]]
