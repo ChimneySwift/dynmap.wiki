@@ -5,7 +5,7 @@
 * **[[Resources]]**
 * **[[Credits]]**
 * **[[FAQ]]**
-
+v
 ### **Setup**
 * **[[Base Plugin Settings]]**
     * [[Installation]]
