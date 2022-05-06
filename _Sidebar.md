@@ -30,7 +30,7 @@
 * **[[World and template settings]]**
 * **[[Boosting areas on Dynmap]]**
 
-### Advanced Configuration
+## Advanced Configuration
 * **[[Advanced Map Configuration]]**
     * [[Full list of predefined perspectives]]
     * [[Defining Custom Lightings]]
@@ -54,7 +54,7 @@
          * [IIS](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-IIS)
          * [IIS Advanced](https://github.com/webbukkit/dynmap/wiki/Dynmap-With-IIS-Using-URL-Rewrite-and-applicationrequestrouting---thanks-to-kekec852)
 
-### **Mod Support**
+## **Mod Support**
 * **[[Support for Minecraft Servers other than CraftBukkit]]**
 * **[[Support for MinecraftForge based mods]]**
 * **[[Support for Tekkit]]**
@@ -70,7 +70,7 @@
 * **[[Special texture file types]]**
 * **[[Using custom block renderers]]**
 
-### **Developers**
+## **Developers**
 * **[[How to compile dynmap]]**
 * **Classes**
     * [[BoxRenderer Class]]
