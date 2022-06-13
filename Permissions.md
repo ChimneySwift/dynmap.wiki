@@ -42,6 +42,7 @@ SuperPerms-based access control, including specific support for PermissionsEx, B
 * `dynmap.marker.updateline` - allows /dmarker updateline
 * `dynmap.marker.deleteline` - allows /dmarker deleteline
 * `dynmap.marker.listlines` - allows /dmarker listlines
+* `dynmap.marker.sign` - Allows creation of markers using signs
 * `dynmap.dmap.worldlist` - allows /dmap worldlist
 * `dynmap.dmap.worldset` - allows /dmap worldset
 * `dynmap.dmap.worldreset` - allows /dmap worldreset
