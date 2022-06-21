@@ -179,8 +179,8 @@ The predefined shader settings (which are found in **shaders.txt**) include the 
 
 ```yaml
 -   class: org.dynmap.hdmap.DefaultHDShader
-    name: biome
-    biomecolored: biome
+    name: temperature
+    biomecolored: temperature
 ```
 
 </details>
