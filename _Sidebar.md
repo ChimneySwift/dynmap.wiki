@@ -69,7 +69,7 @@
 * **[[Defining Volumetric Models]]**
 * **[[Special texture file types]]**
 * **[[Using custom block renderers]]**
-* **[[Mods found to be incompatible with Dynmap and Dynmap blockscan]]**
+* **[[Incompatible mods]]**
 
 ## **Developers**
 * **[[How to compile dynmap]]**
