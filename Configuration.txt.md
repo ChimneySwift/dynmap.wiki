@@ -424,7 +424,8 @@ The default is:
 ***
 
 ### render-triggers
-These settings control when and how Dynmap updates the map. Adjusting these can affect server performance and can be helpful to speed up or slow down map updates. Disabling all of the render triggers will effectively stop Dynmap from automatically updating. If all triggers are disabled a radius-render or full-render will be the only way to update the map. As of Dynmap 3.1 there are 17 options:
+These settings control when and how Dynmap updates the map. Adjusting these can affect server performance and can be helpful to speed up or slow down map updates. Disabling all of the render triggers will effectively stop Dynmap from automatically updating. If all triggers are disabled a radius-render or full-render will be the only way to update the map. As of Dynmap 3.1 there are 17 options for spigot and 5 for forge:
+### Spigot:
 * `playermove` This is not recommended to be enabled. If enabled, Dynmap will trigger all tiles that contain blocks that a player moves to be updated. This can be a useful debugging tool but will crash servers with multiple people on. 
 * `playerjoin` This is not recommended to be enabled. If enabled, Dynmap will trigger all tiles in chunks around a player to be updated on player join. This can easily be exploited by players and cause severe performance issues and crashes. 
 * `blockplaced` This is enabled by default. If enabled, Dynmap will mark tiles that contain blocks that were recently placed **by a player** to be updated. 
@@ -442,8 +443,15 @@ These settings control when and how Dynmap updates the map. Adjusting these can 
 * `structuregrow` This is enabled by default. I don't know what this trigger does. 
 * `blockgrow` This is enabled by default. If enabled, Dynmap will mark all tiles that have grow events (trees, crops, etc.) to be updated. 
 * `blockredstone` This is disabled by default. If enabled, Dynmap will mark all tiles that have redstone updates to be updated. This setting can cause severe performance penalties on servers with large redstone contraptions and can be abused by players. It is not normally recommended.
-
-The default config for triggers is: 
+### Forge:
+* `blockupdate` This is enabled by default. If enabled, Dynmap will update tiles that recently contained blocks that got updated.
+* `blockupdate-with-id` This is disabled by default. If enabled, Dynmap will update tiles that recently contained blocks that updated and prints out their ID:meta.
+* `lightingupdate` This is disabled by default. If enabled, Dynmap will update tiles that recently contained blocks that got their lighting updated.
+* `chunkpopulate` This is enabled by default. If enabled, Dynmap will update tiles that recently contained chunks that got brought to their last generation state.
+* `chunkgenerate` This is enabled by default. If enabled, Dynmap will update tiles that recently contained chunks that got generated.
+* `none` This is disabled by default. If enabled, Dynmap will not automatically update its tiles.
+  
+The default config for Spigot triggers is: 
 ```
 render-triggers:
   #- playermove
@@ -465,6 +473,16 @@ render-triggers:
   #- blockredstone
 ``` 
 
+The default config for Forge triggers is: 
+```
+render-triggers:
+  - blockupdate
+  #- blockupdate-with-id
+  #- lightingupdate
+  - chunkpopulate
+  - chunkgenerate
+  #- none
+``` 
 ***
 
 ### webpage-title 
