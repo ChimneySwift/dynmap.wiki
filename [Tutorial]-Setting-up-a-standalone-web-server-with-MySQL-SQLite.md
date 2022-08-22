@@ -123,8 +123,8 @@ If the MySQL server is on the same server as the minecraft server. <minecraftser
 [Enter mysql root password if there is one]
 mysql> CREATE USER '&lt;webserver_user>'@'&lt;webserver_ip>' IDENTIFIED BY '&lt;password>';
 mysql> CREATE USER '&lt;dynmap_user>'@'&lt;minecraftserver_ip>' IDENTIFIED BY '&lt;password>';
-mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE ON &lt;dynmap_database>.*TO '&lt;webserver_user>'@'&lt;webserver_ip>';
-mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE ON &lt;dynmap_database>.* TO '&lt;dynmap_user>'@'&lt;minecraftserver_ip>';
+mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE, INDEX ON &lt;dynmap_database>.*TO '&lt;webserver_user>'@'&lt;webserver_ip>';
+mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE, INDEX ON &lt;dynmap_database>.* TO '&lt;dynmap_user>'@'&lt;minecraftserver_ip>';
 mysql> FLUSH PRIVILEGES;
 mysql> exit</pre></code>
 
@@ -134,8 +134,8 @@ mysql> exit</pre></code>
 [Enter mysql root password if there is one]
 mysql> CREATE USER 'dynmapwebserver'@'localhost' IDENTIFIED BY 'password1234';
 mysql> CREATE USER 'minecraftserver'@'localhost' IDENTIFIED BY 'password5678';
-mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE ON 'dynmapwebserver'@'localhost';
-mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE ON 'minecraftserver'@'localhost'';
+mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE, INDEX ON 'dynmapwebserver'@'localhost';
+mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE, INDEX ON 'minecraftserver'@'localhost'';
 mysql> FLUSH PRIVILEGES;
 mysql> exit</pre></code>
 </details>
