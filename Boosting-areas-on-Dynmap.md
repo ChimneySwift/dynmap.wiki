@@ -10,7 +10,7 @@ Define the first corner of the area you want to be boosted using: `/dmarker addc
 Define the second corner of the area you want to be boosted using `/dmarker addcorner <x> <z> <y>`
 To add the marker do: `/dmarker addarea <Name> boost:true`
 
-Two opposing corners are enough for a rectangle, but for a poligon you will have to add each corner yourself.
+Two opposing corners are enough for a rectangle, but for a polygon you will have to add each corner yourself.
 To boost a circular area, you can do `/dmarker addcircle <Markername> radius:<r> world:<world> x:<x> y:<y> z:<z> boost:true`
 
 After you verified the areas are the ones you want you can hide them by setting their fillcolor and color to transparent by using:
