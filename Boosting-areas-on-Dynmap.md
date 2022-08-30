@@ -6,8 +6,8 @@ to edit any mapdata, execute the command: `/dynmap pause all`
 Set the boosting scalar on the map you want to boost using: `/dmap mapset <worldname>:<mapname> boostzoom:<x>` where x is between 0 and 4, each value multiplies the boosting value, so from 16ppb to 64ppb you have to set boostzoom to 2.
 
 Step 2, Add boosting area:
-Define the first corner of the area you want to be boosted using: `/dmarker addcorner <x> <z> <y> <world>`
-Define the second corner of the area you want to be boosted using `/dmarker addcorner <x> <z> <y>`
+Define the first corner of the area you want to be boosted using: `/dmarker addcorner <x> <y> <z> <world>`
+Define the second corner of the area you want to be boosted using `/dmarker addcorner <x> <y> <z>`
 To add the marker do: `/dmarker addarea <Name> boost:true`
 
 Two opposing corners are enough for a rectangle, but for a polygon you will have to add each corner yourself.
