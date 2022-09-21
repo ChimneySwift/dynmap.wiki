@@ -202,5 +202,5 @@ After the server has been set up, follow the linux tutorial from this point on: 
 
 Now save the file and start the minecraft server, check if dynmap succesfully created and connected to the SQLite database.
 
-**Further Reading - **
+Further Reading - 
 https://www.scaler.com/topics/sql/how-to-install-mysql-in-windows-10/
