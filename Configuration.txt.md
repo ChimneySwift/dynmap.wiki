@@ -435,10 +435,10 @@ These settings control when and how Dynmap updates the map. Adjusting these can 
 * `chunkgenerated` This is enabled by default. If enabled, Dynmap will mark all tiles within chunks that have recently been generated to be updated (rendered for the first time). If you have pregenerated your world to the border this can be disabled but is not recommended as it will cause no performance penalty. For low power servers this can make the server extra laggy during world generation. 
 * `blockformed` This is enabled by default. I don't know what this trigger does. 
 * `blockfaded` This is enabled by default. I don't know what this trigger does. 
-* `blockspread` This is enabled by default. I don't know what this trigger does.
+* `blockspread` This is enabled by default. If enabled, Dynmap will update tiles where lava has spread onto a new tile.
 * `pistonmoved` This is enabled by default. If enabled, Dynmap will update tiles that contain recently activated pistons. This setting can cause performance issues if large flying machines or massive piston farms are used. If tileupdatedelay is set properly, this setting has very little impact on server performance. 
 * `explosion` This is enabled by default. If enabled, Dynmap will update tiles that recently contained explosions. 
-* `blockfromto` This is disabled by default. I don't know what this trigger does. 
+* `blockfromto` This is disabled by default. If enabled, Dynmap will trigger an update for block a player moves onto. This only happens when a new block is moved onto as opposed to `playermove` which can happen multiple times in the same block. This can cause serious server load if enabled and should be left disabled.
 * `blockphysics` This is disabled by default. I don't know what this trigger does. 
 * `structuregrow` This is enabled by default. I don't know what this trigger does. 
 * `blockgrow` This is enabled by default. If enabled, Dynmap will mark all tiles that have grow events (trees, crops, etc.) to be updated. 
