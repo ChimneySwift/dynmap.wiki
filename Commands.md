@@ -131,3 +131,4 @@ Various other commands.
 * `/dynmap del-id-for-ip player-id ip-address` : Remove given player ID from list of known IDs for given IP address.
 * `/dynmap webregister` : Start registration of own account for login on web interface
 * `/dynmap webregister player-id` : Start registration of another user's account for login on web interface
+* `/dynmap url`: shows the configured publicURL if defined
