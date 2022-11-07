@@ -92,7 +92,7 @@ mysql> exit</pre></code>
 <pre><code>mysql -u root -p
 [Enter mysql root password if there is one]
 mysql> CREATE USER 'minecraftserver'@'localhost' IDENTIFIED BY 'password5678';
-mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE, INDEX ON 'minecraftserver'@'localhost'';
+mysql> GRANT CREATE, DELETE, INSERT, SELECT, UPDATE, INDEX ON &lt;dynmapDatabase.* TO 'minecraftserver'@'localhost'';
 mysql> FLUSH PRIVILEGES;
 mysql> exit</pre></code>
 </details>
