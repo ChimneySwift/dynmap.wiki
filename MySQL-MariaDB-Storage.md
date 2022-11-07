@@ -200,7 +200,7 @@ for windows we refer to the following guide: [guide](https://www.onlinetutorials
 
 After the server has been set up, follow the linux tutorial from this point on: https://github.com/webbukkit/dynmap/wiki/MySQL-MariaDB-Storage#setup-of-the-mysqlmariadb-server
 
-Now save the file and start the minecraft server, check if dynmap succesfully created and connected to the SQLite database.
+Now save the file and start the minecraft server, check if dynmap succesfully created and connected to the database.
 
 Further Reading - 
 https://www.scaler.com/topics/sql/how-to-install-mysql-in-windows-10/
