@@ -85,6 +85,10 @@ As at Dec-2021, this message is displayed in Discord when EarthMC is mentioned;
 >4. Wait for worldborder to finish
 >5. Unpause Dynmap <code>/dynmap pause none</code>, you may have to restart the fullrender using <code>/dynmap fullrender [worldname]</code>
 
+### Virtual Realty - Easy Plots and Advanced World Protection
+Virtual Realty is an easy-to-use server plugin for the creation of plots of land for your players to lease or own, shareable with their own 'friends' list, to build their dream property, protected from griefers and even automatically switchable into a predefined game mode and back when they cross its boundaries!
+![image](https://user-images.githubusercontent.com/45831568/201665102-4e487588-ecb4-4e8a-80b5-17275f53913a.png)
+
 ### Hybrid Platform
 
 Cardboard, Magma, and other mods work to provide a platform for Forge and Fabric mods at the same time.
