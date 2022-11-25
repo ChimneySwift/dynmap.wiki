@@ -1,1 +1,88 @@
-# This page is currently a placeholder for future content as a part of the great wiki revamp of August 2020, please stand by or contact @FedUpWithTech on the [Dynmap Discord](https://discord.gg/52pqBpw) to find out how to help out
+This documentation doesn't contain full api docs for dynmap.
+You need a fundamental knowledge from java and the general non api usage from the dynmap.
+
+# Add the Dependency
+Add the dynmap api as dependency to your maven or gradle project
+
+# Gradle
+```groovy
+repositories {
+    maven { url = "https://repo.mikeprimm.com/" }
+}
+
+dependencies {
+    compileOnly "us.dynmap:DynmapCoreAPI:3.4"
+}
+```
+
+# Maven
+```xml
+    <repositories>
+        <repository>
+            <id>MikeRepo</id>
+            <url>https://repo.mikeprimm.com/</url>
+        </repository>
+    </repositories>
+    <dependencies>
+        <dependency>
+            <groupId>us.dynmap</groupId>
+            <artifactId>dynmap-api</artifactId>
+            <version>3.4-beta-3</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+```
+
+# Accessing the dynmap api
+
+Use the static method `DynmapCommonAPIListener.register` to register an instance of DynmapCommonAPIListener. 
+The Dynmap plugin or mod will call the method `apiEnabled(DynmapCommonAPI api)` when the api becomes enabled. 
+
+Link to DynmapCommonAPIListener: https://github.com/webbukkit/dynmap/blob/v3.0/DynmapCoreAPI/src/main/java/org/dynmap/DynmapCommonAPIListener.java
+
+# Access the markerAPI:
+```java
+MarkerSet markerAPI = api.getMarkerAPI();
+```
+
+# Working with markers
+
+To create a new marker you need a MarkerSet. You can either use an existing MarkerSet or create a new one.
+
+## Creating a new MarkerSet
+
+```java
+MarkerSet set = markerAPI.createMarkerSet("setId", "Display Name", null, false);            
+```
+With the MarkerSet instance you can change the attributes. You can hide that set by default, set layer priorities, min and max zoom levels. For a full reference take a look in the MarkerSet interface.
+
+## Accessing an existing MarkerSet
+
+```java
+MarkerSet set = markerAPI.getMarkerSet("setId");
+```
+
+## Accessing marker icons
+
+```java
+MarkerIcon icon = markerAPI.getMarkerIcon("building");
+```
+
+## Registering new marker icons
+
+```java
+MarkerIcon icon = markerAPI.createMarkerIcon("id", "title", inputStream);           
+```
+
+To receive an input stream from a .png file from your plugin you can use
+```java
+plugin.getResource("myicon.png");
+```
+
+## Creating a new marker
+
+```java
+String htmlLabel = "<div>Hello World</div>"
+Marker marker = set.createMarker("uniqueMarkerId", htmlLabel, true,               
+        "world", 10, 20, 30, icon, false);
+```
