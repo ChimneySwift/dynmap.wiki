@@ -1,7 +1,5 @@
 # This page present the github repository and link to the demo website of DynMap
 
-***
-
 ### Demo website
 If you wonder what can dynmap looks like in term of rendering capabilities, there is only one address for this : 
 
