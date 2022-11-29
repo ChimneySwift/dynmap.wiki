@@ -15,8 +15,27 @@ After that, select your subnet and then, the "Default Security List" (only one o
 You should get a page similar to this screenshot : 
 ![image](https://user-images.githubusercontent.com/44590042/204652494-9596e108-ccaf-437e-9f73-fad51d0d20c8.png)
 
+Select "Add Ingress Rules"
+
+The first rule we add is for accessing DynMap : 
+![image](https://user-images.githubusercontent.com/44590042/204655919-101bcd21-d4e7-48c0-82de-869d9aba612c.png)
+
+Then, we also need to allow the access to our Minecraft server (depend on which version you installed and/or mods to allow either clients to connect to your Java server)
+![image](https://user-images.githubusercontent.com/44590042/204656066-16f35aad-2793-415d-916f-8199c816dcda.png)
+
+For all those settings, adapt the ports to your needs.
+
+After that, you should have some rules like this one : 
+![image](https://user-images.githubusercontent.com/44590042/204657251-1c7236ee-e01f-4f08-bcbb-ebbc27c32ee0.png)
 
 
+A little of explanations here : 
+"Stateless" ==> We do not want to manually create Egress rules, so we do not check this box and let the system handles the connections.
+If we had selected it, we would had needed to create a rule to allow ANY destination to get out of our server from the DynMap web server port (to any destination port (as this is a random port, never the same).
+
+"Source CIDR" ==> We want to get ANY outside connection to connect to our server, so we specify, in CIDR notation, all, with 0.0.0.0/0
+
+"Source Port Range" and "Destination Port Range" ==> For this one, we set both settings to the same value (unless you want to "mess" with some proxies 😁 )
 
 ***
 
