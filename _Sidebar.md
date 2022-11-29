@@ -24,11 +24,15 @@
     * [[PostgreSQL Storage]]
     * [[SQLite Storage]]
     * [[AWS S3 Storage]]
-* **[Using /dmap](https://github.com/webbukkit/dynmap/wiki/Configuring-Maps-and-Worlds-using-dmap)**
-* **[[Using Markers]]**
 * **[[HD Map Configuration]]**
 * **[[World and template settings]]**
-* **[[Boosting areas on Dynmap]]**
+* **[[Guides]]**
+    * [[Boosting areas on Dynmap]]
+    * [[Example configurations and demo website]]
+    * [[Earthmc maps]]
+    * [[limiting render area]]
+    * [Using /dmap](https://github.com/webbukkit/dynmap/wiki/Configuring-Maps-and-Worlds-using-dmap)
+    * [[Using Markers]]
 
 ## Advanced Configuration
 * **[[Advanced Map Configuration]]**
