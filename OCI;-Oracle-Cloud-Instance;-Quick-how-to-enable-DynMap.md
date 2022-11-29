@@ -26,7 +26,7 @@ Then, we also need to allow the access to our Minecraft server (depend on which 
 
 For all those settings, adapt the ports to your needs.
 
-After that, you should have some rules like this one : 
+After that, you should have some rules like those one : 
 ![image](https://user-images.githubusercontent.com/44590042/204657251-1c7236ee-e01f-4f08-bcbb-ebbc27c32ee0.png)
 
 
