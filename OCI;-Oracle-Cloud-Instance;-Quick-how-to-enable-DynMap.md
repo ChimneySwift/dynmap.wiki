@@ -1,7 +1,8 @@
 # This quick How to is based on Ubuntu ARM64 with the free Oracle Cloud Instance (4 vCores / 24GB Memory / 200GB disk space)
 
 In this tutorial, I'll not cover the creation of the instance, nor the installation and/or management of your Minecraft server.
-Focus will be held on DynMap access.
+
+**Focus will be held on DynMap access.**
 
 ***
 
@@ -30,6 +31,7 @@ After that, you should have some rules like this one :
 
 
 A little of explanations here : 
+
 "Stateless" ==> We do not want to manually create Egress rules, so we do not check this box and let the system handles the connections.
 If we had selected it, we would had needed to create a rule to allow ANY destination to get out of our server from the DynMap web server port (to any destination port (as this is a random port, never the same).
 
@@ -42,5 +44,5 @@ If we had selected it, we would had needed to create a rule to allow ANY destina
 ### Open ports on your instance (Ubuntu)
 
 ```
-TEXT BOX
+To be completed, later... :D
 ```
