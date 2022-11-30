@@ -1,4 +1,4 @@
-# This quick How to is based on Ubuntu ARM64 with the free Oracle Cloud Instance (4 vCores / 24GB Memory / 200GB disk space)
+# This quick How-to is based on Ubuntu ARM64 with the free Oracle Cloud Instance (4 vCores / 24GB Memory / 200GB disk space)
 
 In this tutorial, I'll not cover the creation of the instance, nor the installation and/or management of your Minecraft server.
 
@@ -25,18 +25,18 @@ For the port, if you let the default one : 8123
 The protocol is TCP (standard for HTTP)
 
 
-Then, we also need to allow the access to our Minecraft server (depend on which version you installed and/or mods to allow either clients to connect to your Java server)
+Then, we also need to allow the access to our Minecraft server (depends on which version you installed and/or mods to allow either clients to connect to your Java server)
 ![image](https://user-images.githubusercontent.com/44590042/204894752-1ff93e17-4b96-4ef2-9c2e-3b2cbd3aef5a.png)
 
 For all those settings, adapt the destination ports to your needs.
 
-After that, you should have some rules like those one : 
+After that, you should have some rules like those ones : 
 ![image](https://user-images.githubusercontent.com/44590042/204894914-c8284aa1-96b7-4a41-97ab-26e17c8a10dc.png)
 
 A little of explanations here : 
 
-"Stateless" ==> We do not want to manually create Egress rules, so we do not check this box and let the system handles the connections.
-If we had selected it, we would had needed to create a rule to allow ANY destination to get out of our server from the DynMap web server port (to any destination port (as this is a random port, never the same).
+"Stateless" ==> We do not want to manually create Egress rules, so we do not check this box and let the system handle the connections.
+If we had selected it, we would have needed to create a rule to allow ANY destination to get out of our server from the DynMap web server port (to any destination port (as this is a random port, never the same).
 
 "Source CIDR" ==> We want to get ANY outside connection to connect to our server, so we specify, in CIDR notation, all, with 0.0.0.0/0
 
@@ -58,7 +58,7 @@ sudo ufw default allow outgoing
 sudo ufw default deny incoming
 ```
 
-Now, we are going to open some ports, first SSH access (in case you change from the default SSH port (22/tcp), adapt the command accordingly), then DynMap (8123/tcp) and the port for the Minecraft server : 
+Now, we are going to open some ports, first SSH access (in case you change from the default SSH port (22/tcp), adapt the command accordingly), then DynMap (8123/tcp) and the ports for the Minecraft server (JAVA and MCPE): 
 
 ```
 sudo ufw allow ssh
@@ -73,8 +73,7 @@ In fact, you can use any service name, which you can retrieve this way :
 cat /etc/services
 ```
 
-
-Add any rules you needs, then once done, we enable the firewall with those new rules (and check that everything is OK with the status command) : 
+Add any rules you need, then once done, we enable the firewall with those new rules (and check that everything is OK with the status command) : 
 
 ```
 sudo ufw enable
@@ -83,7 +82,7 @@ sudo ufw status
 
 ![image](https://user-images.githubusercontent.com/44590042/204896218-797912ec-28db-4a91-a329-20c7afc2153b.png)
 
-That's all we have to do here, if your server is up-and-running and DynMap installed, you should have gained the access to it now 😉
+That's all we have to do here, if your server is up-and-running and DynMap installed, you should have gained access to it's webpage now 😉
 
 
 #### Second way - Install Firewall-cmd (and disable UFW)
