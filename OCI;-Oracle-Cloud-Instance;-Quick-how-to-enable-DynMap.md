@@ -19,16 +19,15 @@ You should get a page similar to this screenshot :
 Select "Add Ingress Rules"
 
 The first rule we add is for accessing DynMap : 
-![image](https://user-images.githubusercontent.com/44590042/204655919-101bcd21-d4e7-48c0-82de-869d9aba612c.png)
+![image](https://user-images.githubusercontent.com/44590042/204861883-ccb02570-469c-4718-b38c-7ce58831edb1.png)
 
 Then, we also need to allow the access to our Minecraft server (depend on which version you installed and/or mods to allow either clients to connect to your Java server)
-![image](https://user-images.githubusercontent.com/44590042/204656066-16f35aad-2793-415d-916f-8199c816dcda.png)
+![image](https://user-images.githubusercontent.com/44590042/204861959-87421d9e-4db2-44cc-9356-a9ec4f294922.png)
 
-For all those settings, adapt the ports to your needs.
+For all those settings, adapt the destination ports to your needs.
 
 After that, you should have some rules like those one : 
 ![image](https://user-images.githubusercontent.com/44590042/204657251-1c7236ee-e01f-4f08-bcbb-ebbc27c32ee0.png)
-
 
 A little of explanations here : 
 
@@ -37,7 +36,9 @@ If we had selected it, we would had needed to create a rule to allow ANY destina
 
 "Source CIDR" ==> We want to get ANY outside connection to connect to our server, so we specify, in CIDR notation, all, with 0.0.0.0/0
 
-"Source Port Range" and "Destination Port Range" ==> For this one, we set both settings to the same value (unless you want to "mess" with some proxies 😁 )
+"Source Port Range" ==> Is defined by the client host (random), so we let this box empty.
+
+"Destination Port Range" ==> For this one, we set to the value of the destination service.
 
 ***
 
