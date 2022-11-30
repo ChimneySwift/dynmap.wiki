@@ -33,6 +33,7 @@
     * [[limiting render area]]
     * [Using /dmap](https://github.com/webbukkit/dynmap/wiki/Configuring-Maps-and-Worlds-using-dmap)
     * [[Using Markers]]
+    * [Dynmap on Oracle Cloud Instance](https://github.com/webbukkit/dynmap/wiki/OCI;-Oracle-Cloud-Instance;-Quick-how-to-enable-DynMap)
 
 ## Advanced Configuration
 * **[[Advanced Map Configuration]]**
