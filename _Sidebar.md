@@ -34,6 +34,7 @@
     * [Using /dmap](https://github.com/webbukkit/dynmap/wiki/Configuring-Maps-and-Worlds-using-dmap)
     * [[Using Markers]]
     * [Dynmap on Oracle Cloud Instance](https://github.com/webbukkit/dynmap/wiki/OCI;-Oracle-Cloud-Instance;-Quick-how-to-enable-DynMap)
+    * [Dynmap and Cloudflare reverse proxy](https://github.com/webbukkit/dynmap/wiki/Forwarding-Dynmap-port-through-cloudflare)
 
 ## Advanced Configuration
 * **[[Advanced Map Configuration]]**
