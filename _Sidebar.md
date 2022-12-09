@@ -35,7 +35,7 @@
     * [[Using Markers]]
     * [Dynmap on Oracle Cloud Instance](https://github.com/webbukkit/dynmap/wiki/OCI;-Oracle-Cloud-Instance;-Quick-how-to-enable-DynMap)
     * [Dynmap and Cloudflare reverse proxy](https://github.com/webbukkit/dynmap/wiki/Forwarding-Dynmap-port-through-cloudflare)
-
+    * [[Use-dynmap-via-Pterodactyl]]
 ## Advanced Configuration
 * **[[Advanced Map Configuration]]**
     * [[Full list of predefined perspectives]]
@@ -59,7 +59,6 @@
     * **[[External Webserver on Windows]]**
          * [IIS](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-IIS)
          * [IIS Advanced](https://github.com/webbukkit/dynmap/wiki/Dynmap-With-IIS-Using-URL-Rewrite-and-applicationrequestrouting---thanks-to-kekec852)
-   * **[[Use-dynmap-via-Pterodactyl]]**
 
 ## **Mod Support**
 * **[[Support for Minecraft Servers other than CraftBukkit]]**
