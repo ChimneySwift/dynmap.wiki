@@ -59,6 +59,7 @@
     * **[[External Webserver on Windows]]**
          * [IIS](https://github.com/webbukkit/dynmap/wiki/Dynmap-with-IIS)
          * [IIS Advanced](https://github.com/webbukkit/dynmap/wiki/Dynmap-With-IIS-Using-URL-Rewrite-and-applicationrequestrouting---thanks-to-kekec852)
+   * **[[Use-dynmap-via-Pterodactyl]]**
 
 ## **Mod Support**
 * **[[Support for Minecraft Servers other than CraftBukkit]]**
