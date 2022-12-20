@@ -77,6 +77,7 @@ Add any rules you need, then once done, we enable the firewall with those new ru
 
 ```
 sudo ufw enable
+sudo ufw reload
 sudo ufw status
 ```
 
