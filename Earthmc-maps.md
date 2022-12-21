@@ -14,5 +14,5 @@ This is a result of how the map was made and is not an issue with Dynmap, luckil
 - [freq] is how many chunks a second are generated, 20 is the default. WARNING: setting this too high will cause server lag
 - [pad] how many chunks beyond the border to generate, this makes sure that if a player visits the border, all chunks are already generated.  The default is 208, We recommend setting this to 0 for EarthMC
 - [force] This must be set to true
-4. Wait for worldborder to finish
-5. Unpause Dynmap: /dynmap pause none, you may have to start the fullrender using /dynmap fullrender [worldname]
+5. Wait for worldborder to finish
+6. Unpause Dynmap: /dynmap pause none, you may have to start the fullrender using /dynmap fullrender [worldname]
