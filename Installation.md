@@ -1,10 +1,10 @@
 # Installation
-### This page is a user-friendly and simple explanation of how to install Dynmap and make it accessible to your players. User generated video tutorials are [located at the bottom of the page](#Video-Tutorials)
+### This page is a user-friendly and simple explanation of how to install Dynmap and make it accessible to your players. User generated video tutorials are [located at the bottom of the page](hosting-tips-and-video-tutorials)
 
 **Prerequisites**
-* This page assumes you are the server admin of a Minecraft server running a supported platform on a supported version. All versions and servers that are currently supported can be found in [[Features]]  
+* This page assumes you are the server admin of a Minecraft server running a supported platform on a supported version. All versions and servers that are currently supported can be found in [[Home]]  
 * This page assumes you have adequate knowledge of the host OS or hosting solution you are using to install the plugin and port forward/request ports as necessary  
-* This page assumes you will download the latest version of Dynmap from an official source. Official sources can also be found in [[Features]]
+* This page assumes you will download the latest version of Dynmap from an official source. Official sources can also be found in [[Home]]
 
 ## Getting Started
 1. **Stop your Minecraft server**. You may be tempted to use `/reload` or later `/dynmap reload`... **DON'T** for many reasons the /reload commands break things and while they do exist they are not recommended. If you make a configuration change you'll need to need to restart your server, hopefully the `/dynmap reload` command will be more stable in the future. 
@@ -37,11 +37,11 @@ All of these tutorials are not produced by the Dynmap team and should be used as
 ❌ Known to block ports, unable to get dynmap running with this host.
 
 ### MCProHosting
-[<img src=https://img.youtube.com/vi/hBOUkcm9EWc/0.jpg width=200> ](https://youtu.be/hBOUkcm9EWc)
+[<img src="https://user-images.githubusercontent.com/45831568/217063917-780461ed-7b16-4e22-b63a-17c8e85ea5f9.png" width=200>](https://mcprohosting.com/billing/knowledgebase/391/How-to-Setup-Dynmap.html)
 
 ### PebbleHost
 
-No known issues. 2021 currently considered a good options of hosting.
+No known issues. 2023 currently considered a good options of hosting.
 
 [<img src=https://img.youtube.com/vi/2baMb8O0BGs/0.jpg width=200> ](https://youtu.be/2baMb8O0BGs)
 
