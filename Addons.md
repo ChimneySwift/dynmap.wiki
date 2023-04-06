@@ -31,7 +31,7 @@ This page is divided in to two parts: Active and Depreciated Addons. Active addo
 
 ### ChunkyMap
 
-(ChunkyMap)[https://github.com/leMaik/ChunkyMap] is a map renderer that 'combines photorealistic rendering with the convenience and automatic updates of Dynmap.'
+[ChunkyMap](https://github.com/leMaik/ChunkyMap) is a map renderer that 'combines photorealistic rendering with the convenience and automatic updates of Dynmap.'
 
 ChunkyMap is implemented as a drop-in replacement for the <code>HDMap</code> that comes with Dynmap.
 
