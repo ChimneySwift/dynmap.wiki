@@ -48,6 +48,13 @@ If we had selected it, we would have needed to create a rule to allow ANY destin
 
 ### Open ports on your instance (Ubuntu)
 
+As per Oracle's Best Practices, follow the steps explain here : https://blogs.oracle.com/developers/post/enabling-network-traffic-to-ubuntu-images-in-oracle-cloud-infrastructure
+At the chapter "Host Firewall".
+
+The method used there is to edit a file named "/etc/iptables/rules.v4" and add your rules in there.
+
+!!! ALL OF THE STUFF BELOW SHOULD **NOT** BE FOLLOWED UNLESS YOU KNOW WHAT YOU DO !!!
+
 For this part, there is two ways to achieve this goal : 
 
 #### First way - Default firewall application : UFW
