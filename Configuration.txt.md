@@ -55,8 +55,8 @@ Only filetree is supported out of the box, depending on your server fork you may
 #### fabric / forge
 The fabric dev @kosma created two mods that add the SQL connectors that work on both fabric and Forge.
 
-+ The SQlite integration is handled by: [Kosmolot's SQlite mod](https://www.curseforge.com/minecraft/mc-mods/sqlite-jdbc)
-+ The MySQL/MariaDB integration is handled by: [Kosmolot's MySQL mod](https://www.curseforge.com/minecraft/mc-mods/mysql-jdbc)
++ The SQlite integration is handled by: [Kosmolot's SQlite mod](https://modrinth.com/plugin/sqlite-jdbc) or [Kosmolot's SQlite mod](https://www.curseforge.com/minecraft/mc-mods/sqlite-jdbc)
++ The MySQL/MariaDB integration is handled by: [Kosmolot's MySQL mod](https://modrinth.com/plugin/mysql-jdbc) or [Kosmolot's MySQL mod](https://www.curseforge.com/minecraft/mc-mods/mysql-jdbc)
 
 
 #### paper / spigot
