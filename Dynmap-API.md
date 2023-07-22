@@ -4,6 +4,15 @@ You need a fundamental knowledge from java and the general non api usage from th
 # Add the Dependency
 Add the dynmap api as dependency to your maven or gradle project
 
+### Plugin.yml
+As well as in your `plugin.yml`:
+```yml
+...
+
+depend:
+  - dynmap
+```
+
 # Gradle
 ```groovy
 repositories {
