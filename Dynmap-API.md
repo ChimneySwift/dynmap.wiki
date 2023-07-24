@@ -42,6 +42,12 @@ dependencies {
     </dependencies>
 ```
 
+# Register the dependency in your used platform
+
+Make sure to register the dependency in your used platform.
+
+E.g. for Bukkit based platforms adding `Dynmap` to the `depend` or `softdepend` array in the plugin.yml.
+
 # Accessing the dynmap api
 
 Use the static method `DynmapCommonAPIListener.register` to register an instance of DynmapCommonAPIListener. 
