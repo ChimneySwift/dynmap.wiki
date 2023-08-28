@@ -463,7 +463,7 @@ url:
     # configuration URL
     configuration: "standalone/dynmap_config.json?={timestamp}"
     # update URL
-    update: "standalone/dynmap{world}.json?_={timestamp}"
+    update: "standalone/dynmap_{world}.json?_={timestamp}"
     # sendmessage URL
     sendmessage: "standalone/sendmessage.php"
     # login URL
