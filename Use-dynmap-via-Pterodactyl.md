@@ -1,26 +1,33 @@
-For normal users:
-Select your server —> select the tab named Network —> click the green Create allocation button 
+# Admins
 
-![image](https://user-images.githubusercontent.com/67192435/206667404-0e79e396-f8ac-45ab-8842-6df69a2318f5.png)
+1. Allocate the port on the node you host your Minecraft instance on. 8123 is the default port for dynmap. You should configure the ports as you wish.
+![image](https://github.com/webbukkit/dynmap/assets/22553678/be4f806e-8428-4357-8cf5-4963484510ed)
+2. Assign the port to your Minecraft server: 
+![image](https://github.com/webbukkit/dynmap/assets/22553678/66489c7d-8795-4405-9115-200e21821e8e)
 
-Now you've added the port. Use the port shown and change that in the config.
+# Normal users
 
-***
+1. Create a port allocation and **take note of the newly allocated port.**
+![image](https://github.com/webbukkit/dynmap/assets/22553678/a0209cef-9602-4825-951c-3a9ec1047850)
+2. Using this port, edit the `webserver-port` of your `configuration.txt`
+![image](https://github.com/webbukkit/dynmap/assets/22553678/3f49ed91-d1b6-4d67-942d-e6a23e9666f2)
 
-For admins: 
-First you will need to add the port. Go to the admin settings page on your pterodactyl panel —> click nodes —> the node you want the port to be added on —> click allocation. Add the desired port and the ip address found when running the command `hostname -I | awk '{print }'`
-So it should look like this: 
+# Troubleshooting:
 
-![image](https://user-images.githubusercontent.com/67192435/206666788-00d714de-4e55-49b7-b7a4-75e55f8915a9.png)
+* Make sure you've selected the right IP address when adding the server to the node.
+* Make sure the port is open (no firewall or router blocking it). Try testing reachability in the shell with `nc -vzw 10 <your-server-ip> <dynmap-port>`
 
-After that click submit and make sure the port is open. If you want to add an port range, seperate the 2 ports with an minus, so it can look like: 8123-8223.
-After you've added the port to the node, you can add the port to the server itself. You can do that by going to the admin settings page again —> click servers —> desired server you want the port to be accesable from —> click build configuration. Here you have many options for the servers, search for the Allocation Management tab, select Assign additional ports and select the desired port you want to have on the server. Click Update Build Configuration and it should be added. 
+If you can SSH into the node,
 
-***
+* Try `docker ps -f "label=Service=Pterodactyl" --format='table {{.ID}}\t{{.Image}}\t{{.Ports}}'` and check that the ports are mapped correctly and the listening IP address is matched to the same node as your Minecraft server.
+```
+CONTAINER ID   IMAGE                               PORTS
+05878da27e13   ghcr.io/pterodactyl/yolks:java_17   10.0.0.5:8123->8123/tcp, 10.0.0.5:8123->8123/udp, 10.0.0.5:27000->27000/tcp, 10.0.0.5:27000->27000/udp
+```
 
-Troubleshooting: 
+The steps below only help diagnose if dynmap isn't running or encountered an error. More likely than not, address and port allocations were misconfigured, and you should check the previous steps carefully.
 
-The port still isn't added!!!!
-  
-* Make sure the port is open (no firewall or router blocking it) and make sure you've  selected the right ip when adding the server to the              node.
+* If the ports are mapped correctly, try testing if dynmap is running with `curl -L <your-server-ip>:<dynmap-port>` while in the SSH session.
+* If you couldn't reach dynmap even in the SSH session, you can try `docker exec <container-id> curl localhost:<dynmap-port>`
+* If that fails, dynmap isn't running or encountered an error and you should refer to general dynmap troubleshooting.
  
